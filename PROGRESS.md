@@ -65,3 +65,11 @@
 - Re-ran `node --check www/app.js`: passed. All 88 top-level runtime JSON files parse. Updated source ZIP integrity check passed.
 - New working archive: `English-Bangla-Dictionary-Hybrid-Source-v3.zip` (45 MB compressed). No keystore, APK, PDF or nested ZIP is included.
 - GitHub still contains documentation only, not the full 151 MB expanded source/assets. Android SDK/build tools are unavailable here, so APK build/signing/phone testing remain pending.
+
+
+## Source ZIP re-received and revalidated — 2026-11-29
+- User re-uploaded `English-Bangla-Dictionary-Hybrid-Source-v3.zip`; SHA-256 matches the previously prepared v3 archive: `d5b8cfdbbc5ef84e7b61fde4572b91c83089405c5a3a3c9ad906f2fb19be8eaa`.
+- ZIP integrity passed; 215 archive entries, approximately 157.4 MB expanded. No APK, keystore, PDF, nested ZIP, or obvious credential-named paths found in the archive.
+- Re-extracted the uploaded source and re-ran `node --check www/app.js` (passed) and validation of all 88 top-level runtime JSON assets (passed).
+- Android build remains blocked: this environment has no Android SDK platform jar, `aapt`, `dalvik-exchange`, `dx`, `d8`, `zipalign`, or `apksigner`. The Java compiler cannot resolve Android framework imports without `android.jar`.
+- No APK has been compiled, signed, signature-verified, or installed. Continue static review and arrange a secure Android build environment with the original private signing keystore kept outside the public repository.
