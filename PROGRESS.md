@@ -37,3 +37,12 @@
 4. Verify package identity and APK signature.
 5. Test existing features and online/offline/PIN flows on Samsung Galaxy M12.
 6. Deliver the APK only after successful checks.
+
+
+## User-confirmed requirements (2026-11-29)
+- Preserve the current app UI, package, offline dictionary data and every existing feature; do not redesign or remove existing behavior.
+- The home/status area must show `Online` when a real internet connection is available and `Offline` when it is not. Do not treat Wi-Fi/mobile network connection alone as proof that the internet works; use a validated connectivity check.
+- Offline mode must continue to support the bundled local dictionary and locally cached results. Any feature that calls Gemini or another online service requires internet; previously cached results may be available offline. Never label a live API feature as offline-capable when it is not.
+- Protect API-key settings: require the six-digit PIN before revealing the key or changing/removing it. Changing the PIN requires verification of the current PIN. PIN reset must require a separately configured recovery password/credential; do not provide a silent reset path.
+- Keep API keys, PINs, recovery credentials, signing keystore and credential-bearing documents out of this public repository.
+- The current public repository contains project documentation only. The complete Android source tree and assets have not yet been committed here; the prepared source ZIP is a separate working artifact. No updated APK has been built or phone-tested yet.
