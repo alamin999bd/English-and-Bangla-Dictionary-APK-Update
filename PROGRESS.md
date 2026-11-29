@@ -175,3 +175,24 @@ Continue item 2: review the extracted source/build scripts and workflow for safe
 - Before each work session or new chat, fetch and read the live PROGRESS.md and inspect the live repository state. At the end of each meaningful session, update this same file.
 - Never upload private signing keystores, passwords, API keys, PINs, recovery credentials or credential-bearing documents. Keep original keystore private.
 - The user expects all safe project files created or modified during this update to be committed to this repository; do not claim a file was saved unless a successful GitHub commit is confirmed.
+
+
+## Build pipeline maintenance — 2026-11-29
+- Re-read this live journal before starting this work session, then re-extracted the supplied v3 archive into a clean workspace and inspected the actual source tree (188 files, approximately 151 MB expanded).
+- Replaced the obsolete Android build script in GitHub at `scripts/build.sh`. The prior script hard-coded Android API 23 and used the obsolete `dalvik-exchange`; the maintained script now targets an installed Android SDK platform/build-tools, compiles Java with JDK 17, packages classes into a JAR, runs D8, adds `classes.dex` at the APK root, aligns and signs with the original keystore, and verifies the resulting signature.
+- Updated `README.md` with current build requirements, security rules and workflow prerequisites.
+- Updated `.gitignore` to exclude signing material, generated APK/AAB files, build directories and local SDK settings.
+- Changed `.github/workflows/android-release.yml` to manual-only. It checks for the complete source tree before attempting a build and decodes the original signing keystore only into the runner temporary directory. It requires private Actions secrets for the original keystore password, alias and key password.
+- Confirmed local static checks after the build-script change: `bash -n scripts/build.sh` passed; `node --check www/app.js` passed; all 88 top-level runtime JSON files parsed successfully.
+- No Android APK build was attempted: the current container has no Android SDK/build-tools, and its Git remote connection cannot resolve github.com. The GitHub connector can commit text files, but does not expose a local binary/archive upload action; therefore the 151 MB expanded source tree and dictionary assets are still not committed. Do not claim the full source is in GitHub.
+- No keystore password or alias was guessed. The user-uploaded original keystore remains private; do not put it in GitHub or the source archive.
+- GitHub commits made in this session:
+  - `fd91c7f97da432cd8dfc44ee146034a5dbca24b2` — initial maintained `scripts/build.sh`
+  - `01e1dc0eaca43dd7dfa976a322935fe3e8652895` — manual-only secure release workflow
+  - `53ab895f1ece18ed534be92e45d00e0cae3d2f7c` — updated build/security README
+  - `63a7dfe1f5db91e8ade18bc2c84f4853c63d0db0` — stronger generated-file/private-key ignore rules
+  - `fd80d3d230468ac5e040e3b078e8d4455f944821` — corrected DEX placement at APK root
+- Matching working-copy updates were made under `/mnt/data/ebd_work/EBD_project` so the eventual final source archive can contain the same build script, README, ignore rules and workflow.
+
+### Next action
+Find a supported way to transfer the complete safe source tree and all dictionary assets from the mounted workspace into this GitHub repository. Do not ask the user to upload the same files again while they are available in this session. Once source transfer is solved, validate the exact GitHub checkout, confirm the original signing credentials privately, and run one complete release build plus final checks. APK and final source ZIP must be delivered together.
