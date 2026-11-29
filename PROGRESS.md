@@ -46,3 +46,12 @@
 - Protect API-key settings: require the six-digit PIN before revealing the key or changing/removing it. Changing the PIN requires verification of the current PIN. PIN reset must require a separately configured recovery password/credential; do not provide a silent reset path.
 - Keep API keys, PINs, recovery credentials, signing keystore and credential-bearing documents out of this public repository.
 - The current public repository contains project documentation only. The complete Android source tree and assets have not yet been committed here; the prepared source ZIP is a separate working artifact. No updated APK has been built or phone-tested yet.
+
+
+## Latest work session — 2026-11-29
+- Reviewed the actual Java Android bridge, WebView UI, connectivity status, dictionary lookup paths, build script and runtime JSON assets.
+- Static audit found missing Recovery Password and API-key reveal UI in the earlier working copy.
+- Added a separate user-created Recovery Password (salted PBKDF2 hash), recovery-protected PIN change/reset, temporary recovery lockout, PIN-gated API-key reveal with 15-second clearing, and disabled Android Auto Backup in the local working copy.
+- JavaScript syntax and 88 runtime JSON files pass checks; static contract checks pass.
+- Android SDK/build tools are unavailable in this environment, so no APK compile, signature verification or Samsung Galaxy M12 test has happened.
+- Full updated source remains in the prepared local ZIP, not yet committed as the full source tree to this GitHub repository.
