@@ -80,3 +80,11 @@
 - Updated the first-time setup so creating the six-digit PIN and Recovery Password no longer requires pasting an API key immediately. After setup, the API Security manager opens so the user can add their own key there, or return to Settings and add it later.
 - Existing behavior remains: the key is encrypted at rest with Android Keystore AES-GCM; PIN is required before viewing, replacing or removing the key; the search flow asks for PIN before using the key.
 - Re-ran `node --check www/app.js`: passed. This is a local working-copy change only; the complete source tree has not yet been pushed to GitHub, and APK build/signing remains pending due to missing Android SDK/build tools.
+
+
+## Sequential continuation — 2026-11-29 (no repeated interim checks)
+- Following the user's instruction, avoid repeating the same static checks during each work step; reserve the consolidated full verification for immediately before any final APK delivery.
+- Reviewed the PIN-gated Settings flow and native Android bridge. The Settings entry first requires the six-digit PIN; Add/Change, View, Remove, and PIN-management actions then perform their own verification. PIN reset uses the Recovery Password.
+- Improved the API Key `Paste from Clipboard` button in the local working source: a native Android ClipboardManager bridge is now attempted first, with Web Clipboard API and manual paste as fallbacks. This avoids depending only on WebView clipboard permission behavior.
+- Added a GitHub Actions Android release workflow template to the local source. It installs Android API 35/build-tools 35 and builds/signs only when the full source tree is present and the original private signing key is provided as GitHub Actions secrets. The keystore is decoded only into the runner's temporary workspace and is not committed.
+- Remaining blockers: the full source tree is not yet present in this GitHub repository; this environment has no Android SDK/build-tools; and the original private signing keystore is not in the currently mounted upload/workspace. No APK can be responsibly built or signed yet. Do not generate a replacement signing key because it would not update the user's existing installation.
