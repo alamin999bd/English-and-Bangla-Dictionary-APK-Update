@@ -186,13 +186,16 @@ async function runGeminiSearch(q,key){
   if(!useful)throw new Error('Gemini নির্ভরযোগ্য অর্থ দিতে পারেনি');
   storeOnline(q,d);renderGeminiResult(q,d);
  }catch(e){
+  const keyProblem=[400,401,403].includes(e.status),quotaProblem=e.status===429;
   try{
    const d=await fetchMyMemory(q);
    if(isBn(q)){if(!d.english_word||d.english_word===q)throw new Error('অনুবাদ মেলেনি')}
    else if(!d.bangla_meanings||!d.bangla_meanings.length)throw new Error('অনুবাদ মেলেনি');
-   storeOnline(q,d);renderGeminiResult(q,d);toast('Gemini থেকে নিশ্চিত ফল পাওয়া যায়নি — বিকল্প অনুবাদ দেখানো হয়েছে');
+   storeOnline(q,d);renderGeminiResult(q,d);
+   toast(keyProblem?'Gemini API Key বা অনুমতিতে সমস্যা — বিকল্প অনুবাদ দেখানো হয়েছে':quotaProblem?'Gemini ব্যবহারের সীমা পূর্ণ — বিকল্প অনুবাদ দেখানো হয়েছে':'Gemini থেকে নিশ্চিত ফল পাওয়া যায়নি — বিকল্প অনুবাদ দেখানো হয়েছে');
   }catch(f){
-   show(q,`<div class="card"><h3>নির্ভরযোগ্য ফল পাওয়া যায়নি</h3><p class="warn">Gemini ও বিকল্প অনুবাদ—কোনোটিই এই মুহূর্তে নিশ্চিত অর্থ দিতে পারেনি। শব্দের বানান যাচাই করুন অথবা কিছুক্ষণ পর আবার চেষ্টা করুন।</p><button class="btn" data-ai-search="${esc(q)}">আবার Gemini দিয়ে খুঁজুন</button> <button class="btn g" data-online="${esc(q)}">বিকল্প অনুবাদ আবার চেষ্টা করুন</button></div>`);
+   const reason=keyProblem?'Gemini API Key বা অনুমতি যাচাই করুন। Settings থেকে Key পুনরায় সংরক্ষণ করতে পারেন।':quotaProblem?'Gemini-এর ব্যবহারের সীমা সাময়িকভাবে পূর্ণ। কিছুক্ষণ পর চেষ্টা করুন।':'Gemini ও বিকল্প অনুবাদ—কোনোটিই এই মুহূর্তে নিশ্চিত অর্থ দিতে পারেনি।';
+   show(q,`<div class="card"><h3>নির্ভরযোগ্য ফল পাওয়া যায়নি</h3><p class="warn">${reason} শব্দের বানানও যাচাই করুন।</p><button class="btn" data-ai-search="${esc(q)}">আবার Gemini দিয়ে খুঁজুন</button> <button class="btn g" data-online="${esc(q)}">বিকল্প অনুবাদ আবার চেষ্টা করুন</button></div>`);
   }
  }
 }
