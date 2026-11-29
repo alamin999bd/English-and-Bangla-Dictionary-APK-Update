@@ -230,3 +230,10 @@ Find a supported way to transfer the complete safe source tree and all dictionar
 
 ### Next action
 - The remaining hard blocker is a supported way to transfer the 45 MB source archive (or complete safe tree) into the GitHub repository. Once an actual file-transfer capability is available, commit the full source/assets, then securely configure the original keystore secrets only after its password and alias are confirmed, trigger the manual workflow, and perform the single consolidated final verification. Deliver APK and full source ZIP together only after success.
+
+
+## User request — split 45 MB source ZIP and upload (2026-11-29)
+- User suggested splitting the 45 MB ZIP into two or three smaller parts to make GitHub upload easier, then continuing the project sequentially.
+- Clarification: splitting creates smaller individual files (roughly 15 MB each for three parts), but does not reduce the combined data size; the parts must later be reassembled before extraction/build. The existing 45 MB ZIP is already below GitHub's 100 MB per-file hard limit, so splitting is not required to satisfy that limit.
+- Rechecked the available transfer route: current GitHub connector exposes text/blob/tree operations but no binary/local-file upload or release-asset upload; container DNS to GitHub remains unavailable, and the functions runtime cannot read the mounted source archive. Therefore splitting locally would not solve the missing transfer channel. No split archives were created and no upload is claimed.
+- Keep the 45 MB original ZIP intact. Next step remains obtaining a supported binary/file transfer path, then upload the complete source tree and proceed with the existing workflow. Do not alter the signing keystore or repeat full tests before the final consolidated verification.
