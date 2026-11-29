@@ -154,3 +154,15 @@
 9. Append the final build/test/delivery evidence and any remaining limitations to this same PROGRESS.md.
 
 **Next action on resume:** Start at item 1 above using the currently uploaded v3 ZIP and private keystore. First re-read this file from GitHub, then inspect the archive and proceed in order.
+## Continuation started — 2026-11-29
+- Followed the master start procedure: fetched and read the latest live GitHub PROGRESS.md before continuing. Current checkpoint blob SHA before this entry: 5a6ad5164c9430ad244ad2c20a96c184500f9e16.
+- Re-received source archive and original signing keystore are present in the active workspace. The archive is at /mnt/data/English-Bangla-Dictionary-Hybrid-Source-v3.zip; keystore at /mnt/data/ebd(1).keystore. Keystore remains private and was not opened or exposed.
+- Rechecked source archive: SHA-256 d5b8cfdbbc5ef84e7b61fde4572b91c83089405c5a3a3c9ad906f2fb19be8eaa; ZIP integrity PASS; 215 entries; one root folder EBD_project.
+- Extracted the archive to /mnt/data/ebd_work/EBD_project for review. Root contains android, assets, attachments, content, data, old, scripts, www, README.md, SECURITY_NOTES.md and the archive's own historical PROGRESS.md.
+- Filename scan found no keystore/JKS, APK, google-services.json, secret/credential-named file, or PDF inside the archive. This is a filename-based scan, not a guarantee that arbitrary text files contain no secrets; content review is still required before any public commit.
+- Key source files exist: android/AndroidManifest.xml, android/src/com/ebd/dictionary/MainActivity.java, www/app.js, www/index.html, scripts/build.sh, README.md and SECURITY_NOTES.md.
+- Current execution environment has Java and javac only among the checked Android build tools. Android SDK/platform android.jar, Gradle, aapt/aapt2, d8, zipalign and apksigner were not found; therefore a local Android APK build is still unavailable.
+- No source files were committed to GitHub in this step. The repository still needs the complete safe source tree/assets; the available GitHub connector exposes text/blob/tree operations but no direct local-file upload action, and the functions runtime cannot read the mounted /mnt/data archive. Do not claim the source tree has been uploaded.
+
+### Next action
+Continue item 2: review the extracted source/build scripts and workflow for safe reproducible build readiness. Then determine a supported way to transfer the full source tree to GitHub without exposing the private keystore or losing large dictionary assets. Keep all updates in this PROGRESS.md only.
