@@ -1,0 +1,329 @@
+{
+ "id": "preposition",
+ "title": "Prepositions",
+ "title_bn": "প্রিপোজিশন (Preposition)",
+ "intro_bn": "Preposition শব্দের আগে বসে তার সঙ্গে অন্য শব্দের সম্পর্ক বোঝায়। স্থান, সময়, দিক এবং Appropriate Preposition পরীক্ষায় খুব গুরুত্বপূর্ণ।",
+ "sections": [
+  {
+   "h": "Prepositions of Place",
+   "bn": "স্থান বোঝাতে in, on, at ব্যবহার হয়।",
+   "points": [
+    "in — বড় এলাকা বা ঘেরা জায়গার ভেতরে: in Dhaka, in Bangladesh, in a room, in the box।",
+    "on — কোনো তলের উপরে স্পর্শ করে: on the table, on the wall, on the floor।",
+    "at — নির্দিষ্ট বিন্দু বা ছোট জায়গা: at the bus stop, at the door, at school, at home।",
+    "above/over — উপরে (স্পর্শ ছাড়া): The plane flew over the city। below/under — নিচে।",
+    "between দুজনের মাঝে, among দুইয়ের বেশির মাঝে: among the students।",
+    "beside/near/next to — পাশে বা কাছে; in front of — সামনে; behind — পেছনে।"
+   ],
+   "examples": [
+    [
+     "She lives in Rajshahi.",
+     "সে রাজশাহীতে থাকে।"
+    ],
+    [
+     "The book is on the table.",
+     "বইটি টেবিলের উপরে আছে।"
+    ],
+    [
+     "He is waiting at the gate.",
+     "সে গেটে অপেক্ষা করছে।"
+    ],
+    [
+     "The cat is under the chair.",
+     "বিড়ালটি চেয়ারের নিচে।"
+    ],
+    [
+     "Divide the sweets among the three boys.",
+     "তিনজনের মধ্যে মিষ্টি ভাগ করো।"
+    ]
+   ]
+  },
+  {
+   "h": "Prepositions of Time",
+   "bn": "সময় বোঝাতে at, on, in, for, since, by, till ইত্যাদি।",
+   "points": [
+    "at — নির্দিষ্ট সময়: at 5 pm, at noon, at night, at dawn।",
+    "on — দিন ও তারিখ: on Friday, on 21 February, on my birthday।",
+    "in — মাস, বছর, ঋতু, দিনের অংশ: in May, in 2020, in winter, in the morning।",
+    "for + সময়ের দৈর্ঘ্য: for two hours। since + শুরুর বিন্দু: since 2015, since Monday।",
+    "by — সময়ের মধ্যে/আগে (deadline): by 9 o'clock। till/until — সেই সময় পর্যন্ত।",
+    "during + ঘটনা/সময়কাল: during the war, during the holidays।"
+   ],
+   "examples": [
+    [
+     "The class begins at 9 am.",
+     "ক্লাস সকাল ৯টায় শুরু হয়।"
+    ],
+    [
+     "He was born on 5 March.",
+     "সে ৫ মার্চ জন্মেছে।"
+    ],
+    [
+     "I have lived here for ten years.",
+     "আমি দশ বছর ধরে এখানে আছি।"
+    ],
+    [
+     "She has been ill since Sunday.",
+     "সে রবিবার থেকে অসুস্থ।"
+    ],
+    [
+     "Wait here until I return.",
+     "আমি ফেরা পর্যন্ত এখানে অপেক্ষা করো।"
+    ]
+   ]
+  },
+  {
+   "h": "Direction, Movement and Agent",
+   "bn": "গতি/দিক এবং কর্তা/উপকরণ বোঝানো।",
+   "points": [
+    "to — গন্তব্যের দিকে: go to school। into — ভেতরে প্রবেশ: jump into the water।",
+    "out of — ভেতর থেকে বাইরে; from — উৎস: come from Khulna।",
+    "towards — দিকে মুখ করে; across — এপার থেকে ওপার; through — ভেতর দিয়ে; along — বরাবর।",
+    "by — কর্তা (passive): written by Tagore; যানবাহন: by bus, by train।",
+    "with — যন্ত্র/উপকরণ: cut with a knife; সঙ্গে: with my friend।",
+    "of — মালিকানা/উপাদান/অংশ: a cup of tea, the door of the room।"
+   ],
+   "examples": [
+    [
+     "The boy ran into the room.",
+     "ছেলেটি ঘরের ভেতরে দৌড়ে গেল।"
+    ],
+    [
+     "We walked across the bridge.",
+     "আমরা সেতু পার হয়ে হাঁটলাম।"
+    ],
+    [
+     "The song was sung by Rina.",
+     "গানটি রিনা গেয়েছে।"
+    ],
+    [
+     "He writes with a pen.",
+     "সে কলম দিয়ে লেখে।"
+    ],
+    [
+     "They travelled by launch.",
+     "তারা লঞ্চে ভ্রমণ করল।"
+    ]
+   ]
+  },
+  {
+   "h": "Appropriate Prepositions: Verb + Preposition",
+   "bn": "নির্দিষ্ট verb-এর পর নির্দিষ্ট preposition বসে; মুখস্থ রাখতে হবে।",
+   "points": [
+    "depend on, rely on, insist on, congratulate on, concentrate on।",
+    "abide by (মেনে চলা), adhere to, comply with, object to, belong to, refer to।",
+    "agree with (ব্যক্তি) / agree to (প্রস্তাব), apologize to (ব্যক্তি) for (দোষ)।",
+    "listen to, look at, look for (খোঁজা), look after (যত্ন নেওয়া), look into (তদন্ত), wait for, search for, hope for, care for।",
+    "believe in, succeed in, participate in, result in, take part in, engage in।",
+    "suffer from, prevent … from, differ from, recover from, die of (রোগে), consist of, think of, accuse … of, laugh at, aim at, complain about, deal with, cope with।"
+   ],
+   "examples": [
+    [
+     "Success depends on hard work.",
+     "সাফল্য কঠোর পরিশ্রমের উপর নির্ভর করে।"
+    ],
+    [
+     "We must abide by the rules.",
+     "আমাদের নিয়ম মেনে চলতে হবে।"
+    ],
+    [
+     "He suffers from fever.",
+     "সে জ্বরে ভুগছে।"
+    ],
+    [
+     "She is looking for her pen.",
+     "সে তার কলম খুঁজছে।"
+    ],
+    [
+     "The hall consists of three rooms.",
+     "হলটি তিনটি কক্ষ নিয়ে গঠিত।"
+    ]
+   ]
+  },
+  {
+   "h": "Appropriate Prepositions: Adjective + Preposition",
+   "bn": "",
+   "points": [
+    "of — afraid of, fond of, proud of, jealous of, full of, capable of, aware of, tired of, ashamed of, guilty of, short of।",
+    "at — good at, bad at, clever at, quick at, surprised at, shocked at।",
+    "in — interested in, rich in, weak in, poor in, confident in।",
+    "with — angry with (ব্যক্তি), satisfied with, pleased with, familiar with, busy with, popular with।",
+    "to — married to, kind to, polite to, similar to, equal to, senior/junior to, superior/inferior to, addicted to, accustomed to, indifferent to, grateful to (ব্যক্তি)।",
+    "for — famous for, responsible for, eager for, sorry for, fit for, grateful for (বিষয়); from — different from, free from, absent from।"
+   ],
+   "examples": [
+    [
+     "He is afraid of snakes.",
+     "সে সাপকে ভয় পায়।"
+    ],
+    [
+     "She is good at English.",
+     "সে ইংরেজিতে ভালো।"
+    ],
+    [
+     "Bangladesh is rich in natural beauty.",
+     "বাংলাদেশ প্রাকৃতিক সৌন্দর্যে সমৃদ্ধ।"
+    ],
+    [
+     "He is married to a doctor.",
+     "তার একজন ডাক্তারের সঙ্গে বিয়ে হয়েছে।"
+    ],
+    [
+     "Cox's Bazar is famous for its sea beach.",
+     "কক্সবাজার সমুদ্রসৈকতের জন্য বিখ্যাত।"
+    ]
+   ]
+  },
+  {
+   "h": "Appropriate Prepositions: Noun + Preposition",
+   "bn": "",
+   "points": [
+    "reason for, cause of, need for, demand for, love for, respect for, taste for।",
+    "faith in, interest in, success in, difficulty in, belief in।",
+    "effect on, influence on, attitude towards, key to, answer to, reply to, solution to, invitation to।",
+    "knowledge of, habit of, lack of, fear of, proof of, example of, result of, advantage of।",
+    "victory over, difference between, relation between, pride in/of, quarrel with।",
+    "আলাদা noun-এর সঙ্গে ভিন্ন preposition আসে; উদাহরণসহ মুখস্থ করো।"
+   ],
+   "examples": [
+    [
+     "There is no reason for worry.",
+     "দুশ্চিন্তার কোনো কারণ নেই।"
+    ],
+    [
+     "He has great respect for his teachers.",
+     "শিক্ষকদের প্রতি তার গভীর শ্রদ্ধা আছে।"
+    ],
+    [
+     "Smoking has a bad effect on health.",
+     "ধূমপান স্বাস্থ্যের উপর খারাপ প্রভাব ফেলে।"
+    ],
+    [
+     "The country won a victory over its enemy.",
+     "দেশটি শত্রুর বিরুদ্ধে জয়লাভ করল।"
+    ],
+    [
+     "Lack of sleep makes us weak.",
+     "ঘুমের অভাব আমাদের দুর্বল করে।"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "Appropriate preposition-এর তালিকা দিনে ১০টি করে মুখস্থ করো এবং বাক্যে লিখে অনুশীলন করো।",
+  "for = সময়ের দৈর্ঘ্য, since = শুরুর সময়; Perfect tense-এ এই পার্থক্য খেয়াল রাখো।",
+  "একই adjective-এ ব্যক্তি ও বিষয়ভেদে preposition বদলায়: angry with a person, grateful to a person for a thing।"
+ ],
+ "practice": [
+  {
+   "q": "He is very fond ____ music.",
+   "options": [
+    "at",
+    "of",
+    "in",
+    "to"
+   ],
+   "answer": 1,
+   "why_bn": "fond-এর পর of বসে: fond of।"
+  },
+  {
+   "q": "Our success depends ____ hard work.",
+   "options": [
+    "on",
+    "by",
+    "at",
+    "with"
+   ],
+   "answer": 0,
+   "why_bn": "depend on একটি নির্দিষ্ট phrase।"
+  },
+  {
+   "q": "Every citizen must abide ____ the law.",
+   "options": [
+    "with",
+    "to",
+    "by",
+    "for"
+   ],
+   "answer": 2,
+   "why_bn": "abide by = মেনে চলা।"
+  },
+  {
+   "q": "She is good ____ mathematics.",
+   "options": [
+    "in",
+    "at",
+    "of",
+    "on"
+   ],
+   "answer": 1,
+   "why_bn": "good at কোনো বিষয়ে দক্ষতা বোঝায়।"
+  },
+  {
+   "q": "There is no reason ____ his anger.",
+   "options": [
+    "of",
+    "to",
+    "for",
+    "with"
+   ],
+   "answer": 2,
+   "why_bn": "reason for ব্যবহৃত হয়।"
+  },
+  {
+   "q": "The programme begins ____ 10 o'clock.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": 2,
+   "why_bn": "নির্দিষ্ট ঘড়ির সময়ের আগে at বসে।"
+  },
+  {
+   "q": "The meeting will be held ____ 16 December.",
+   "options": [
+    "at",
+    "in",
+    "for",
+    "on"
+   ],
+   "answer": 3,
+   "why_bn": "নির্দিষ্ট তারিখের আগে on বসে।"
+  },
+  {
+   "q": "He has been absent ____ Monday.",
+   "options": [
+    "for",
+    "since",
+    "from",
+    "by"
+   ],
+   "answer": 1,
+   "why_bn": "শুরুর বিন্দু (Monday) বোঝাতে since বসে।"
+  },
+  {
+   "q": "The novel was written ____ a famous writer.",
+   "options": [
+    "by",
+    "with",
+    "from",
+    "of"
+   ],
+   "answer": 0,
+   "why_bn": "Passive voice-এ কর্তার আগে by বসে।"
+  },
+  {
+   "q": "My sister is married ____ an engineer.",
+   "options": [
+    "with",
+    "by",
+    "to",
+    "for"
+   ],
+   "answer": 2,
+   "why_bn": "married to ব্যবহৃত হয়।"
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "id": "with-clues",
+ "title": "Fill in the Gaps with Clues",
+ "title_bn": "উইথ ক্লুজ",
+ "intro_bn": "Clue দেওয়া শব্দ বাক্যের gap-এ ঠিকমতো বসাতে হয়। Grammar ও অর্থ দুটোই মিলাতে হয়।",
+ "sections": [
+  {
+   "h": "With clues পদ্ধতি কী",
+   "bn": "Gap-এর আগে-পরে দেখে সঠিক শব্দ বসানোই with clues। Clue box-এ দেওয়া শব্দ থেকে বেছে নিতে হয়।",
+   "points": [
+    "প্রথমে পুরো বাক্য পড়ে অর্থ বোঝো।",
+    "Gap-এর আগে ও পরের শব্দ দেখো: article, preposition, verb, noun কী লাগবে।",
+    "Clue box-এর শব্দগুলোর part of speech চেনো।",
+    "বসানোর পর বাক্যটি আবার পড়ে অর্থ ও grammar মিলিয়ে দেখো।"
+   ],
+   "examples": [
+    [
+     "He is a ____ boy. (clue: honest)",
+     "adjective লাগবে"
+    ],
+    [
+     "They ____ to school. (clue: go)",
+     "verb form লাগবে"
+    ]
+   ]
+  },
+  {
+   "h": "Part of speech চেনা",
+   "bn": "",
+   "points": [
+    "Article/adjective-এর পরে noun বসে: a beautiful ____ → garden।",
+    "Noun/pronoun-এর পরে verb বসতে পারে: She ____ → sings।",
+    "Be verb-এর পরে adjective বা V-ing/V3: He is ____ → tired।",
+    "Verb বা adjective-এর আগে adverb বসতে পারে: very ____ → carefully।",
+    "Preposition-এর পরে noun/pronoun/-ing: interested in ____ → music।"
+   ],
+   "examples": [
+    [
+     "She is very ____ . (clue: kind)",
+     "adjective kind"
+    ],
+    [
+     "He speaks ____ . (clue: clear)",
+     "clear → clearly (adverb)"
+    ]
+   ]
+  },
+  {
+   "h": "Tense ও agreement",
+   "bn": "",
+   "points": [
+    "Time word দেখো: yesterday, ago → Past; since, for → Perfect; every day → Present Indefinite।",
+    "Subject singular/plural কিনা দেখো: He/She/It-এ V1 + s।",
+    "Auxiliary-র পরে verb form ঠিক করো: have + V3, will + V1।",
+    "Modal-এর পরে সবসময় base verb।"
+   ],
+   "examples": [
+    [
+     "He ____ to school every day. (clue: go)",
+     "goes"
+    ],
+    [
+     "They ____ yesterday. (clue: arrive)",
+     "arrived"
+    ]
+   ]
+  },
+  {
+   "h": "Collocation ও Preposition",
+   "bn": "",
+   "points": [
+    "কিছু শব্দ একসঙ্গে বসে: make a mistake, take a decision, do homework।",
+    "Preposition মুখস্থ: fond of, good at, depend on, angry with।",
+    "Phrasal verb অর্থ বুঝে বসাও: look after (যত্ন নেওয়া), give up (ছাড়া)।",
+    "একই clue দুবার ব্যবহার করবে না, এবং সব clue বসানো হয়েছে কিনা মিলিয়ে দেখো।"
+   ],
+   "examples": [
+    [
+     "She is fond ____ music. (clue: of)",
+     "fond of"
+    ],
+    [
+     "We should ____ our parents. (clue: obey)",
+     "obey = verb"
+    ]
+   ]
+  },
+  {
+   "h": "Worked example",
+   "bn": "",
+   "points": [
+    "Passage: 'Rina is a ____ girl. She ____ to school every day. She is very ____ at English.' Clues: go, good, clever।",
+    "Gap 1: a-এর পরে noun-এর আগে adjective → clever।",
+    "Gap 2: she + every day → Present Indefinite → goes।",
+    "Gap 3: বাক্যটি যদি 'She is very ____ at English' হতো, তাহলে good বসত (good at)।"
+   ],
+   "examples": [
+    [
+     "Rina is a clever girl.",
+     "clever → adjective"
+    ],
+    [
+     "She goes to school every day.",
+     "goes → Present Indefinite"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "আগে part of speech ঠিক করো, তারপর শব্দ বসাও।",
+  "Time word ও subject দেখে verb-এর form ঠিক করো।",
+  "উত্তর বসিয়ে আবার পড়ে অর্থ মিলিয়ে নাও।"
+ ],
+ "practice": [
+  {
+   "q": "She is a ____ girl. (clues: beauty, beautiful, beautifully)",
+   "options": [
+    "beautifully",
+    "beautify",
+    "beauty",
+    "beautiful"
+   ],
+   "answer": 3,
+   "why_bn": "a ও noun-এর মাঝে adjective লাগে।"
+  },
+  {
+   "q": "He ____ to school every day. (clue: go)",
+   "options": [
+    "going",
+    "go",
+    "goes",
+    "went"
+   ],
+   "answer": 2,
+   "why_bn": "every day ও he-এর জন্য Present Indefinite goes।"
+  },
+  {
+   "q": "She speaks English ____. (clue: fluent)",
+   "options": [
+    "fluency",
+    "fluently",
+    "fluents",
+    "fluent"
+   ],
+   "answer": 1,
+   "why_bn": "verb-কে বর্ণনা করতে adverb লাগে।"
+  },
+  {
+   "q": "They ____ for two hours. (clue: wait, present perfect continuous)",
+   "options": [
+    "waited",
+    "wait",
+    "have been waiting",
+    "are waiting"
+   ],
+   "answer": 2,
+   "why_bn": "for two hours-এ Present Perfect Continuous।"
+  },
+  {
+   "q": "I am fond ____ reading. (clue: of)",
+   "options": [
+    "with",
+    "at",
+    "in",
+    "of"
+   ],
+   "answer": 3,
+   "why_bn": "fond of সঠিক collocation।"
+  },
+  {
+   "q": "He ____ a mistake yesterday. (clue: make)",
+   "options": [
+    "is making",
+    "makes",
+    "made",
+    "has made"
+   ],
+   "answer": 2,
+   "why_bn": "yesterday-এর জন্য Past Indefinite।"
+  },
+  {
+   "q": "Honesty is the ____ policy. (clue: good, better, best)",
+   "options": [
+    "best",
+    "well",
+    "good",
+    "better"
+   ],
+   "answer": 0,
+   "why_bn": "The-এর পরে superlative best।"
+  },
+  {
+   "q": "The man ____ the money. (clue: steal, past)",
+   "options": [
+    "stolen",
+    "steals",
+    "steal",
+    "stole"
+   ],
+   "answer": 3,
+   "why_bn": "Past Indefinite-এ stole।"
+  },
+  {
+   "q": "He has ____ his duty. (clue: neglect, past participle)",
+   "options": [
+    "neglects",
+    "neglected",
+    "neglecting",
+    "neglect"
+   ],
+   "answer": 1,
+   "why_bn": "has-এর পরে V3 neglected।"
+  },
+  {
+   "q": "The ____ of the river is wide. (clue: wide, width, widely)",
+   "options": [
+    "wide",
+    "width",
+    "widely",
+    "widen"
+   ],
+   "answer": 1,
+   "why_bn": "The-এর পরে noun লাগে, তাই width।"
+  }
+ ]
+}

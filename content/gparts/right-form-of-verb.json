@@ -1,0 +1,248 @@
+{
+ "id": "right-form-of-verb",
+ "title": "Right Form of Verb",
+ "title_bn": "রাইট ফর্ম অব ভার্ব",
+ "intro_bn": "বন্ধনীর verb-কে বাক্যের pattern অনুযায়ী ঠিক রূপে বসানোই right form of verb। আগে verb-এর আগে-পরের শব্দ দেখো।",
+ "sections": [
+  {
+   "h": "Gerund (-ing) ও Infinitive (to + V1)",
+   "bn": "কিছু verb-এর পরে -ing, কিছুর পরে to + verb বসে।",
+   "points": [
+    "-ing নেয়: enjoy, avoid, mind, finish, stop, give up, keep, practise, suggest, deny, consider।",
+    "to + V1 নেয়: want, hope, decide, plan, promise, refuse, learn, manage, offer, afford।",
+    "Preposition-এর পরে সবসময় -ing: He is fond of reading; Thank you for coming।",
+    "look forward to, be used to, object to-তে to হলো preposition, তাই পরে -ing: I look forward to meeting you।"
+   ],
+   "examples": [
+    [
+     "She enjoys singing.",
+     "enjoy + -ing"
+    ],
+    [
+     "He decided to leave.",
+     "decide + to"
+    ],
+    [
+     "I am looking forward to seeing you.",
+     "to = preposition"
+    ]
+   ]
+  },
+  {
+   "h": "Modal ও আরও কিছু pattern",
+   "bn": "",
+   "points": [
+    "Modal (can, could, may, might, shall, will, would, should, must) + base verb (V1): She can swim।",
+    "Let / make / help (someone) + base verb: He made me laugh।",
+    "had better + V1: You had better go now।",
+    "would rather + V1: I would rather stay here।",
+    "Do/does/did + V1: She does not know; Did you go?"
+   ],
+   "examples": [
+    [
+     "You must obey the rules.",
+     "modal + V1"
+    ],
+    [
+     "The teacher made him stand up.",
+     "make + V1"
+    ],
+    [
+     "We had better start early.",
+     "had better + V1"
+    ]
+   ]
+  },
+  {
+   "h": "Conditionals",
+   "bn": "",
+   "points": [
+    "Type 1 (সম্ভাব্য): If + Present Indefinite, will + V1: If it rains, we will stay home।",
+    "Type 2 (কাল্পনিক): If + Past Indefinite, would + V1: If I were a bird, I would fly।",
+    "Type 3 (অতীতের অসম্ভব): If + had + V3, would have + V3: If he had tried, he would have passed।",
+    "If clause-এ be verb কাল্পনিক হলে সব subject-এ were বসে।",
+    "Zero conditional: If + Present, Present: If you heat ice, it melts।"
+   ],
+   "examples": [
+    [
+     "If you study hard, you will succeed.",
+     "Type 1"
+    ],
+    [
+     "If I had a car, I would drive to work.",
+     "Type 2"
+    ],
+    [
+     "If she had known, she would have come.",
+     "Type 3"
+    ]
+   ]
+  },
+  {
+   "h": "Passive voice",
+   "bn": "",
+   "points": [
+    "Structure: be + V3 (Past Participle)।",
+    "Present: is/am/are + V3; Past: was/were + V3; Future: will be + V3।",
+    "Perfect: has/have/had been + V3; Continuous: is/was being + V3।",
+    "Modal passive: can/must/should + be + V3: The work must be done।"
+   ],
+   "examples": [
+    [
+     "The letter was written by Rina.",
+     "Past passive"
+    ],
+    [
+     "The homework has been done.",
+     "Perfect passive"
+    ],
+    [
+     "This rule should be followed.",
+     "Modal passive"
+    ]
+   ]
+  },
+  {
+   "h": "Wish, as if, it is time",
+   "bn": "",
+   "points": [
+    "wish + Past Indefinite (বর্তমানে অপূর্ণ ইচ্ছা): I wish I had a car; be verb-এ were: I wish I were rich।",
+    "wish + had + V3 (অতীতের আক্ষেপ): I wish I had studied harder।",
+    "as if / as though + Past (কাল্পনিক তুলনা): He talks as if he knew everything।",
+    "It is time + Past Indefinite: It is time we left।",
+    "It is time + to + V1: It is time to go।"
+   ],
+   "examples": [
+    [
+     "I wish I were a doctor.",
+     "বর্তমানের অপূর্ণ ইচ্ছা"
+    ],
+    [
+     "She behaves as if she were the owner.",
+     "as if + were"
+    ],
+    [
+     "It is time we went to bed.",
+     "it is time + Past"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "Verb-এর আগে preposition থাকলে -ing, modal থাকলে V1।",
+  "Wish ও as if-এর পরে বর্তমানের জন্য Past form ব্যবহার করো।",
+  "If clause-এ will/would বসে না; এটি main clause-এ বসে।"
+ ],
+ "practice": [
+  {
+   "q": "He avoided ____ the question.",
+   "options": [
+    "answered",
+    "answer",
+    "answering",
+    "to answer"
+   ],
+   "answer": 2,
+   "why_bn": "avoid-এর পরে -ing বসে।"
+  },
+  {
+   "q": "She decided ____ abroad.",
+   "options": [
+    "to go",
+    "go",
+    "gone",
+    "going"
+   ],
+   "answer": 0,
+   "why_bn": "decide-এর পরে to + V1 বসে।"
+  },
+  {
+   "q": "You had better ____ a doctor.",
+   "options": [
+    "see",
+    "saw",
+    "to see",
+    "seeing"
+   ],
+   "answer": 0,
+   "why_bn": "had better-এর পরে base verb বসে।"
+  },
+  {
+   "q": "I look forward to ____ you.",
+   "options": [
+    "meets",
+    "have met",
+    "meet",
+    "meeting"
+   ],
+   "answer": 3,
+   "why_bn": "look forward to-তে to preposition, তাই -ing।"
+  },
+  {
+   "q": "If it ____ tomorrow, we will cancel the picnic.",
+   "options": [
+    "will rain",
+    "rains",
+    "rained",
+    "would rain"
+   ],
+   "answer": 1,
+   "why_bn": "If clause-এ future অর্থে Present Indefinite হয়।"
+  },
+  {
+   "q": "I wish I ____ a bird.",
+   "options": [
+    "were",
+    "will be",
+    "am",
+    "was"
+   ],
+   "answer": 0,
+   "why_bn": "wish-এর পরে কাল্পনিক অর্থে were বসে।"
+  },
+  {
+   "q": "The window ____ by the boy yesterday.",
+   "options": [
+    "has broke",
+    "broke",
+    "was broken",
+    "is broken"
+   ],
+   "answer": 2,
+   "why_bn": "Passive-এ be + V3; yesterday-র জন্য was broken।"
+  },
+  {
+   "q": "It is time we ____ home.",
+   "options": [
+    "going",
+    "will go",
+    "go",
+    "went"
+   ],
+   "answer": 3,
+   "why_bn": "It is time-এর পরে Past Indefinite বসে।"
+  },
+  {
+   "q": "He talks as if he ____ everything.",
+   "options": [
+    "knows",
+    "knew",
+    "will know",
+    "has known"
+   ],
+   "answer": 1,
+   "why_bn": "as if-এর পরে কাল্পনিক অর্থে Past form বসে।"
+  },
+  {
+   "q": "If I had known the truth, I ____ you.",
+   "options": [
+    "will tell",
+    "told",
+    "would tell",
+    "would have told"
+   ],
+   "answer": 3,
+   "why_bn": "Type 3-এ would have + V3।"
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "id": "tenses",
+ "title": "Tenses",
+ "title_bn": "টেন্স",
+ "intro_bn": "Tense দিয়ে কাজ কখন ঘটে ও কোন অবস্থায় আছে তা বোঝানো হয়। মোট ১২টি tense আছে।",
+ "sections": [
+  {
+   "h": "Present Indefinite ও Present Continuous",
+   "bn": "",
+   "points": [
+    "Present Indefinite: Sub + V1 (he/she/it হলে V1+s/es)। ব্যবহার: চিরন্তন সত্য, অভ্যাস। Signal: always, usually, every day, often।",
+    "Present Continuous: Sub + am/is/are + V-ing। ব্যবহার: এখন চলছে এমন কাজ। Signal: now, at present, at this moment, look!",
+    "Stative verb (know, like, love, want) সাধারণত continuous হয় না।"
+   ],
+   "examples": [
+    [
+     "The sun rises in the east.",
+     "চিরন্তন সত্য"
+    ],
+    [
+     "She goes to school every day.",
+     "অভ্যাস"
+    ],
+    [
+     "They are playing football now.",
+     "এখন চলছে"
+    ],
+    [
+     "Look! It is raining.",
+     "Look! signal"
+    ]
+   ]
+  },
+  {
+   "h": "Present Perfect ও Present Perfect Continuous",
+   "bn": "",
+   "points": [
+    "Present Perfect: Sub + have/has + V3। ব্যবহার: অতীতে শুরু হয়ে ফল এখনো প্রাসঙ্গিক। Signal: already, just, yet, ever, never, recently।",
+    "Present Perfect Continuous: Sub + have/has been + V-ing। ব্যবহার: অতীতে শুরু হয়ে এখনো চলছে। Signal: since, for।",
+    "since + নির্দিষ্ট সময়ের শুরু (since 2020, since morning); for + সময়ের দৈর্ঘ্য (for two years)।",
+    "already (ইতিমধ্যে) ও just (এইমাত্র) affirmative-এ; yet প্রশ্ন ও না-বোধকে বসে।",
+    "ago-এর সঙ্গে Past Indefinite হয়: He came two days ago।"
+   ],
+   "examples": [
+    [
+     "I have already finished my homework.",
+     "already"
+    ],
+    [
+     "Have you eaten yet?",
+     "yet প্রশ্নে"
+    ],
+    [
+     "He has lived here since 2015.",
+     "since"
+    ],
+    [
+     "She has been studying for three hours.",
+     "for"
+    ]
+   ]
+  },
+  {
+   "h": "Past Indefinite ও Past Continuous",
+   "bn": "",
+   "points": [
+    "Past Indefinite: Sub + V2। ব্যবহার: অতীতের নির্দিষ্ট সময়ের কাজ। Signal: yesterday, last week, ago, in 1971।",
+    "Past Continuous: Sub + was/were + V-ing। ব্যবহার: অতীতে কোনো সময়ে চলছিল।",
+    "দুটি কাজ একসাথে হলে: যেটি চলছিল তাতে Past Continuous, যেটি হঠাৎ ঘটল তাতে Past Indefinite (when/while)।"
+   ],
+   "examples": [
+    [
+     "We won the match last Sunday.",
+     "নির্দিষ্ট অতীত"
+    ],
+    [
+     "He left two hours ago.",
+     "ago"
+    ],
+    [
+     "I was reading when the phone rang.",
+     "চলছিল + হঠাৎ ঘটল"
+    ],
+    [
+     "They were playing at 5 pm yesterday.",
+     "অতীতে চলছিল"
+    ]
+   ]
+  },
+  {
+   "h": "Past Perfect ও Past Perfect Continuous",
+   "bn": "",
+   "points": [
+    "Past Perfect: Sub + had + V3। অতীতের দুই কাজের আগেরটিতে বসে। Signal: before, after, already, by the time।",
+    "Past Perfect Continuous: Sub + had been + V-ing। অতীতের কোনো সময় পর্যন্ত চলছিল। Signal: since, for।",
+    "Before-এর আগে Past Perfect, পরে Past Indefinite; After-এর আগে Past Perfect, পরে Past Indefinite।"
+   ],
+   "examples": [
+    [
+     "The patient had died before the doctor came.",
+     "আগের কাজ had died"
+    ],
+    [
+     "She had finished the work when I arrived.",
+     "had finished"
+    ],
+    [
+     "He had been working for two hours when I met him.",
+     "had been working"
+    ],
+    [
+     "They had been waiting since morning.",
+     "since"
+    ]
+   ]
+  },
+  {
+   "h": "Future Indefinite ও Future Continuous",
+   "bn": "",
+   "points": [
+    "Future Indefinite: Sub + shall/will + V1। ব্যবহার: ভবিষ্যতের কাজ বা সিদ্ধান্ত। Signal: tomorrow, next week, soon।",
+    "Future Continuous: Sub + shall/will + be + V-ing। ব্যবহার: ভবিষ্যতের কোনো সময়ে চলতে থাকবে।",
+    "If/when/before/after ইত্যাদি clause-এ ভবিষ্যৎ বোঝাতে Present Indefinite হয়: If it rains, we will stay।"
+   ],
+   "examples": [
+    [
+     "I will call you tomorrow.",
+     "Future Indefinite"
+    ],
+    [
+     "It will rain soon.",
+     "Future Indefinite"
+    ],
+    [
+     "I will be waiting at 8 pm tomorrow.",
+     "Future Continuous"
+    ],
+    [
+     "They will be travelling next Monday.",
+     "Future Continuous"
+    ]
+   ]
+  },
+  {
+   "h": "Future Perfect ও Future Perfect Continuous",
+   "bn": "",
+   "points": [
+    "Future Perfect: Sub + shall/will + have + V3। ভবিষ্যতের কোনো সময়ের আগে শেষ হবে। Signal: by, by the time, before।",
+    "Future Perfect Continuous: Sub + shall/will + have been + V-ing। ভবিষ্যতের কোনো সময় পর্যন্ত চলতে থাকবে। Signal: for, by।",
+    "এই দুই tense পরীক্ষায় কম আসে, তবে structure মুখস্থ রাখো।"
+   ],
+   "examples": [
+    [
+     "I will have finished the work by 6 pm.",
+     "Future Perfect"
+    ],
+    [
+     "She will have left before you arrive.",
+     "Future Perfect"
+    ],
+    [
+     "By June, he will have been teaching for ten years.",
+     "Future Perfect Continuous"
+    ],
+    [
+     "We will have been living here for five years next month.",
+     "Future Perfect Continuous"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "Since/for থাকলে সাধারণত Perfect বা Perfect Continuous tense হয়।",
+  "Ago বা yesterday থাকলে Past Indefinite ব্যবহার করো; Present Perfect নয়।",
+  "Tense ঠিক করতে আগে signal word খোঁজো।"
+ ],
+ "practice": [
+  {
+   "q": "He ____ in Dhaka since 2010.",
+   "options": [
+    "is living",
+    "lives",
+    "has lived",
+    "lived"
+   ],
+   "answer": 2,
+   "why_bn": "since থাকলে Present Perfect হয়।"
+  },
+  {
+   "q": "She left the house two hours ____.",
+   "options": [
+    "ago",
+    "before",
+    "since",
+    "for"
+   ],
+   "answer": 0,
+   "why_bn": "অতীতে কতক্ষণ আগে বোঝাতে ago বসে।"
+  },
+  {
+   "q": "The sun ____ in the east.",
+   "options": [
+    "is rising",
+    "rose",
+    "rise",
+    "rises"
+   ],
+   "answer": 3,
+   "why_bn": "চিরন্তন সত্যে Present Indefinite; singular subject-এ V1+s।"
+  },
+  {
+   "q": "I ____ my lunch already.",
+   "options": [
+    "will have",
+    "have had",
+    "had",
+    "am having"
+   ],
+   "answer": 1,
+   "why_bn": "already-এর সঙ্গে Present Perfect বসে।"
+  },
+  {
+   "q": "When I reached the station, the train ____.",
+   "options": [
+    "has left",
+    "had left",
+    "leaves",
+    "left"
+   ],
+   "answer": 1,
+   "why_bn": "আগের কাজ বোঝাতে Past Perfect had left।"
+  },
+  {
+   "q": "Look! The baby ____.",
+   "options": [
+    "slept",
+    "has slept",
+    "sleeps",
+    "is sleeping"
+   ],
+   "answer": 3,
+   "why_bn": "Look! বর্তমানে চলছে এমন কাজ বোঝায়।"
+  },
+  {
+   "q": "They ____ for two hours when it began to rain.",
+   "options": [
+    "have been walking",
+    "walk",
+    "were walking",
+    "had been walking"
+   ],
+   "answer": 3,
+   "why_bn": "বৃষ্টি শুরুর আগে থেকে হাঁটা চলছিল, তাই Past Perfect Continuous।"
+  },
+  {
+   "q": "By next year, I ____ my degree.",
+   "options": [
+    "will have completed",
+    "completed",
+    "am completing",
+    "will complete"
+   ],
+   "answer": 0,
+   "why_bn": "by next year-এর আগে শেষ হবে, তাই Future Perfect।"
+  },
+  {
+   "q": "I was reading when my friend ____.",
+   "options": [
+    "comes",
+    "came",
+    "has come",
+    "had come"
+   ],
+   "answer": 1,
+   "why_bn": "হঠাৎ ঘটা কাজে Past Indefinite বসে।"
+  },
+  {
+   "q": "She ____ English for five years.",
+   "options": [
+    "learn",
+    "will learn",
+    "has been learning",
+    "is learning"
+   ],
+   "answer": 2,
+   "why_bn": "for five years-এর সঙ্গে চলমান কাজে Present Perfect Continuous।"
+  }
+ ]
+}

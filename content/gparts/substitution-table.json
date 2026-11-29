@@ -1,0 +1,231 @@
+{
+ "id": "substitution-table",
+ "title": "Substitution Table",
+ "title_bn": "সাবস্টিটিউশন টেবিল",
+ "intro_bn": "Table-এর column থেকে শব্দ নিয়ে সঠিক বাক্য বানানোই substitution table। Subject, verb ও tense-এর মিল দেখলে সহজে করা যায়।",
+ "sections": [
+  {
+   "h": "Substitution table কী",
+   "bn": "Table-এর বিভিন্ন column থেকে একটি করে শব্দ নিয়ে সঠিক বাক্য গঠন করতে হয়।",
+   "points": [
+    "Table-এ সাধারণত Subject, Verb, Object/Complement, Adverb/Place থাকে।",
+    "বাম থেকে ডানে column ধরে এক এক করে শব্দ নিতে হয়।",
+    "প্রতিটি column থেকে ঠিক একটি শব্দ বসাও।",
+    "বাক্য অর্থপূর্ণ ও grammar-সম্মত কিনা দেখো।"
+   ],
+   "examples": [
+    [
+     "He / goes / to school / daily.",
+     "Subject + Verb + Place + Time"
+    ],
+    [
+     "He goes to school daily.",
+     "পূর্ণ বাক্য"
+    ]
+   ]
+  },
+  {
+   "h": "Step by step পদ্ধতি",
+   "bn": "",
+   "points": [
+    "Step 1: Subject বেছে নাও।",
+    "Step 2: Subject অনুযায়ী verb নাও (singular হলে s/es)।",
+    "Step 3: Verb-এর পরে object বা complement বসাও।",
+    "Step 4: শেষে place বা time বসাও।",
+    "Step 5: প্রথম অক্ষর বড় হাতের ও শেষে full stop দাও।"
+   ],
+   "examples": [
+    [
+     "The boys / play / football / in the field.",
+     "The boys play football in the field."
+    ],
+    [
+     "She / reads / a book / every night.",
+     "She reads a book every night."
+    ]
+   ]
+  },
+  {
+   "h": "Worked examples",
+   "bn": "",
+   "points": [
+    "Subject column: I, You, He, They।",
+    "Verb column: like, likes, liked, is liking।",
+    "I-এর সঙ্গে like, He-র সঙ্গে likes; I like, He likes।",
+    "অর্থের মিল রাখো: I like mangoes (✓), I eat the sky (✗ অর্থহীন)।"
+   ],
+   "examples": [
+    [
+     "I like mangoes.",
+     "I + like"
+    ],
+    [
+     "He likes mangoes.",
+     "He + likes"
+    ],
+    [
+     "They liked mangoes.",
+     "Past"
+    ]
+   ]
+  },
+  {
+   "h": "সাধারণ ভুল",
+   "bn": "",
+   "points": [
+    "Subject-verb agreement ভুল করা: ✗ He go; ✓ He goes।",
+    "Column থেকে দুটি verb নিয়ে ফেলা: ✗ He is goes।",
+    "Preposition ভুল বসানো: ✗ goes at school; ✓ goes to school।",
+    "Tense মেলাতে ভুল: ✗ He goes yesterday; ✓ He went yesterday।",
+    "Capital letter ও punctuation ভুলে যাওয়া।"
+   ],
+   "examples": [
+    [
+     "✓ She goes to college.",
+     "ঠিক"
+    ],
+    [
+     "✗ She go to college.",
+     "ভুল: goes হবে"
+    ]
+   ]
+  },
+  {
+   "h": "পরীক্ষার কৌশল",
+   "bn": "",
+   "points": [
+    "Table-এ দেওয়া সব column থেকে অন্তত একটি শব্দ নাও।",
+    "Time word দেখে tense ঠিক করো: yesterday → past।",
+    "পরিষ্কার হাতে পূর্ণ বাক্য লেখো।",
+    "সময় বেশি হলে একই table থেকে একাধিক বাক্য লিখতে পারো।"
+   ],
+   "examples": [
+    [
+     "We / went / to the park / yesterday.",
+     "We went to the park yesterday."
+    ],
+    [
+     "The teacher / is teaching / grammar / now.",
+     "The teacher is teaching grammar now."
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "Subject দেখে verb ঠিক করো।",
+  "Tense-এর clue (yesterday, now, every day) খুঁজে নাও।",
+  "বাক্য লেখার পর আবার পড়ে ভুল দেখো।"
+ ],
+ "practice": [
+  {
+   "q": "Which sentence is correct? (Table: He / go, goes / to school)",
+   "options": [
+    "He going to school.",
+    "He gone to school.",
+    "He go to school.",
+    "He goes to school."
+   ],
+   "answer": 3,
+   "why_bn": "He-র সঙ্গে goes বসে।"
+  },
+  {
+   "q": "Choose the correct sentence.",
+   "options": [
+    "They play cricket.",
+    "They is playing cricket.",
+    "They plays are cricket.",
+    "They plays cricket."
+   ],
+   "answer": 0,
+   "why_bn": "They plural, তাই play।"
+  },
+  {
+   "q": "Which is correct? (Time: yesterday)",
+   "options": [
+    "She goes to market yesterday.",
+    "She went to market yesterday.",
+    "She is going to market yesterday.",
+    "She go to market yesterday."
+   ],
+   "answer": 1,
+   "why_bn": "yesterday-এর জন্য Past Indefinite।"
+  },
+  {
+   "q": "A substitution table sentence must have ____.",
+   "options": [
+    "one word from each column",
+    "two words from one column",
+    "no verb",
+    "random words"
+   ],
+   "answer": 0,
+   "why_bn": "প্রতি column থেকে একটি করে শব্দ নিতে হয়।"
+  },
+  {
+   "q": "Which sentence is correct?",
+   "options": [
+    "I goes to school.",
+    "I going to school.",
+    "I am go to school.",
+    "I go to school."
+   ],
+   "answer": 3,
+   "why_bn": "I-এর সঙ্গে go বসে।"
+  },
+  {
+   "q": "Which is correct?",
+   "options": [
+    "The boys playing now are.",
+    "The boys is playing now.",
+    "The boys are playing now.",
+    "The boys plays now."
+   ],
+   "answer": 2,
+   "why_bn": "Plural subject-এ are + V-ing।"
+  },
+  {
+   "q": "Choose the correct preposition: She goes ____ school.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": 3,
+   "why_bn": "go to school সঠিক।"
+  },
+  {
+   "q": "Which sentence is correct?",
+   "options": [
+    "He have a book.",
+    "He has a book.",
+    "He having a book.",
+    "He haves a book."
+   ],
+   "answer": 1,
+   "why_bn": "He-র সঙ্গে has বসে।"
+  },
+  {
+   "q": "Correct sentence:",
+   "options": [
+    "We are happy yesterday.",
+    "We was happy yesterday.",
+    "We were happy yesterday.",
+    "We is happy yesterday."
+   ],
+   "answer": 2,
+   "why_bn": "We-এর সঙ্গে past-এ were।"
+  },
+  {
+   "q": "Correct sentence:",
+   "options": [
+    "She reading a book every night.",
+    "She reads books every nights.",
+    "She reads a book every night.",
+    "She read a book every night."
+   ],
+   "answer": 2,
+   "why_bn": "every night-এ Present Indefinite; She reads।"
+  }
+ ]
+}

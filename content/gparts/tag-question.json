@@ -1,0 +1,305 @@
+{
+ "id": "tag-question",
+ "title": "Tag Questions",
+ "title_bn": "ট্যাগ প্রশ্ন (Tag Question)",
+ "intro_bn": "Tag question বাক্যের শেষে বসা ছোট প্রশ্ন, যা কথার সত্যতা যাচাই বা সম্মতি চাইতে ব্যবহৃত হয়। কয়েকটি স্থির নিয়ম জানলেই সহজে সমাধান করা যায়।",
+ "sections": [
+  {
+   "h": "Basic Rules",
+   "bn": "Tag question হল বাক্যের শেষে ছোট প্রশ্ন, যা নিশ্চিত হতে বা সম্মতি চাইতে ব্যবহৃত হয়।",
+   "points": [
+    "Statement affirmative হলে tag negative: She is a doctor, isn't she?",
+    "Statement negative হলে tag affirmative: She is not a doctor, is she?",
+    "Tag-এ সবসময় short form (isn't, don't) ও pronoun ব্যবহার হয়; noun বসে না।",
+    "Statement-এর auxiliary (is, are, was, were, has, have, had, can, will, would, shall, should) tag-এ ফিরে আসে।",
+    "Noun subject-কে pronoun করতে হয়: Rina and Sumi are friends, aren't they?",
+    "Tag-এর শেষে প্রশ্নচিহ্ন (?) বসে এবং আগে comma থাকে।"
+   ],
+   "examples": [
+    [
+     "The boy is clever, isn't he?",
+     "ছেলেটি মেধাবী, তাই না?"
+    ],
+    [
+     "They are not here, are they?",
+     "তারা এখানে নেই, তাই না?"
+    ],
+    [
+     "She can swim, can't she?",
+     "সে সাঁতার জানে, তাই না?"
+    ],
+    [
+     "Rina and Sumi are friends, aren't they?",
+     "রিনা ও সুমি বন্ধু, তাই না?"
+    ]
+   ]
+  },
+  {
+   "h": "do / does / did Rule",
+   "bn": "Statement-এ auxiliary না থাকলে (simple present/past) do, does, did ব্যবহার হয়।",
+   "points": [
+    "Simple present, I/you/we/they/plural subject → don't: They play, don't they?",
+    "Simple present, he/she/it/singular subject → doesn't: He plays, doesn't he?",
+    "Simple past (V2) → didn't: He went home, didn't he?",
+    "Negative statement হলে do/does/did positive হয়: He doesn't play, does he?",
+    "Main verb 'have' (মালিকানা) হলে do-form-ও ব্যবহৃত হয়: You have a car, don't you?",
+    "Everything/this/that-এর জন্য tag-এ it বসে: This is your pen, isn't it?"
+   ],
+   "examples": [
+    [
+     "You like tea, don't you?",
+     "তুমি চা পছন্দ করো, তাই না?"
+    ],
+    [
+     "She sings well, doesn't she?",
+     "সে ভালো গায়, তাই না?"
+    ],
+    [
+     "He went home, didn't he?",
+     "সে বাড়ি গেছে, তাই না?"
+    ],
+    [
+     "They don't smoke, do they?",
+     "তারা ধূমপান করে না, তাই না?"
+    ]
+   ]
+  },
+  {
+   "h": "Special Cases: I am, Let's, Imperative",
+   "bn": "",
+   "points": [
+    "I am ... → aren't I? : I am late, aren't I?",
+    "I am not ... → am I? : I am not late, am I?",
+    "Let's ... (প্রস্তাব) → shall we? : Let's go, shall we?",
+    "Let me/him/them ... (অনুমতি) → will you? : Let him go, will you?",
+    "Imperative (আদেশ/অনুরোধ) → will you? : Open the door, will you? (won't you/can you-ও চলে)",
+    "Don't ... (নিষেধ) → will you? : Don't be late, will you?"
+   ],
+   "examples": [
+    [
+     "I am your friend, aren't I?",
+     "আমি তোমার বন্ধু, তাই না?"
+    ],
+    [
+     "Let's play cricket, shall we?",
+     "চলো ক্রিকেট খেলি, কেমন?"
+    ],
+    [
+     "Close the window, will you?",
+     "জানালাটি বন্ধ করো, করবে?"
+    ],
+    [
+     "Don't make a noise, will you?",
+     "গোলমাল করো না, কেমন?"
+    ]
+   ]
+  },
+  {
+   "h": "There, Indefinite Pronouns and Negative Words",
+   "bn": "",
+   "points": [
+    "There is/are ... → isn't/aren't there? : There is a pen, isn't there?",
+    "Everyone, everybody, someone, somebody, anyone, no one, nobody → they: Everybody came, didn't they?",
+    "Everything, something, nothing, anything → it: Everything is fine, isn't it?",
+    "Nobody, no one, nothing, none, neither, never, seldom, rarely, hardly, scarcely, barely, little, few অর্থে negative; তাই tag positive।",
+    "Negative-অর্থের শব্দের পর tag positive: He hardly works, does he?",
+    "No one/nobody/none-এর verb positive থাকলেও tag positive: Nobody came, did they?"
+   ],
+   "examples": [
+    [
+     "There is a pen on the desk, isn't there?",
+     "ডেস্কে একটি কলম আছে, তাই না?"
+    ],
+    [
+     "Everyone is present, aren't they?",
+     "সবাই উপস্থিত, তাই না?"
+    ],
+    [
+     "Nobody was absent, were they?",
+     "কেউ অনুপস্থিত ছিল না, তাই না?"
+    ],
+    [
+     "He never tells a lie, does he?",
+     "সে কখনো মিথ্যা বলে না, তাই না?"
+    ],
+    [
+     "She hardly speaks, does she?",
+     "সে কদাচিৎ কথা বলে, তাই না?"
+    ]
+   ]
+  },
+  {
+   "h": "Modals and Special Verbs",
+   "bn": "",
+   "points": [
+    "will → won't, shall → shan't, would → wouldn't, can → can't, could → couldn't।",
+    "must (বাধ্যবাধকতা বা অনুমান) → mustn't he? : He must be tired, mustn't he?",
+    "ought to → oughtn't: He ought to help, oughtn't he?",
+    "used to → didn't: He used to smoke, didn't he?",
+    "had better → hadn't: You had better go, hadn't you?",
+    "need/dare (modal, negative) → need/dare: He needn't go, need he? ; need/dare (main verb) → do/does/did: He needs help, doesn't he?"
+   ],
+   "examples": [
+    [
+     "He will come, won't he?",
+     "সে আসবে, তাই না?"
+    ],
+    [
+     "You must obey the rule, mustn't you?",
+     "তোমাকে নিয়ম মানতে হবে, তাই না?"
+    ],
+    [
+     "She used to sing, didn't she?",
+     "সে আগে গান গাইত, তাই না?"
+    ],
+    [
+     "You had better rest, hadn't you?",
+     "তোমার বিশ্রাম নেওয়া ভালো, তাই না?"
+    ]
+   ]
+  },
+  {
+   "h": "Perfect Tenses and Other Patterns",
+   "bn": "",
+   "points": [
+    "has/have/had + V3 → hasn't/haven't/hadn't: She has left, hasn't she?",
+    "Past continuous → wasn't/weren't: They were playing, weren't they?",
+    "Statement-এ not থাকলে tag positive; no/never থাকলেও positive।",
+    "Sentence-এর মধ্যে হালকা negative শব্দ (hardly, scarcely) থাকলে negative বলে ধরা হয়।",
+    "Compound subject (and দ্বারা যুক্ত) → they; one → one (formal)/you।",
+    "Tag question পরীক্ষায় সবসময় main clause-এর auxiliary ও subject দেখে ঠিক করো।"
+   ],
+   "examples": [
+    [
+     "She has finished the work, hasn't she?",
+     "সে কাজ শেষ করেছে, তাই না?"
+    ],
+    [
+     "The students were reading, weren't they?",
+     "ছাত্ররা পড়ছিল, তাই না?"
+    ],
+    [
+     "He had left, hadn't he?",
+     "সে চলে গিয়েছিল, তাই না?"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "Statement positive হলে tag negative, negative হলে tag positive — এটাই প্রধান নিয়ম।",
+  "I am → aren't I?, Let's → shall we?, Imperative → will you? এই তিনটি সবসময় মনে রাখো।",
+  "Nobody/no one/never/hardly/seldom থাকলে tag positive হবে।"
+ ],
+ "practice": [
+  {
+   "q": "She is a doctor, ____?",
+   "options": [
+    "is she",
+    "isn't she",
+    "doesn't she",
+    "wasn't she"
+   ],
+   "answer": 1,
+   "why_bn": "Positive statement-এ negative tag; auxiliary is।"
+  },
+  {
+   "q": "They don't play cricket, ____?",
+   "options": [
+    "don't they",
+    "didn't they",
+    "do they",
+    "are they"
+   ],
+   "answer": 2,
+   "why_bn": "Negative statement-এ positive tag: do they?"
+  },
+  {
+   "q": "He went to school, ____?",
+   "options": [
+    "didn't he",
+    "doesn't he",
+    "wasn't he",
+    "hadn't he"
+   ],
+   "answer": 0,
+   "why_bn": "Simple past-এর tag didn't।"
+  },
+  {
+   "q": "I am late, ____?",
+   "options": [
+    "am I",
+    "amn't I",
+    "isn't I",
+    "aren't I"
+   ],
+   "answer": 3,
+   "why_bn": "I am-এর tag aren't I।"
+  },
+  {
+   "q": "Let's sing a song, ____?",
+   "options": [
+    "will you",
+    "shall we",
+    "won't we",
+    "do we"
+   ],
+   "answer": 1,
+   "why_bn": "Let's-এর tag shall we।"
+  },
+  {
+   "q": "Open the window, ____?",
+   "options": [
+    "will you",
+    "isn't it",
+    "don't you",
+    "shall we"
+   ],
+   "answer": 0,
+   "why_bn": "Imperative-এর tag will you।"
+  },
+  {
+   "q": "Nobody was absent, ____?",
+   "options": [
+    "wasn't he",
+    "was he",
+    "weren't they",
+    "were they"
+   ],
+   "answer": 3,
+   "why_bn": "Nobody-র জন্য they এবং negative অর্থে positive tag।"
+  },
+  {
+   "q": "He hardly speaks in class, ____?",
+   "options": [
+    "does he",
+    "doesn't he",
+    "did he",
+    "isn't he"
+   ],
+   "answer": 0,
+   "why_bn": "hardly negative অর্থের, তাই positive tag।"
+  },
+  {
+   "q": "You had better go now, ____?",
+   "options": [
+    "didn't you",
+    "hadn't you",
+    "haven't you",
+    "wouldn't you"
+   ],
+   "answer": 1,
+   "why_bn": "had better-এর tag hadn't।"
+  },
+  {
+   "q": "There is some milk in the cup, ____?",
+   "options": [
+    "isn't there",
+    "isn't it",
+    "is there",
+    "doesn't there"
+   ],
+   "answer": 0,
+   "why_bn": "There is-এর tag isn't there।"
+  }
+ ]
+}

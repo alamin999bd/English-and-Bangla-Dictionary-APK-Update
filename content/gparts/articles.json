@@ -1,0 +1,225 @@
+{
+ "id": "articles",
+ "title": "Articles",
+ "title_bn": "আর্টিকেল",
+ "intro_bn": "A, An ও The হলো article। Noun-এর আগে কোনটি বসবে বা কিছুই বসবে না তা কয়েকটি নিয়ম দিয়ে ঠিক হয়।",
+ "sections": [
+  {
+   "h": "A ও An",
+   "bn": "A/An অনির্দিষ্ট singular countable noun-এর আগে বসে।",
+   "points": [
+    "Consonant sound দিয়ে শুরু হলে a: a book, a university, a European, a one-taka note।",
+    "Vowel sound দিয়ে শুরু হলে an: an apple, an hour, an honest man, an MP।",
+    "বানান নয়, উচ্চারণ দেখো: university-র শুরুতে 'ইউ' ধ্বনি, তাই a university; hour-এ h silent, তাই an hour।",
+    "A/An শুধু singular countable noun-এর আগে বসে; plural বা uncountable-এর আগে নয়।"
+   ],
+   "examples": [
+    [
+     "She is an honest girl.",
+     "honest-এর h silent"
+    ],
+    [
+     "He goes to a university.",
+     "ইউ ধ্বনি"
+    ],
+    [
+     "I saw an elephant.",
+     "vowel sound"
+    ]
+   ]
+  },
+  {
+   "h": "The ব্যবহারের নিয়ম",
+   "bn": "The নির্দিষ্ট কিছু বোঝায়।",
+   "points": [
+    "আগে উল্লেখ করা বা সবার জানা noun-এর আগে: I bought a pen. The pen is blue।",
+    "অদ্বিতীয় বস্তু: the sun, the moon, the earth, the sky।",
+    "Superlative degree ও ordinal number-এর আগে: the best, the first।",
+    "নদী, সাগর, পর্বতমালা, দ্বীপপুঞ্জ: the Padma, the Pacific, the Himalayas।",
+    "ধর্মগ্রন্থ, সংবাদপত্র, জাহাজ: the Quran, the Daily Star।",
+    "Adjective-এর আগে বসে সম্প্রদায় বোঝালে: the poor, the rich।"
+   ],
+   "examples": [
+    [
+     "The sun rises in the east.",
+     "অদ্বিতীয় বস্তু"
+    ],
+    [
+     "She is the best student in the class.",
+     "superlative"
+    ],
+    [
+     "The Padma is a big river.",
+     "নদীর নাম"
+    ]
+   ]
+  },
+  {
+   "h": "Zero article (কোনো article নয়)",
+   "bn": "",
+   "points": [
+    "ব্যক্তি, শহর ও দেশের নাম (বহুবচন বা group না হলে): Bangladesh, Dhaka, Rahim।",
+    "ভাষা, রং, খেলা, ঋতু, খাবারের সাধারণ নাম: English, red, football, summer, rice।",
+    "Abstract ও material noun সাধারণ অর্থে: Honesty is the best policy; Gold is costly।",
+    "By + যানবাহন: by bus, by train। Meal-এর নাম: have breakfast।",
+    "Go to school/bed/college/hospital/prison নিজস্ব উদ্দেশ্যে গেলে article লাগে না।"
+   ],
+   "examples": [
+    [
+     "English is an international language.",
+     "ভাষার নাম"
+    ],
+    [
+     "He goes to school by bus.",
+     "school ও by bus"
+    ],
+    [
+     "Honesty is a virtue.",
+     "abstract noun"
+    ]
+   ]
+  },
+  {
+   "h": "সাধারণ ভুল ও পার্থক্য",
+   "bn": "",
+   "points": [
+    "Common noun-এর আগে a/an বসে; plural হলে কিছুই নয় অথবা the।",
+    "Each, every, this, my ইত্যাদির পরে article বসে না: ✗ my the book।",
+    "Only/same-এর আগে the: the only son, the same book।",
+    "Proper noun-এর আগে the সাধারণত বসে না; তবে the Rahims বা the Bangladesh Bank (প্রতিষ্ঠান) হতে পারে।",
+    "A/An-এর অর্থ প্রতি: twice a week; Few vs a few vs the few: a few = কিছু, few = প্রায় নেই।"
+   ],
+   "examples": [
+    [
+     "He is the only son of his parents.",
+     "only-এর আগে the"
+    ],
+    [
+     "I meet him twice a week.",
+     "a = per"
+    ],
+    [
+     "A few friends came to see me.",
+     "a few = কিছু"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "a/an নির্ধারণ করো উচ্চারণ দেখে, বানান দেখে নয়।",
+  "Superlative-এর আগে প্রায় সবসময় the বসে।",
+  "বুঝতে না পারলে ভাবো: noun নির্দিষ্ট কিছু বোঝায় কি না।"
+ ],
+ "practice": [
+  {
+   "q": "She is ____ honest woman.",
+   "options": [
+    "no article",
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": 2,
+   "why_bn": "honest-এর h silent, তাই an।"
+  },
+  {
+   "q": "He is ____ university student.",
+   "options": [
+    "a",
+    "no article",
+    "an",
+    "the"
+   ],
+   "answer": 0,
+   "why_bn": "university-র শুরুতে ইউ ধ্বনি, তাই a।"
+  },
+  {
+   "q": "____ sun rises in the east.",
+   "options": [
+    "No article",
+    "A",
+    "An",
+    "The"
+   ],
+   "answer": 3,
+   "why_bn": "সূর্য অদ্বিতীয়, তাই The।"
+  },
+  {
+   "q": "Rahim is ____ best boy in the class.",
+   "options": [
+    "an",
+    "the",
+    "no article",
+    "a"
+   ],
+   "answer": 1,
+   "why_bn": "Superlative-এর আগে the।"
+  },
+  {
+   "q": "I go to school ____ bus.",
+   "options": [
+    "by a",
+    "by the",
+    "on a the",
+    "by"
+   ],
+   "answer": 3,
+   "why_bn": "by + যানবাহনে article বসে না, তাই by।"
+  },
+  {
+   "q": "He plays ____ football every evening.",
+   "options": [
+    "a",
+    "an",
+    "no article",
+    "the"
+   ],
+   "answer": 2,
+   "why_bn": "খেলার নাম-এর আগে article বসে না।"
+  },
+  {
+   "q": "____ Padma is a mighty river.",
+   "options": [
+    "The",
+    "No article",
+    "A",
+    "An"
+   ],
+   "answer": 0,
+   "why_bn": "নদীর নামের আগে the।"
+  },
+  {
+   "q": "He is ____ MP of our area.",
+   "options": [
+    "no article",
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": 2,
+   "why_bn": "MP-এর প্রথম ধ্বনি 'এম', vowel sound, তাই an।"
+  },
+  {
+   "q": "____ honesty is the best policy.",
+   "options": [
+    "The",
+    "A",
+    "An",
+    "No article"
+   ],
+   "answer": 3,
+   "why_bn": "Abstract noun সাধারণ অর্থে article ছাড়া বসে।"
+  },
+  {
+   "q": "Karim is the ____ son of his father.",
+   "options": [
+    "each",
+    "only",
+    "one",
+    "an only"
+   ],
+   "answer": 1,
+   "why_bn": "the only পরিচিত expression; only-এর আগে the।"
+  }
+ ]
+}

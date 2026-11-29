@@ -1,0 +1,691 @@
+<title>শব্দকোষ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600&family=Noto+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centered column. Mode switch, big search, result cards with headword, IPA, Bangla-script pronunciation, meanings. */
+:root {
+  --bg: #EEF3F3;
+  --surface: #FFFFFF;
+  --fg: #10252A;
+  --muted: #566B70;
+  --line: #D3DEDF;
+  --accent: #0A6B73;
+  --accent-fg: #FFFFFF;
+  --accent-soft: #DCEEEF;
+  --pron-bg: #FCE9CC;
+  --pron-fg: #7A4306;
+  --ipa: #2E4B52;
+  --mark: #FFE08A;
+  --font-display: "Hind Siliguri", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-body: "Noto Sans Bengali", "Noto Sans", system-ui, sans-serif;
+  --font-latin: "Noto Sans", "Noto Sans Bengali", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0C1819; --surface: #132426; --fg: #E4F0F0; --muted: #93AAAD; --line: #25393C;
+    --accent: #4CC3CC; --accent-fg: #06282B; --accent-soft: #14393D;
+    --pron-bg: #3A2A12; --pron-fg: #F5C888; --ipa: #B7D0D3; --mark: #6B5410;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0C1819; --surface: #132426; --fg: #E4F0F0; --muted: #93AAAD; --line: #25393C;
+  --accent: #4CC3CC; --accent-fg: #06282B; --accent-soft: #14393D;
+  --pron-bg: #3A2A12; --pron-fg: #F5C888; --ipa: #B7D0D3; --mark: #6B5410;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 24px 48px;
+}
+.wrap { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+header { display: flex; flex-direction: column; gap: 2px; }
+.eyebrow { font-family: var(--font-latin); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: 36px; line-height: 1.2; margin: 0; text-wrap: balance; }
+.sub { color: var(--muted); margin: 0; }
+
+.seg { display: grid; grid-template-columns: 1fr 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 4px; gap: 4px; }
+.seg button { font: inherit; font-weight: 600; border: 0; background: transparent; color: var(--muted); padding: 10px 8px; border-radius: 9px; cursor: pointer; min-width: 0; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-fg); }
+button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.search { position: relative; }
+.search input {
+  width: 100%; font: inherit; font-size: 19px; padding: 14px 48px 14px 16px;
+  border: 1.5px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--fg);
+}
+.search input::placeholder { color: var(--muted); }
+.search .clear { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); font-size: 22px; line-height: 1; cursor: pointer; }
+.search .clear[hidden] { display: none !important; }
+
+.label { font-size: 13px; color: var(--muted); font-weight: 500; margin: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font: inherit; font-family: var(--font-latin); font-weight: 500; min-width: 38px; height: 38px; padding: 0 12px; border-radius: 9px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.chip.bn { font-family: var(--font-body); }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+
+.results { display: flex; flex-direction: column; gap: 12px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.card.today { border-color: var(--accent); }
+.tag { font-size: 12px; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 1px 10px; border-radius: 999px; align-self: flex-start; }
+.head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; }
+.word { font-family: var(--font-latin); font-weight: 600; font-size: 28px; line-height: 1.25; overflow-wrap: anywhere; }
+.pos { font-size: 13px; color: var(--muted); font-style: italic; }
+.pron { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.ipa { font-family: var(--font-latin); color: var(--ipa); font-size: 17px; letter-spacing: .02em; }
+.bp { background: var(--pron-bg); color: var(--pron-fg); border-radius: 999px; padding: 2px 14px; font-weight: 600; }
+.bp small { font-weight: 500; font-size: 12px; margin-right: 6px; opacity: .85; }
+.means { font-family: var(--font-display); font-size: 22px; font-weight: 500; line-height: 1.5; margin: 0; }
+.means span + span::before { content: "·"; color: var(--muted); margin: 0 .5em; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn { font: inherit; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 9px; border: 1px solid var(--line); background: transparent; color: var(--accent); cursor: pointer; }
+.btn:hover { border-color: var(--accent); }
+.btn.danger { color: var(--muted); }
+.btn svg { width: 16px; height: 16px; fill: currentColor; }
+mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1px; }
+.notice { background: var(--accent-soft); border-radius: 12px; padding: 14px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.notice p { margin: 0; flex: 1 1 220px; }
+.count { color: var(--muted); font-size: 14px; margin: 0; }
+
+details.add { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 4px 18px; }
+details.add summary { cursor: pointer; font-weight: 600; padding: 12px 0; color: var(--accent); }
+form.addform { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 4px 0 18px; }
+form.addform .full { grid-column: 1 / -1; }
+form.addform label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; font-weight: 500; min-width: 0; }
+form.addform input, form.addform select { font: inherit; padding: 9px 11px; border: 1.5px solid var(--line); border-radius: 9px; background: var(--bg); color: var(--fg); min-width: 0; width: 100%; }
+.hint { font-size: 13px; color: var(--muted); margin: 0; }
+.msg { font-size: 14px; font-weight: 600; margin: 0; color: var(--accent); }
+.primary { font: inherit; font-weight: 600; padding: 10px 18px; border: 0; border-radius: 10px; background: var(--accent); color: var(--accent-fg); cursor: pointer; justify-self: start; }
+footer { color: var(--muted); font-size: 13px; }
+
+@media (max-width: 520px) {
+  h1 { font-size: 30px; }
+  .word { font-size: 25px; }
+  .means { font-size: 20px; }
+  form.addform { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card { animation: rise .18s ease-out; }
+  @keyframes rise { from { opacity: .4; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Bangla–English Dictionary</span>
+    <h1>শব্দকোষ</h1>
+    <p class="sub">অর্থ, উচ্চারণ ও শোনার সুবিধাসহ বাংলা থেকে ইংরেজি এবং ইংরেজি থেকে বাংলা অভিধান।</p>
+  </header>
+
+  <div class="seg" role="group" aria-label="অনুবাদের দিক">
+    <button type="button" id="mode-en" aria-pressed="true">English → বাংলা</button>
+    <button type="button" id="mode-bn" aria-pressed="false">বাংলা → English</button>
+  </div>
+
+  <div class="search">
+    <input id="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ইংরেজি শব্দ লিখুন, যেমন: responsibility" aria-label="শব্দ খুঁজুন">
+    <button type="button" class="clear" id="clear" aria-label="মুছুন" hidden>×</button>
+  </div>
+
+  <div id="out" class="results" aria-live="polite"></div>
+
+  <details class="add">
+    <summary>নিজের শব্দ যোগ করুন</summary>
+    <form class="addform" id="addform">
+      <label>ইংরেজি শব্দ<input id="a-en" type="text" autocomplete="off" required></label>
+      <label>ধরন
+        <select id="a-pos">
+          <option value="n">বিশেষ্য</option><option value="v">ক্রিয়া</option><option value="adj">বিশেষণ</option>
+          <option value="adv">ক্রিয়াবিশেষণ</option><option value="pron">সর্বনাম</option><option value="">উল্লেখ নেই</option>
+        </select>
+      </label>
+      <label class="full">বাংলা অর্থ<input id="a-bn" type="text" autocomplete="off" placeholder="একাধিক অর্থ হলে ; দিয়ে আলাদা করুন" required></label>
+      <label>IPA (ঐচ্ছিক)<input id="a-ipa" type="text" autocomplete="off" placeholder="ˈwɔːtər"></label>
+      <label>বাংলা উচ্চারণ (ঐচ্ছিক)<input id="a-bp" type="text" autocomplete="off" placeholder="ওয়াটার"></label>
+      <p class="hint full">যোগ করা শব্দ শুধু এই ব্রাউজারে সংরক্ষিত থাকে।</p>
+      <button class="primary" type="submit">শব্দ যোগ করুন</button>
+      <p class="msg full" id="addmsg" hidden></p>
+    </form>
+  </details>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const RAW = `
+hello|həˈləʊ|interj|হ্যালো|হ্যালো; নমস্কার; সালাম
+water|ˈwɔːtər|n|ওয়াটার|পানি; জল
+book|bʊk|n|বুক|বই; পুস্তক
+house|haʊs|n|হাউস|বাড়ি; ঘর; গৃহ
+school|skuːl|n|স্কুল|বিদ্যালয়; স্কুল; পাঠশালা
+teacher|ˈtiːtʃər|n|টিচার|শিক্ষক; শিক্ষিকা
+student|ˈstjuːdənt|n|স্টুডেন্ট|ছাত্র; শিক্ষার্থী
+friend|frend|n|ফ্রেন্ড|বন্ধু; সখা
+family|ˈfæməli|n|ফ্যামিলি|পরিবার; সংসার
+mother|ˈmʌðər|n|মাদার|মা; জননী
+father|ˈfɑːðər|n|ফাদার|বাবা; পিতা
+brother|ˈbrʌðər|n|ব্রাদার|ভাই
+sister|ˈsɪstər|n|সিস্টার|বোন
+child|tʃaɪld|n|চাইল্ড|শিশু; সন্তান
+man|mæn|n|ম্যান|পুরুষ; মানুষ; লোক
+woman|ˈwʊmən|n|উম্যান|নারী; মহিলা
+food|fuːd|n|ফুড|খাবার; খাদ্য
+rice|raɪs|n|রাইস|ভাত; চাল
+fish|fɪʃ|n|ফিশ|মাছ
+milk|mɪlk|n|মিল্ক|দুধ
+bread|bred|n|ব্রেড|রুটি; পাউরুটি
+egg|eɡ|n|এগ|ডিম
+fruit|fruːt|n|ফ্রুট|ফল
+apple|ˈæpəl|n|অ্যাপল|আপেল
+mango|ˈmæŋɡəʊ|n|ম্যাঙ্গো|আম
+banana|bəˈnɑːnə|n|বানানা|কলা
+tea|tiː|n|টি|চা
+vegetable|ˈvedʒtəbəl|n|ভেজিটেবল|সবজি; শাকসবজি
+potato|pəˈteɪtəʊ|n|পটেটো|আলু
+onion|ˈʌnjən|n|অনিয়ন|পেঁয়াজ
+salt|sɔːlt|n|সল্ট|লবণ; নুন
+sugar|ˈʃʊɡər|n|সুগার|চিনি
+oil|ɔɪl|n|অয়েল|তেল
+meat|miːt|n|মিট|মাংস
+chicken|ˈtʃɪkɪn|n|চিকেন|মুরগি
+sun|sʌn|n|সান|সূর্য; রবি
+moon|muːn|n|মুন|চাঁদ; চন্দ্র
+star|stɑːr|n|স্টার|তারা; নক্ষত্র
+sky|skaɪ|n|স্কাই|আকাশ
+river|ˈrɪvər|n|রিভার|নদী
+sea|siː|n|সি|সাগর; সমুদ্র
+tree|triː|n|ট্রি|গাছ; বৃক্ষ
+flower|ˈflaʊər|n|ফ্লাওয়ার|ফুল; পুষ্প
+bird|bɜːrd|n|বার্ড|পাখি; পক্ষী
+dog|dɔːɡ|n|ডগ|কুকুর
+cat|kæt|n|ক্যাট|বিড়াল
+cow|kaʊ|n|কাউ|গরু
+horse|hɔːrs|n|হর্স|ঘোড়া
+big|bɪɡ|adj|বিগ|বড়; বিশাল
+small|smɔːl|adj|স্মল|ছোট; ক্ষুদ্র
+good|ɡʊd|adj|গুড|ভালো; উত্তম
+bad|bæd|adj|ব্যাড|খারাপ; মন্দ
+beautiful|ˈbjuːtɪfəl|adj|বিউটিফুল|সুন্দর; সুশ্রী; মনোহর
+happy|ˈhæpi|adj|হ্যাপি|সুখী; খুশি; আনন্দিত
+sad|sæd|adj|স্যাড|দুঃখিত; বিষণ্ণ; মন খারাপ
+angry|ˈæŋɡri|adj|অ্যাংগ্রি|রাগান্বিত; ক্রুদ্ধ
+hot|hɒt|adj|হট|গরম; উষ্ণ
+cold|kəʊld|adj|কোল্ড|ঠান্ডা; শীতল
+new|njuː|adj|নিউ|নতুন; নব
+old|əʊld|adj|ওল্ড|পুরনো; বৃদ্ধ
+fast|fɑːst|adj|ফাস্ট|দ্রুত; তাড়াতাড়ি
+slow|sləʊ|adj|স্লো|ধীর; আস্তে
+easy|ˈiːzi|adj|ইজি|সহজ; সরল
+difficult|ˈdɪfɪkəlt|adj|ডিফিকাল্ট|কঠিন; কষ্টকর; জটিল
+strong|strɔːŋ|adj|স্ট্রং|শক্তিশালী; মজবুত; দৃঢ়
+weak|wiːk|adj|উইক|দুর্বল
+rich|rɪtʃ|adj|রিচ|ধনী; সমৃদ্ধ
+poor|pɔːr|adj|পুওর|গরিব; দরিদ্র
+clean|kliːn|adj|ক্লিন|পরিষ্কার; পরিচ্ছন্ন
+dirty|ˈdɜːrti|adj|ডার্টি|নোংরা; অপরিষ্কার
+young|jʌŋ|adj|ইয়াং|তরুণ; অল্পবয়সী
+tall|tɔːl|adj|টল|লম্বা; উঁচু
+short|ʃɔːrt|adj|শর্ট|খাটো; সংক্ষিপ্ত
+long|lɒŋ|adj|লং|দীর্ঘ; লম্বা
+wide|waɪd|adj|ওয়াইড|প্রশস্ত; চওড়া
+deep|diːp|adj|ডিপ|গভীর
+empty|ˈempti|adj|এম্পটি|খালি; শূন্য
+full|fʊl|adj|ফুল|পূর্ণ; ভরা
+true|truː|adj|ট্রু|সত্য; সঠিক
+false|fɔːls|adj|ফলস|মিথ্যা; ভুল
+right|raɪt|adj|রাইট|সঠিক; ডান; অধিকার
+left|left|adj|লেফট|বাম; বাঁ
+near|nɪr|adj|নিয়ার|কাছে; নিকটবর্তী
+far|fɑːr|adj|ফার|দূরে; দূরবর্তী
+light|laɪt|n/adj|লাইট|আলো; হালকা
+dark|dɑːrk|adj|ডার্ক|অন্ধকার; গাঢ়
+go|ɡəʊ|v|গো|যাওয়া; গমন করা
+come|kʌm|v|কাম|আসা; আগমন করা
+eat|iːt|v|ইট|খাওয়া; ভক্ষণ করা
+drink|drɪŋk|v|ড্রিংক|পান করা
+sleep|sliːp|v|স্লিপ|ঘুমানো; নিদ্রা যাওয়া
+walk|wɔːk|v|ওয়াক|হাঁটা; পায়ে চলা
+run|rʌn|v|রান|দৌড়ানো; ছোটা
+read|riːd|v|রিড|পড়া; পাঠ করা
+write|raɪt|v|রাইট|লেখা; রচনা করা
+speak|spiːk|v|স্পিক|বলা; কথা বলা
+listen|ˈlɪsən|v|লিসেন|শোনা; মনোযোগ দিয়ে শোনা
+see|siː|v|সি|দেখা; অবলোকন করা
+know|nəʊ|v|নো|জানা; চেনা
+think|θɪŋk|v|থিংক|ভাবা; চিন্তা করা
+love|lʌv|v/n|লাভ|ভালোবাসা; প্রেম
+give|ɡɪv|v|গিভ|দেওয়া; প্রদান করা
+take|teɪk|v|টেক|নেওয়া; গ্রহণ করা
+help|help|v/n|হেল্প|সাহায্য করা; সাহায্য; সহায়তা
+work|wɜːrk|v/n|ওয়ার্ক|কাজ করা; কাজ; কর্ম
+play|pleɪ|v/n|প্লে|খেলা; খেলা করা; নাটক
+learn|lɜːrn|v|লার্ন|শেখা; শিক্ষা লাভ করা
+teach|tiːtʃ|v|টিচ|শেখানো; শিক্ষা দেওয়া
+buy|baɪ|v|বাই|কেনা; ক্রয় করা
+sell|sel|v|সেল|বিক্রি করা; বিক্রয় করা
+open|ˈəʊpən|v/adj|ওপেন|খোলা; উন্মুক্ত
+close|kləʊz|v|ক্লোজ|বন্ধ করা
+make|meɪk|v|মেইক|বানানো; তৈরি করা
+find|faɪnd|v|ফাইন্ড|খুঁজে পাওয়া; আবিষ্কার করা
+tell|tel|v|টেল|বলা; জানানো
+ask|ɑːsk|v|আস্ক|জিজ্ঞাসা করা; চাওয়া
+answer|ˈɑːnsər|n/v|আনসার|উত্তর; উত্তর দেওয়া
+call|kɔːl|v|কল|ডাকা; ফোন করা
+try|traɪ|v|ট্রাই|চেষ্টা করা; প্রয়াস
+use|juːz|v|ইউজ|ব্যবহার করা
+want|wɒnt|v|ওয়ান্ট|চাওয়া; ইচ্ছা করা
+need|niːd|v|নিড|প্রয়োজন হওয়া; দরকার
+like|laɪk|v|লাইক|পছন্দ করা
+live|lɪv|v|লিভ|বাস করা; বাঁচা
+die|daɪ|v|ডাই|মারা যাওয়া; মৃত্যুবরণ করা
+sit|sɪt|v|সিট|বসা
+stand|stænd|v|স্ট্যান্ড|দাঁড়ানো
+laugh|lɑːf|v|লাফ|হাসা
+cry|kraɪ|v|ক্রাই|কাঁদা
+sing|sɪŋ|v|সিং|গান গাওয়া
+dance|dɑːns|v|ডান্স|নাচা; নৃত্য
+swim|swɪm|v|সুইম|সাঁতার কাটা
+cook|kʊk|v|কুক|রান্না করা
+wash|wɒʃ|v|ওয়াশ|ধোয়া; পরিষ্কার করা
+build|bɪld|v|বিল্ড|নির্মাণ করা; গড়া
+break|breɪk|v|ব্রেক|ভাঙা; ভেঙে ফেলা
+change|tʃeɪndʒ|v/n|চেইঞ্জ|পরিবর্তন করা; পরিবর্তন
+grow|ɡrəʊ|v|গ্রো|বড় হওয়া; চাষ করা
+win|wɪn|v|উইন|জেতা; জয়লাভ করা
+lose|luːz|v|লুজ|হারানো; পরাজিত হওয়া
+send|send|v|সেন্ড|পাঠানো; প্রেরণ করা
+bring|brɪŋ|v|ব্রিং|আনা; নিয়ে আসা
+keep|kiːp|v|কিপ|রাখা; ধরে রাখা
+pay|peɪ|v|পে|পরিশোধ করা; মূল্য দেওয়া
+begin|bɪˈɡɪn|v|বিগিন|শুরু করা; আরম্ভ করা
+finish|ˈfɪnɪʃ|v|ফিনিশ|শেষ করা; সমাপ্ত করা
+understand|ˌʌndərˈstænd|v|আন্ডারস্ট্যান্ড|বোঝা; উপলব্ধি করা
+remember|rɪˈmembər|v|রিমেম্বার|মনে রাখা; স্মরণ করা
+forget|fərˈɡet|v|ফরগেট|ভুলে যাওয়া; বিস্মৃত হওয়া
+believe|bɪˈliːv|v|বিলিভ|বিশ্বাস করা; মানা
+decide|dɪˈsaɪd|v|ডিসাইড|সিদ্ধান্ত নেওয়া; স্থির করা
+choose|tʃuːz|v|চুজ|বেছে নেওয়া; পছন্দ করা
+wait|weɪt|v|ওয়েট|অপেক্ষা করা
+travel|ˈtrævəl|v/n|ট্রাভেল|ভ্রমণ করা; ভ্রমণ; সফর
+achieve|əˈtʃiːv|v|আচিভ|অর্জন করা; সাধন করা
+improve|ɪmˈpruːv|v|ইম্প্রুভ|উন্নতি করা; উন্নত করা
+develop|dɪˈveləp|v|ডেভেলপ|বিকশিত করা; উন্নয়ন করা
+explain|ɪkˈspleɪn|v|ইকস্প্লেইন|ব্যাখ্যা করা; বুঝিয়ে বলা
+describe|dɪˈskraɪb|v|ডিসক্রাইব|বর্ণনা করা
+discover|dɪˈskʌvər|v|ডিসকভার|আবিষ্কার করা
+create|kriˈeɪt|v|ক্রিয়েট|সৃষ্টি করা
+protect|prəˈtekt|v|প্রোটেক্ট|রক্ষা করা; সুরক্ষা দেওয়া
+respect|rɪˈspekt|n/v|রিস্পেক্ট|সম্মান; শ্রদ্ধা করা
+forgive|fərˈɡɪv|v|ফরগিভ|ক্ষমা করা; মাফ করা
+celebrate|ˈselɪbreɪt|v|সেলিব্রেইট|উদযাপন করা; পালন করা
+invite|ɪnˈvaɪt|v|ইনভাইট|আমন্ত্রণ জানানো; দাওয়াত দেওয়া
+marry|ˈmæri|v|ম্যারি|বিয়ে করা; বিবাহ করা
+time|taɪm|n|টাইম|সময়; কাল
+day|deɪ|n|ডে|দিন; দিবস
+night|naɪt|n|নাইট|রাত; রাত্রি
+morning|ˈmɔːrnɪŋ|n|মর্নিং|সকাল; প্রভাত
+evening|ˈiːvnɪŋ|n|ইভনিং|সন্ধ্যা
+year|jɪr|n|ইয়ার|বছর; বর্ষ
+month|mʌnθ|n|মান্থ|মাস
+week|wiːk|n|উইক|সপ্তাহ
+today|təˈdeɪ|adv|টুডে|আজ; আজকে
+tomorrow|təˈmɒrəʊ|adv|টুমরো|আগামীকাল; কাল
+yesterday|ˈjestərdeɪ|adv|ইয়েস্টারডে|গতকাল
+money|ˈmʌni|n|মানি|টাকা; অর্থ; পয়সা
+market|ˈmɑːrkɪt|n|মার্কেট|বাজার; হাট
+road|rəʊd|n|রোড|রাস্তা; পথ
+city|ˈsɪti|n|সিটি|শহর; নগর
+village|ˈvɪlɪdʒ|n|ভিলেজ|গ্রাম; পল্লি
+country|ˈkʌntri|n|কান্ট্রি|দেশ; রাষ্ট্র
+world|wɜːrld|n|ওয়ার্ল্ড|বিশ্ব; পৃথিবী; দুনিয়া
+head|hed|n|হেড|মাথা; প্রধান
+hand|hænd|n|হ্যান্ড|হাত; কর
+eye|aɪ|n|আই|চোখ; নয়ন
+ear|ɪr|n|ইয়ার|কান
+nose|nəʊz|n|নোজ|নাক
+mouth|maʊθ|n|মাউথ|মুখ
+heart|hɑːrt|n|হার্ট|হৃদয়; হৃৎপিণ্ড; মন
+body|ˈbɒdi|n|বডি|শরীর; দেহ
+face|feɪs|n|ফেইস|মুখমণ্ডল; চেহারা
+hair|her|n|হেয়ার|চুল; কেশ
+leg|leɡ|n|লেগ|পা
+door|dɔːr|n|ডর|দরজা; দ্বার
+window|ˈwɪndəʊ|n|উইন্ডো|জানালা
+table|ˈteɪbəl|n|টেবিল|টেবিল; সারণি
+chair|tʃer|n|চেয়ার|চেয়ার; কেদারা
+bed|bed|n|বেড|বিছানা; খাট
+room|ruːm|n|রুম|ঘর; কক্ষ
+kitchen|ˈkɪtʃɪn|n|কিচেন|রান্নাঘর
+knife|naɪf|n|নাইফ|ছুরি
+pen|pen|n|পেন|কলম
+paper|ˈpeɪpər|n|পেপার|কাগজ; সংবাদপত্র
+bag|bæɡ|n|ব্যাগ|থলে; ব্যাগ
+shirt|ʃɜːrt|n|শার্ট|জামা; শার্ট
+shoe|ʃuː|n|শু|জুতা
+clock|klɒk|n|ক্লক|ঘড়ি; দেয়ালঘড়ি
+car|kɑːr|n|কার|গাড়ি; মোটরগাড়ি
+train|treɪn|n|ট্রেন|রেলগাড়ি; ট্রেন
+bus|bʌs|n|বাস|বাস
+boat|bəʊt|n|বোট|নৌকা
+airplane|ˈerpleɪn|n|এয়ারপ্লেন|বিমান; উড়োজাহাজ
+bicycle|ˈbaɪsɪkəl|n|বাইসাইকেল|সাইকেল
+color|ˈkʌlər|n|কালার|রং; বর্ণ
+red|red|adj|রেড|লাল
+blue|bluː|adj|ব্লু|নীল
+green|ɡriːn|adj|গ্রিন|সবুজ
+black|blæk|adj|ব্ল্যাক|কালো
+white|waɪt|adj|হোয়াইট|সাদা; শুভ্র
+yellow|ˈjeləʊ|adj|ইয়েলো|হলুদ
+one|wʌn|num|ওয়ান|এক
+two|tuː|num|টু|দুই
+three|θriː|num|থ্রি|তিন
+please|pliːz|interj|প্লিজ|দয়া করে; অনুগ্রহ করে
+thank you|θæŋk juː|phr|থ্যাংক ইউ|ধন্যবাদ; কৃতজ্ঞতা
+sorry|ˈsɒri|adj|সরি|দুঃখিত; ক্ষমা করবেন
+welcome|ˈwelkəm|interj|ওয়েলকাম|স্বাগতম; অভ্যর্থনা
+goodbye|ˌɡʊdˈbaɪ|interj|গুডবাই|বিদায়; আসি
+yes|jes|adv|ইয়েস|হ্যাঁ; জি
+no|nəʊ|adv|নো|না; নয়
+why|waɪ|adv|হোয়াই|কেন; কী কারণে
+what|wɒt|pron|হোয়াট|কী; কোন
+where|wer|adv|হোয়্যার|কোথায়
+when|wen|adv|হোয়েন|কখন; যখন
+who|huː|pron|হু|কে; যিনি
+how|haʊ|adv|হাউ|কীভাবে; কেমন
+dictionary|ˈdɪkʃənri|n|ডিকশনারি|অভিধান; শব্দকোষ
+pronunciation|prəˌnʌnsiˈeɪʃən|n|প্রনানসিয়েইশন|উচ্চারণ
+meaning|ˈmiːnɪŋ|n|মিনিং|অর্থ; মানে; তাৎপর্য
+language|ˈlæŋɡwɪdʒ|n|ল্যাঙ্গুয়েজ|ভাষা
+word|wɜːrd|n|ওয়ার্ড|শব্দ; কথা
+letter|ˈletər|n|লেটার|চিঠি; অক্ষর
+sentence|ˈsentəns|n|সেন্টেন্স|বাক্য; দণ্ডাদেশ
+grammar|ˈɡræmər|n|গ্রামার|ব্যাকরণ
+vocabulary|vəˈkæbjəleri|n|ভোক্যাবুলারি|শব্দভান্ডার; শব্দসম্ভার
+knowledge|ˈnɒlɪdʒ|n|নলেজ|জ্ঞান; বিদ্যা
+education|ˌedʒuˈkeɪʃən|n|এডুকেইশন|শিক্ষা
+university|ˌjuːnɪˈvɜːrsəti|n|ইউনিভার্সিটি|বিশ্ববিদ্যালয়
+library|ˈlaɪbreri|n|লাইব্রেরি|গ্রন্থাগার; পাঠাগার
+literature|ˈlɪtrətʃər|n|লিটারেচার|সাহিত্য
+mathematics|ˌmæθəˈmætɪks|n|ম্যাথেম্যাটিকস|গণিত; অঙ্কশাস্ত্র
+geography|dʒiˈɒɡrəfi|n|জিওগ্রাফি|ভূগোল
+history|ˈhɪstəri|n|হিস্ট্রি|ইতিহাস
+science|ˈsaɪəns|n|সায়েন্স|বিজ্ঞান
+technology|tekˈnɒlədʒi|n|টেকনোলজি|প্রযুক্তি; কারিগরি বিদ্যা
+computer|kəmˈpjuːtər|n|কম্পিউটার|কম্পিউটার; গণনাযন্ত্র
+internet|ˈɪntərnet|n|ইন্টারনেট|ইন্টারনেট; আন্তর্জাল
+mobile|ˈməʊbaɪl|n/adj|মোবাইল|মোবাইল ফোন; চলমান
+philosophy|fəˈlɒsəfi|n|ফিলসফি|দর্শন; দর্শনশাস্ত্র
+psychology|saɪˈkɒlədʒi|n|সাইকোলজি|মনোবিজ্ঞান; মনস্তত্ত্ব
+architecture|ˈɑːrkɪtektʃər|n|আর্কিটেকচার|স্থাপত্য; স্থাপত্যবিদ্যা
+religion|rɪˈlɪdʒən|n|রিলিজিয়ন|ধর্ম
+culture|ˈkʌltʃər|n|কালচার|সংস্কৃতি; কৃষ্টি
+tradition|trəˈdɪʃən|n|ট্রাডিশন|ঐতিহ্য; প্রথা
+society|səˈsaɪəti|n|সোসাইটি|সমাজ
+civilization|ˌsɪvəlaɪˈzeɪʃən|n|সিভিলাইজেইশন|সভ্যতা
+government|ˈɡʌvərnmənt|n|গভর্নমেন্ট|সরকার; শাসনব্যবস্থা
+constitution|ˌkɒnstɪˈtjuːʃən|n|কনস্টিটিউশন|সংবিধান; গঠন
+parliament|ˈpɑːrləmənt|n|পার্লামেন্ট|সংসদ
+democracy|dɪˈmɒkrəsi|n|ডিমোক্রেসি|গণতন্ত্র
+revolution|ˌrevəˈluːʃən|n|রেভোল্যুশন|বিপ্লব; আবর্তন
+independence|ˌɪndɪˈpendəns|n|ইনডিপেন্ডেন্স|স্বাধীনতা; স্বাতন্ত্র্য
+freedom|ˈfriːdəm|n|ফ্রিডম|মুক্তি; স্বাধীনতা
+justice|ˈdʒʌstɪs|n|জাস্টিস|ন্যায়বিচার; ন্যায়; বিচার
+peace|piːs|n|পিস|শান্তি
+war|wɔːr|n|ওয়ার|যুদ্ধ; লড়াই
+economy|ɪˈkɒnəmi|n|ইকোনমি|অর্থনীতি; অর্থব্যবস্থা
+business|ˈbɪznəs|n|বিজনেস|ব্যবসা; কারবার
+industry|ˈɪndəstri|n|ইন্ডাস্ট্রি|শিল্প; শিল্পকারখানা
+entrepreneur|ˌɒntrəprəˈnɜːr|n|অন্ট্রাপ্রেনার|উদ্যোক্তা
+agriculture|ˈæɡrɪkʌltʃər|n|অ্যাগ্রিকালচার|কৃষি; চাষাবাদ
+farmer|ˈfɑːrmər|n|ফার্মার|কৃষক; চাষি
+office|ˈɒfɪs|n|অফিস|দপ্তর; কার্যালয়
+organization|ˌɔːrɡənaɪˈzeɪʃən|n|অরগানাইজেইশন|সংগঠন; প্রতিষ্ঠান
+community|kəˈmjuːnəti|n|কমিউনিটি|সম্প্রদায়; সমাজ
+relationship|rɪˈleɪʃənʃɪp|n|রিলেইশনশিপ|সম্পর্ক; সম্বন্ধ
+communication|kəˌmjuːnɪˈkeɪʃən|n|কমিউনিকেইশন|যোগাযোগ; আদান-প্রদান
+information|ˌɪnfərˈmeɪʃən|n|ইনফরমেইশন|তথ্য; খবর
+responsibility|rɪˌspɒnsəˈbɪləti|n|রিস্পনসিবিলিটি|দায়িত্ব; জবাবদিহি
+opportunity|ˌɒpərˈtjuːnəti|n|অপরচুনিটি|সুযোগ; সুবিধা
+environment|ɪnˈvaɪrənmənt|n|ইনভায়রনমেন্ট|পরিবেশ; পারিপার্শ্বিকতা
+experience|ɪkˈspɪriəns|n|ইকস্পিরিয়েন্স|অভিজ্ঞতা
+beginning|bɪˈɡɪnɪŋ|n|বিগিনিং|শুরু; সূচনা; আরম্ভ
+success|səkˈses|n|সাকসেস|সাফল্য; সফলতা
+failure|ˈfeɪljər|n|ফেইলিয়র|ব্যর্থতা; অকৃতকার্যতা
+journey|ˈdʒɜːrni|n|জার্নি|যাত্রা; সফর; ভ্রমণ
+adventure|ədˈventʃər|n|অ্যাডভেঞ্চার|দুঃসাহসিক অভিযান; রোমাঞ্চকর ঘটনা
+courage|ˈkɜːrɪdʒ|n|কারেজ|সাহস; বীরত্ব
+patience|ˈpeɪʃəns|n|পেশেন্স|ধৈর্য; সহনশীলতা
+honesty|ˈɒnɪsti|n|অনেস্টি|সততা; সত্যবাদিতা
+kindness|ˈkaɪndnəs|n|কাইন্ডনেস|দয়া; সদয়তা; উদারতা
+truth|truːθ|n|ট্রুথ|সত্য; সত্যতা
+lie|laɪ|n/v|লাই|মিথ্যা; মিথ্যা বলা; শুয়ে থাকা
+dream|driːm|n/v|ড্রিম|স্বপ্ন; স্বপ্ন দেখা
+hope|həʊp|n/v|হোপ|আশা; আশা করা
+fear|fɪr|n/v|ফিয়ার|ভয়; ভয় পাওয়া
+memory|ˈmeməri|n|মেমরি|স্মৃতি; স্মরণশক্তি
+imagination|ɪˌmædʒɪˈneɪʃən|n|ইমাজিনেইশন|কল্পনা; কল্পনাশক্তি
+wisdom|ˈwɪzdəm|n|উইজডম|প্রজ্ঞা; বিজ্ঞতা
+story|ˈstɔːri|n|স্টোরি|গল্প; কাহিনি
+poem|ˈpəʊɪm|n|পোয়েম|কবিতা
+song|sɒŋ|n|সং|গান; সংগীত
+music|ˈmjuːzɪk|n|মিউজিক|সংগীত; সুর
+movie|ˈmuːvi|n|মুভি|চলচ্চিত্র; সিনেমা
+game|ɡeɪm|n|গেম|খেলা; ক্রীড়া
+sport|spɔːrt|n|স্পোর্ট|খেলাধুলা; ক্রীড়া
+festival|ˈfestɪvəl|n|ফেস্টিভাল|উৎসব; পার্বণ
+wedding|ˈwedɪŋ|n|ওয়েডিং|বিয়ে; বিবাহ অনুষ্ঠান
+gift|ɡɪft|n|গিফট|উপহার; দান
+birthday|ˈbɜːrθdeɪ|n|বার্থডে|জন্মদিন
+hospital|ˈhɒspɪtəl|n|হসপিটাল|হাসপাতাল
+doctor|ˈdɒktər|n|ডক্টর|চিকিৎসক; ডাক্তার
+medicine|ˈmedɪsən|n|মেডিসিন|ওষুধ; চিকিৎসাবিদ্যা
+disease|dɪˈziːz|n|ডিজিজ|রোগ; ব্যাধি
+health|helθ|n|হেলথ|স্বাস্থ্য
+exercise|ˈeksərsaɪz|n/v|এক্সারসাইজ|ব্যায়াম; অনুশীলন
+weather|ˈweðər|n|ওয়েদার|আবহাওয়া
+rain|reɪn|n/v|রেইন|বৃষ্টি; বৃষ্টি হওয়া
+wind|wɪnd|n|উইন্ড|বাতাস; হাওয়া
+fire|ˈfaɪər|n|ফায়ার|আগুন; অগ্নি
+earth|ɜːrθ|n|আর্থ|পৃথিবী; মাটি
+mountain|ˈmaʊntɪn|n|মাউন্টেন|পাহাড়; পর্বত
+forest|ˈfɒrɪst|n|ফরেস্ট|বন; অরণ্য
+island|ˈaɪlənd|n|আইল্যান্ড|দ্বীপ
+extraordinary|ɪkˈstrɔːrdɪneri|adj|ইকস্ট্রর্ডিনারি|অসাধারণ; অস্বাভাবিক; অলৌকিক
+ordinary|ˈɔːrdɪneri|adj|অর্ডিনারি|সাধারণ; সচরাচর
+important|ɪmˈpɔːrtənt|adj|ইম্পর্ট্যান্ট|গুরুত্বপূর্ণ; জরুরি
+necessary|ˈnesəseri|adj|নেসেসারি|প্রয়োজনীয়; আবশ্যক
+possible|ˈpɒsəbəl|adj|পসিবল|সম্ভব; সম্ভাব্য
+impossible|ɪmˈpɒsəbəl|adj|ইম্পসিবল|অসম্ভব
+different|ˈdɪfrənt|adj|ডিফারেন্ট|ভিন্ন; আলাদা; পৃথক
+similar|ˈsɪmɪlər|adj|সিমিলার|অনুরূপ; সদৃশ; একই রকম
+successful|səkˈsesfəl|adj|সাকসেসফুল|সফল; কৃতকার্য
+generous|ˈdʒenərəs|adj|জেনারাস|উদার; দানশীল
+ambitious|æmˈbɪʃəs|adj|অ্যামবিশাস|উচ্চাকাঙ্ক্ষী; উচ্চাভিলাষী
+enormous|ɪˈnɔːrməs|adj|ইনরমাস|বিশাল; অতি বৃহৎ
+magnificent|mæɡˈnɪfɪsənt|adj|ম্যাগনিফিসেন্ট|জমকালো; মহিমান্বিত; চমৎকার
+terrible|ˈterəbəl|adj|টেরিবল|ভয়ংকর; ভীষণ; খারাপ
+wonderful|ˈwʌndərfəl|adj|ওয়ান্ডারফুল|চমৎকার; অপূর্ব; দারুণ
+curious|ˈkjʊriəs|adj|কিউরিয়াস|কৌতূহলী; অদ্ভুত
+intelligent|ɪnˈtelɪdʒənt|adj|ইনটেলিজেন্ট|বুদ্ধিমান; মেধাবী
+foolish|ˈfuːlɪʃ|adj|ফুলিশ|বোকা; নির্বোধ
+lazy|ˈleɪzi|adj|লেইজি|অলস; কুঁড়ে
+careful|ˈkerfəl|adj|কেয়ারফুল|সতর্ক; যত্নবান
+dangerous|ˈdeɪndʒərəs|adj|ডেইনজারাস|বিপজ্জনক; ঝুঁকিপূর্ণ
+safe|seɪf|adj|সেইফ|নিরাপদ; সুরক্ষিত
+quiet|ˈkwaɪət|adj|কোয়াইয়েট|শান্ত; নীরব
+loud|laʊd|adj|লাউড|জোরে; উচ্চ শব্দের
+`;
+
+const POS = { n: 'বিশেষ্য', v: 'ক্রিয়া', adj: 'বিশেষণ', adv: 'ক্রিয়াবিশেষণ', pron: 'সর্বনাম', interj: 'আবেগসূচক', num: 'সংখ্যা', phr: 'বাক্যাংশ' };
+const STORE = 'shobdokosh.custom';
+
+function bnNum(n) { return String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]); }
+function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+function splitMeans(s) { return s.split(/[;；,،]/).map(x => x.trim()).filter(Boolean); }
+
+const base = RAW.trim().split('\n').map(l => l.trim()).filter(Boolean).map(l => {
+  const p = l.split('|');
+  return { en: p[0], ipa: p[1] || '', pos: p[2] || '', bp: p[3] || '', bn: splitMeans(p[4] || '') };
+});
+
+let custom = [];
+try { custom = JSON.parse(localStorage.getItem(STORE) || '[]') || []; } catch (e) { custom = []; }
+function saveCustom() { try { localStorage.setItem(STORE, JSON.stringify(custom)); } catch (e) {} }
+function allEntries() { return base.concat(custom.map((c, i) => Object.assign({}, c, { custom: true, ci: i }))); }
+
+let dir = 'en';
+const $ = id => document.getElementById(id);
+const input = $('q'), out = $('out');
+
+function hi(text, q) {
+  if (!q) return esc(text);
+  const i = text.toLowerCase().indexOf(q.toLowerCase());
+  if (i < 0) return esc(text);
+  return esc(text.slice(0, i)) + '<mark>' + esc(text.slice(i, i + q.length)) + '</mark>' + esc(text.slice(i + q.length));
+}
+
+function search(q) {
+  const ql = q.toLowerCase();
+  const scored = [];
+  for (const e of allEntries()) {
+    let s = 9;
+    if (dir === 'en') {
+      const w = e.en.toLowerCase();
+      if (w === ql) s = 0; else if (w.startsWith(ql)) s = 1; else if (w.includes(ql)) s = 2;
+    } else {
+      for (const m of e.bn) {
+        if (m === q) s = Math.min(s, 0); else if (m.startsWith(q)) s = Math.min(s, 1); else if (m.includes(q)) s = Math.min(s, 2);
+      }
+    }
+    if (q.length === 1 && s > 1) s = 9;
+    if (s < 9) scored.push({ e, s });
+  }
+  scored.sort((a, b) => a.s - b.s || a.e.en.length - b.e.en.length || a.e.en.localeCompare(b.e.en));
+  return scored.map(x => x.e);
+}
+
+const ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+
+function card(e, q, tag) {
+  const pos = e.pos ? e.pos.split('/').map(x => POS[x] || x).join(' / ') : '';
+  const means = e.bn.map(m => '<span>' + (dir === 'bn' ? hi(m, q) : esc(m)) + '</span>').join('');
+  const word = dir === 'en' ? hi(e.en, q) : esc(e.en);
+  return '<article class="card' + (tag === 'আজকের শব্দ' ? ' today' : '') + '">' +
+    (tag ? '<span class="tag">' + tag + '</span>' : '') +
+    (e.custom ? '<span class="tag">আমার যোগ করা</span>' : '') +
+    '<div class="head"><span class="word">' + word + '</span>' + (pos ? '<span class="pos">' + esc(pos) + '</span>' : '') + '</div>' +
+    '<div class="pron">' +
+      (e.ipa ? '<span class="ipa">/' + esc(e.ipa) + '/</span>' : '') +
+      (e.bp ? '<span class="bp"><small>উচ্চারণ</small>' + esc(e.bp) + '</span>' : '') +
+    '</div>' +
+    '<p class="means">' + means + '</p>' +
+    '<div class="actions">' +
+      '<button class="btn" type="button" data-act="say" data-w="' + esc(e.en) + '">' + ICON + 'শুনুন</button>' +
+      '<button class="btn" type="button" data-act="slow" data-w="' + esc(e.en) + '">' + ICON + 'ধীরে শুনুন</button>' +
+      (e.custom ? '<button class="btn danger" type="button" data-act="del" data-i="' + e.ci + '">মুছুন</button>' : '') +
+    '</div></article>';
+}
+
+function speak(word, rate) {
+  try {
+    if (!('speechSynthesis' in window)) throw new Error('none');
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(word);
+    u.lang = 'en-US'; u.rate = rate;
+    window.speechSynthesis.speak(u);
+  } catch (err) {
+    flash('এই ব্রাউজারে শব্দ শোনার সুবিধা নেই। উচ্চারণ দেখে পড়ুন।');
+  }
+}
+
+function flash(text) {
+  out.insertAdjacentHTML('afterbegin', '<div class="notice" id="flash"><p>' + esc(text) + '</p></div>');
+  setTimeout(() => { const f = $('flash'); if (f) f.remove(); }, 3500);
+}
+
+function home() {
+  const list = allEntries();
+  const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
+  const e = list[day % list.length];
+  let h = '';
+  if (dir === 'en') {
+    h += '<p class="label">অক্ষর ধরে ব্রাউজ করুন</p><div class="chips">' +
+      'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(c => '<button type="button" class="chip" data-q="' + c.toLowerCase() + '">' + c + '</button>').join('') + '</div>';
+  } else {
+    h += '<p class="label">এগুলো খুঁজে দেখুন</p><div class="chips">' +
+      ['সাহস', 'বই', 'শিক্ষা', 'ভালোবাসা', 'বিজ্ঞান', 'স্বাধীনতা', 'ব্যাকরণ', 'পরিবেশ'].map(c => '<button type="button" class="chip bn" data-q="' + c + '">' + c + '</button>').join('') + '</div>';
+  }
+  h += card(e, '', 'আজকের শব্দ');
+  h += '<p class="count">ভান্ডারে এখন ' + bnNum(list.length) + 'টি শব্দ আছে। না পেলে নিচ থেকে নিজের শব্দ যোগ করতে পারেন।</p>';
+  out.innerHTML = h;
+}
+
+function render() {
+  const q = input.value.trim();
+  $('clear').hidden = !q;
+  if (!q) { home(); return; }
+  const hasBn = /[ঀ-৿]/.test(q), hasLat = /[A-Za-z]/.test(q);
+  let res = search(q);
+  if (!res.length && dir === 'en' && hasBn && !hasLat) {
+    out.innerHTML = '<div class="notice"><p>এটি বাংলা শব্দ মনে হচ্ছে। বাংলা থেকে ইংরেজিতে খুঁজবেন?</p><button class="btn" type="button" data-act="mode" data-d="bn">বাংলা → English</button></div>';
+    return;
+  }
+  if (!res.length && dir === 'bn' && hasLat && !hasBn) {
+    out.innerHTML = '<div class="notice"><p>এটি ইংরেজি শব্দ মনে হচ্ছে। ইংরেজি থেকে বাংলায় খুঁজবেন?</p><button class="btn" type="button" data-act="mode" data-d="en">English → বাংলা</button></div>';
+    return;
+  }
+  if (!res.length) {
+    out.innerHTML = '<div class="notice"><p>“' + esc(q) + '” ভান্ডারে নেই। নিচের “নিজের শব্দ যোগ করুন” থেকে এটি যোগ করতে পারেন।</p></div>';
+    return;
+  }
+  const shown = res.slice(0, 40);
+  out.innerHTML = '<p class="count">' + bnNum(res.length) + 'টি ফলাফল' + (res.length > 40 ? ' (প্রথম ৪০টি দেখানো হচ্ছে, আরও নির্দিষ্ট করে লিখুন)' : '') + '</p>' +
+    shown.map(e => card(e, q, '')).join('');
+}
+
+function setDir(d) {
+  dir = d;
+  $('mode-en').setAttribute('aria-pressed', d === 'en');
+  $('mode-bn').setAttribute('aria-pressed', d === 'bn');
+  input.placeholder = d === 'en' ? 'ইংরেজি শব্দ লিখুন, যেমন: responsibility' : 'বাংলা শব্দ লিখুন, যেমন: দায়িত্ব';
+  render();
+}
+
+$('mode-en').addEventListener('click', () => setDir('en'));
+$('mode-bn').addEventListener('click', () => setDir('bn'));
+input.addEventListener('input', render);
+$('clear').addEventListener('click', () => { input.value = ''; render(); input.focus(); });
+
+out.addEventListener('click', ev => {
+  const t = ev.target.closest('[data-act],[data-q]');
+  if (!t) return;
+  if (t.dataset.q !== undefined) { input.value = t.dataset.q; render(); input.focus(); return; }
+  const a = t.dataset.act;
+  if (a === 'say') speak(t.dataset.w, 0.9);
+  else if (a === 'slow') speak(t.dataset.w, 0.55);
+  else if (a === 'mode') setDir(t.dataset.d);
+  else if (a === 'del') { custom.splice(+t.dataset.i, 1); saveCustom(); render(); updateFoot(); }
+});
+
+$('addform').addEventListener('submit', ev => {
+  ev.preventDefault();
+  const en = $('a-en').value.trim(), bn = splitMeans($('a-bn').value);
+  const m = $('addmsg');
+  if (!en || !bn.length) { m.textContent = 'ইংরেজি শব্দ ও অন্তত একটি বাংলা অর্থ দিন।'; m.hidden = false; return; }
+  custom.push({ en, ipa: $('a-ipa').value.trim().replace(/^\/|\/$/g, ''), pos: $('a-pos').value, bp: $('a-bp').value.trim(), bn });
+  saveCustom();
+  $('addform').reset();
+  m.textContent = '“' + en + '” যোগ হয়েছে। এখন খুঁজে দেখুন।'; m.hidden = false;
+  updateFoot(); render();
+});
+
+function updateFoot() {
+  $('foot').textContent = 'মোট ' + bnNum(allEntries().length) + 'টি শব্দ। উচ্চারণ শোনার জন্য আপনার ডিভাইসের ইংরেজি ভয়েস ব্যবহার হয়।';
+}
+updateFoot();
+render();
+</script>

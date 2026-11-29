@@ -1,0 +1,305 @@
+{
+ "id": "suffix-prefix",
+ "title": "Suffix and Prefix",
+ "title_bn": "সাফিক্স ও প্রিফিক্স (Suffix & Prefix)",
+ "intro_bn": "Suffix শব্দের শেষে এবং prefix শব্দের শুরুতে বসে নতুন শব্দ তৈরি করে। এতে শব্দভান্ডার বাড়ে এবং word-form প্রশ্ন সহজ হয়।",
+ "sections": [
+  {
+   "h": "Noun-forming Suffixes",
+   "bn": "Suffix শব্দের শেষে বসে নতুন শব্দ ও পদ তৈরি করে।",
+   "points": [
+    "-ness (adj → noun): kind → kindness, happy → happiness, dark → darkness।",
+    "-ment (verb → noun): agree → agreement, develop → development, move → movement।",
+    "-tion/-sion/-ation: educate → education, decide → decision, inform → information।",
+    "-ity: able → ability, active → activity, real → reality।",
+    "-er/-or/-ist/-ian (ব্যক্তি): teach → teacher, act → actor, art → artist, music → musician।",
+    "-hood, -ship, -dom, -age, -ance/-ence: child → childhood, friend → friendship, free → freedom, marry → marriage, important → importance।"
+   ],
+   "examples": [
+    [
+     "Kindness is a great virtue.",
+     "দয়া একটি মহৎ গুণ।"
+    ],
+    [
+     "His development is remarkable.",
+     "তার উন্নতি লক্ষণীয়।"
+    ],
+    [
+     "She wants to be an artist.",
+     "সে শিল্পী হতে চায়।"
+    ],
+    [
+     "Friendship needs trust.",
+     "বন্ধুত্বে বিশ্বাস দরকার।"
+    ]
+   ]
+  },
+  {
+   "h": "Adjective-forming Suffixes",
+   "bn": "",
+   "points": [
+    "-ful (পূর্ণ): care → careful, beauty → beautiful, help → helpful।",
+    "-less (ছাড়া): care → careless, home → homeless, hope → hopeless।",
+    "-ous: danger → dangerous, fame → famous, courage → courageous।",
+    "-able/-ible: love → lovable, comfort → comfortable, access → accessible।",
+    "-al: nation → national, music → musical; -ic: economy → economic; -ive: act → active।",
+    "-y, -ish, -ly, -ent/-ant: rain → rainy, child → childish, friend → friendly, differ → different।"
+   ],
+   "examples": [
+    [
+     "She is a beautiful girl.",
+     "সে একজন সুন্দরী মেয়ে।"
+    ],
+    [
+     "The homeless man needs help.",
+     "গৃহহীন লোকটির সাহায্য দরকার।"
+    ],
+    [
+     "It is a dangerous road.",
+     "এটি একটি বিপজ্জনক রাস্তা।"
+    ],
+    [
+     "He is a friendly person.",
+     "সে একজন মিশুক মানুষ।"
+    ]
+   ]
+  },
+  {
+   "h": "Verb and Adverb-forming Suffixes",
+   "bn": "",
+   "points": [
+    "-en (verb): strength → strengthen, wide → widen, short → shorten।",
+    "-ify: pure → purify, simple → simplify, beauty → beautify।",
+    "-ize/-ise: modern → modernize, real → realize, organ → organize।",
+    "-ate: active → activate, origin → originate।",
+    "Adverb: -ly — slow → slowly, careful → carefully, quick → quickly।",
+    "-ward(s), -wise: home → homeward, clock → clockwise।"
+   ],
+   "examples": [
+    [
+     "We must strengthen our unity.",
+     "আমাদের ঐক্য শক্তিশালী করতে হবে।"
+    ],
+    [
+     "Please simplify the rules.",
+     "দয়া করে নিয়মগুলো সহজ করো।"
+    ],
+    [
+     "She speaks very clearly.",
+     "সে খুব স্পষ্টভাবে কথা বলে।"
+    ],
+    [
+     "He walked homeward.",
+     "সে বাড়ির দিকে হাঁটল।"
+    ]
+   ]
+  },
+  {
+   "h": "Common Prefixes: Negative Meaning",
+   "bn": "Prefix শব্দের আগে বসে অর্থ বদলায়, বানান বদলায় না।",
+   "points": [
+    "un-: happy → unhappy, kind → unkind, known → unknown।",
+    "in-: complete → incomplete, active → inactive, correct → incorrect।",
+    "im- (b, m, p-এর আগে): possible → impossible, polite → impolite, mature → immature।",
+    "il- (l-এর আগে): legal → illegal, logical → illogical; ir- (r-এর আগে): regular → irregular, responsible → irresponsible।",
+    "dis-: agree → disagree, honest → dishonest, appear → disappear।",
+    "non-: sense → nonsense; mis- (ভুল): understand → misunderstand, use → misuse।"
+   ],
+   "examples": [
+    [
+     "He is an unknown writer.",
+     "সে একজন অপরিচিত লেখক।"
+    ],
+    [
+     "It is impossible to finish today.",
+     "আজ শেষ করা অসম্ভব।"
+    ],
+    [
+     "Child labour is illegal.",
+     "শিশুশ্রম বেআইনি।"
+    ],
+    [
+     "He misunderstood me.",
+     "সে আমাকে ভুল বুঝল।"
+    ]
+   ]
+  },
+  {
+   "h": "Other Common Prefixes",
+   "bn": "",
+   "points": [
+    "re- (আবার): write → rewrite, build → rebuild, read → reread।",
+    "pre- (আগে): history → prehistory, view → preview; post- (পরে): war → postwar।",
+    "anti- (বিরুদ্ধ): social → antisocial; counter- (বিপরীত): attack → counterattack।",
+    "sub- (নিচে): marine → submarine; inter- (মধ্যে): national → international।",
+    "over- (অতিরিক্ত): eat → overeat; under- (কম): estimate → underestimate।",
+    "co- (একসঙ্গে): operate → cooperate; super-, tele-, auto-, bi-, tri-: bicycle, telephone, autobiography।"
+   ],
+   "examples": [
+    [
+     "Please rewrite the answer.",
+     "দয়া করে উত্তরটি আবার লেখো।"
+    ],
+    [
+     "It is an international airport.",
+     "এটি একটি আন্তর্জাতিক বিমানবন্দর।"
+    ],
+    [
+     "We should cooperate with each other.",
+     "আমাদের পরস্পরকে সহযোগিতা করা উচিত।"
+    ],
+    [
+     "Do not underestimate him.",
+     "তাকে ছোট করে দেখো না।"
+    ]
+   ]
+  },
+  {
+   "h": "Spelling Change Rules",
+   "bn": "Suffix যোগ করার সময় বানানের নিয়ম।",
+   "points": [
+    "Silent e বাদ যায় স্বরবর্ণ দিয়ে শুরু suffix-এর আগে: love → loving, use → usable, hope → hoping।",
+    "Consonant দিয়ে শুরু suffix-এ e থাকে: hope → hopeful, care → careless, safe → safely।",
+    "ব্যতিক্রম: notice → noticeable, courage → courageous (e থাকে); true → truly, whole → wholly।",
+    "Consonant + y হলে y → i: happy → happiness, beauty → beautiful, easy → easily।",
+    "Vowel + y হলে y থাকে: enjoy → enjoyable, play → player।",
+    "ছোট শব্দের শেষে একটি স্বর + একটি consonant হলে consonant দ্বিগুণ হয়: run → runner, big → bigger, begin → beginning।"
+   ],
+   "examples": [
+    [
+     "hope → hoping, hopeful",
+     "আশা করা, আশাপূর্ণ"
+    ],
+    [
+     "happy → happiness, happily",
+     "সুখ, সুখে"
+    ],
+    [
+     "big → bigger, biggest",
+     "বড়, আরও বড়"
+    ],
+    [
+     "un + necessary = unnecessary",
+     "বানান বদলায় না"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "Prefix যোগ করলে মূল শব্দের বানান বদলায় না: dis + appear = disappear, mis + spell = misspell।",
+  "il-/ir-/im- মনে রাখার উপায়: l-এর আগে il, r-এর আগে ir, b/m/p-এর আগে im।",
+  "Suffix দেখে শব্দের পদ (noun/adjective/verb) বোঝা যায়, এতে Parts of Speech প্রশ্নও সহজ হয়।"
+ ],
+ "practice": [
+  {
+   "q": "The opposite of 'happy' is ____.",
+   "options": [
+    "unhappy",
+    "inhappy",
+    "dishappy",
+    "nonhappy"
+   ],
+   "answer": 0,
+   "why_bn": "happy-এর বিপরীত শব্দ unhappy।"
+  },
+  {
+   "q": "The noun form of 'kind' is ____.",
+   "options": [
+    "kindly",
+    "kindness",
+    "kindful",
+    "kinder"
+   ],
+   "answer": 1,
+   "why_bn": "adjective-এ -ness যোগ করে noun হয়।"
+  },
+  {
+   "q": "The adjective form of 'beauty' is ____.",
+   "options": [
+    "beautiful",
+    "beautify",
+    "beautifully",
+    "beautician"
+   ],
+   "answer": 0,
+   "why_bn": "beauty + ful = beautiful (y → i)।"
+  },
+  {
+   "q": "The negative of 'possible' is ____.",
+   "options": [
+    "unpossible",
+    "dispossible",
+    "impossible",
+    "inpossible"
+   ],
+   "answer": 2,
+   "why_bn": "p-এর আগে im- বসে।"
+  },
+  {
+   "q": "The negative of 'legal' is ____.",
+   "options": [
+    "unlegal",
+    "illegal",
+    "inlegal",
+    "irlegal"
+   ],
+   "answer": 1,
+   "why_bn": "l-এর আগে il- বসে।"
+  },
+  {
+   "q": "The negative of 'regular' is ____.",
+   "options": [
+    "unregular",
+    "inregular",
+    "imregular",
+    "irregular"
+   ],
+   "answer": 3,
+   "why_bn": "r-এর আগে ir- বসে।"
+  },
+  {
+   "q": "The verb form of 'strength' is ____.",
+   "options": [
+    "strengthen",
+    "strengthful",
+    "strengthly",
+    "strengthous"
+   ],
+   "answer": 0,
+   "why_bn": "noun-এ -en যোগ করে verb হয়: strengthen।"
+  },
+  {
+   "q": "The adverb form of 'happy' is ____.",
+   "options": [
+    "happyly",
+    "happily",
+    "happiness",
+    "happier"
+   ],
+   "answer": 1,
+   "why_bn": "y → i এবং -ly যোগ: happily।"
+  },
+  {
+   "q": "The prefix meaning 'wrong' in ____understand is:",
+   "options": [
+    "un",
+    "dis",
+    "re",
+    "mis"
+   ],
+   "answer": 3,
+   "why_bn": "mis-understand = ভুল বোঝা।"
+  },
+  {
+   "q": "The opposite of 'agree' is ____.",
+   "options": [
+    "unagree",
+    "misagree",
+    "disagree",
+    "inagree"
+   ],
+   "answer": 2,
+   "why_bn": "agree-এর বিপরীত disagree।"
+  }
+ ]
+}

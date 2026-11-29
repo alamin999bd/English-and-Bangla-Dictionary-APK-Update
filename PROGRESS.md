@@ -310,3 +310,18 @@ Find a supported way to transfer the complete safe source tree and all dictionar
 ## Local patch preserved — 2026-11-29
 - Preserved the current local-only corrections as a unified patch at `/mnt/data/ebd_work/patches/source-corrections.patch` (SHA-256 `20b147916c3c308401ae07eb5186033005318edb15a2e3fd571cda4c30e25366`). It contains changes to `www/app.js`, `scripts/build.sh`, `README.md`, `.gitignore`, and the source project's own `PROGRESS.md`.
 - This patch is a hand-off aid only; it is not a substitute for committing the complete source tree and all dictionary assets. The original ZIP remains intact.
+
+
+## Complete v3 source tree committed to GitHub — 2026-11-29 (Claude session)
+- Transfer route: user split the v3 ZIP into five 7z volumes in Google Drive; all five were downloaded, joined and extracted. Inner ZIP SHA-256 matches the recorded value `d5b8cfdbbc5ef84e7b61fde4572b91c83089405c5a3a3c9ad906f2fb19be8eaa`.
+- Archive holds 188 files. Added 183 files that did not exist in the repository: `android/`, `assets/`, `attachments/`, `content/`, `data/`, `old/`, `www/`, and `scripts/{logo.py,png.py,post.py,test.py}`.
+- Not copied (newer repository versions kept, nothing overwritten or deleted): `.gitignore`, `PROGRESS.md`, `README.md`, `SECURITY_NOTES.md`, `scripts/build.sh`.
+- Pre-commit pattern scan (including decompressed `.gz` files) found no keystore, private key, password or API key. One API-key-shaped match is inside the base64 payload of `www/lib/ocr/tesseract-core-lstm.wasm.js` (false positive). Pattern scanning is not a full audit.
+- Checks: `node --check www/app.js` passed; 88 top-level `www/*.json` files parse; paths required by the release workflow exist.
+- This resolves the "source tree not on GitHub" blocker in earlier entries.
+- Not included: the local-only corrections recorded in earlier entries. In particular `www/app.js` is the v3 version, whose first-time setup still asks for an API key together with PIN and Recovery Password; the native clipboard paste bridge is not present in v3 either.
+- Still open: third-party license/redistribution review (no standalone license files in the archive).
+- No APK was built, signed or tested.
+
+### Next action
+- Re-apply the missing API-setup and clipboard changes on top of the committed source, complete the license review, configure the original signing credentials privately as Actions secrets, then run the release build and final verification.

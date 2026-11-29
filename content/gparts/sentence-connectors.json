@@ -1,0 +1,301 @@
+{
+ "id": "sentence-connectors",
+ "title": "Sentence Connectors",
+ "title_bn": "বাক্য সংযোজক (Sentence Connectors)",
+ "intro_bn": "Connector বা linker শব্দ দুটি বাক্য বা অংশের মধ্যে অর্থের সম্পর্ক তৈরি করে। Gap-fill ও রচনায় এগুলি অত্যন্ত দরকারি।",
+ "sections": [
+  {
+   "h": "Addition and Contrast",
+   "bn": "দুটি বাক্য বা অংশকে যুক্ত করা বা বিপরীত অর্থে জোড়া লাগানো।",
+   "points": [
+    "Addition: and, also, too, besides, moreover, furthermore, in addition, as well as।",
+    "Contrast: but, yet, however, nevertheless, still, on the other hand, whereas, while।",
+    "Concession (যদিও): although, though, even though, despite/in spite of (+ noun/-ing)।",
+    "although/though-এর সঙ্গে but ব্যবহার করা যায় না: Although he is poor, he is honest।",
+    "however/moreover সাধারণত semicolon বা full stop-এর পরে বসে এবং পরে comma থাকে।",
+    "despite/in spite of-এর পর পূর্ণ বাক্য (subject + verb) বসে না।"
+   ],
+   "examples": [
+    [
+     "He is poor, but he is honest.",
+     "সে গরিব, কিন্তু সৎ।"
+    ],
+    [
+     "She is clever. Moreover, she is hardworking.",
+     "সে মেধাবী। তাছাড়া পরিশ্রমীও।"
+    ],
+    [
+     "Although it was cold, he went out.",
+     "ঠান্ডা থাকা সত্ত্বেও সে বাইরে গেল।"
+    ],
+    [
+     "Despite the rain, we played football.",
+     "বৃষ্টি সত্ত্বেও আমরা ফুটবল খেললাম।"
+    ]
+   ]
+  },
+  {
+   "h": "Cause and Result",
+   "bn": "কারণ ও ফল বোঝানোর connector।",
+   "points": [
+    "Cause: because, since, as, for, because of/due to/owing to (+ noun)।",
+    "because-এর পর clause বসে; because of-এর পর noun/gerund বসে।",
+    "Result: so, therefore, thus, hence, consequently, as a result, for this reason।",
+    "so বাক্যের মাঝে বসে (comma-এর পর); therefore/consequently প্রায়ই নতুন বাক্যের শুরুতে বসে।",
+    "because ও so একসঙ্গে একই বাক্যে ব্যবহার করা যায় না।",
+    "so … that / such … that ফল বোঝায়: He was so tired that he fell asleep।"
+   ],
+   "examples": [
+    [
+     "He stayed at home because he was ill.",
+     "অসুস্থ ছিল বলে সে বাড়িতে থাকল।"
+    ],
+    [
+     "He was ill, so he stayed at home.",
+     "সে অসুস্থ ছিল, তাই বাড়িতে থাকল।"
+    ],
+    [
+     "The match was cancelled because of the rain.",
+     "বৃষ্টির কারণে খেলা বাতিল হল।"
+    ],
+    [
+     "He did not work; therefore, he failed.",
+     "সে পরিশ্রম করেনি; তাই ফেল করেছে।"
+    ]
+   ]
+  },
+  {
+   "h": "Purpose and Condition",
+   "bn": "উদ্দেশ্য এবং শর্ত বোঝানো।",
+   "points": [
+    "Purpose: to + verb, in order to, so that, in order that, for fear that/lest।",
+    "so that-এর পর সাধারণত can/could/may/might/will/would বসে।",
+    "Condition: if, unless (= if not), provided/providing that, as long as, in case, otherwise, or।",
+    "unless নিজেই negative অর্থ বহন করে; এর পর not বসে না: Unless you work hard, you will fail।",
+    "Imperative + or/otherwise: Hurry up, or you will be late।",
+    "in case = পরিস্থিতির জন্য প্রস্তুত থেকে: Take an umbrella in case it rains।"
+   ],
+   "examples": [
+    [
+     "He works hard so that he may succeed.",
+     "সে সফল হওয়ার জন্য কঠোর পরিশ্রম করে।"
+    ],
+    [
+     "We eat to live.",
+     "আমরা বাঁচার জন্য খাই।"
+    ],
+    [
+     "If you run, you will catch the bus.",
+     "দৌড়ালে বাসটি ধরতে পারবে।"
+    ],
+    [
+     "Unless you study, you will fail.",
+     "পড়াশোনা না করলে ফেল করবে।"
+    ]
+   ]
+  },
+  {
+   "h": "Time and Sequence",
+   "bn": "ঘটনার ক্রম বা সময় বোঝানো।",
+   "points": [
+    "Time: when, while, as, before, after, since, until/till, as soon as, once, whenever।",
+    "Sequence: first(ly), second(ly), then, next, after that, afterwards, finally, at last, lastly।",
+    "while একই সময়ে চলমান দুই কাজ বোঝায়: While I was reading, he was sleeping।",
+    "as soon as = ঠিক সঙ্গে সঙ্গেই: As soon as he saw me, he ran away।",
+    "before/after-এর পরে clause বা noun/gerund বসতে পারে।",
+    "Until/till-এর সঙ্গে negative main clause প্রায়ই আসে: Wait until he comes।"
+   ],
+   "examples": [
+    [
+     "First, wash your hands. Then, eat your food.",
+     "প্রথমে হাত ধোও। তারপর খাও।"
+    ],
+    [
+     "After he finished work, he went home.",
+     "কাজ শেষ করে সে বাড়ি গেল।"
+    ],
+    [
+     "As soon as the bell rang, the students left.",
+     "ঘণ্টা বাজতেই ছাত্ররা বেরিয়ে গেল।"
+    ],
+    [
+     "At last, they reached the village.",
+     "অবশেষে তারা গ্রামে পৌঁছল।"
+    ]
+   ]
+  },
+  {
+   "h": "Example and Summary",
+   "bn": "উদাহরণ ও সারসংক্ষেপ বোঝানো।",
+   "points": [
+    "Example: for example, for instance, such as, namely, that is (i.e.), like।",
+    "Summary/Conclusion: in short, in brief, in conclusion, to sum up, in a word, on the whole, overall।",
+    "Emphasis: indeed, in fact, certainly, especially, above all।",
+    "such as বাক্যের মাঝে noun-এর পরে বসে: fruits such as mango and jackfruit।",
+    "for example/for instance সাধারণত comma দিয়ে আলাদা থাকে।",
+    "Summary connector সাধারণত রচনা বা অনুচ্ছেদের শেষে বসে।"
+   ],
+   "examples": [
+    [
+     "Some birds cannot fly; for example, the ostrich.",
+     "কিছু পাখি উড়তে পারে না; যেমন উটপাখি।"
+    ],
+    [
+     "We grow vegetables such as cabbage and tomato.",
+     "আমরা বাঁধাকপি ও টমেটোর মতো সবজি ফলাই।"
+    ],
+    [
+     "In short, honesty is the best policy.",
+     "সংক্ষেপে, সততাই সর্বোত্তম পন্থা।"
+    ],
+    [
+     "To sum up, the plan is good.",
+     "সারকথা, পরিকল্পনাটি ভালো।"
+    ]
+   ]
+  },
+  {
+   "h": "How to Choose the Right Connector",
+   "bn": "Gap-fill-এ দুই অংশের সম্পর্ক আগে বুঝে নাও।",
+   "points": [
+    "ধাপ ১: দুই অংশের সম্পর্ক ঠিক করো — যোগ, বৈপরীত্য, কারণ, ফল, উদ্দেশ্য, শর্ত, ক্রম না উদাহরণ?",
+    "ধাপ ২: বাক্যের গঠন দেখো — মাঝে clause জুড়বে (because, although) না নতুন বাক্যের শুরুতে (however, therefore)?",
+    "ধাপ ৩: Although/though থাকলে but/yet বসবে না; because থাকলে so বসবে না।",
+    "ধাপ ৪: Noun বা -ing আসলে despite/because of; পূর্ণ clause আসলে although/because।",
+    "ধাপ ৫: অর্থ ঠিক বসিয়ে পড়ে দেখো — যুক্তিসংগত না হলে অপশন বাদ দাও।",
+    "মনে রাখো: কারণ আগে (because), ফল পরে (so/therefore)।"
+   ],
+   "examples": [
+    [
+     "It was raining; however, we went out.",
+     "বৃষ্টি হচ্ছিল; তবুও আমরা বের হলাম।"
+    ],
+    [
+     "He is rich, yet he is unhappy.",
+     "সে ধনী, তবু অসুখী।"
+    ],
+    [
+     "Because of his illness, he missed the exam.",
+     "অসুস্থতার কারণে সে পরীক্ষা মিস করল।"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "প্রথমে দুই অংশের মধ্যে অর্থের সম্পর্ক (কারণ/ফল/বিপরীত) বের করো, তারপর অপশন মেলাও।",
+  "Although/though-এর সঙ্গে but নয়; because-এর সঙ্গে so নয়।",
+  "However, therefore, moreover শব্দের পর comma বসে।"
+ ],
+ "practice": [
+  {
+   "q": "He was tired; ____, he finished the work.",
+   "options": [
+    "therefore",
+    "however",
+    "because",
+    "unless"
+   ],
+   "answer": 1,
+   "why_bn": "ক্লান্ত থাকা সত্ত্বেও কাজ শেষ করা বৈপরীত্য; তাই however।"
+  },
+  {
+   "q": "____ it was raining, we went out.",
+   "options": [
+    "Because",
+    "Although",
+    "So",
+    "Therefore"
+   ],
+   "answer": 1,
+   "why_bn": "বৃষ্টি সত্ত্বেও বের হওয়া বোঝাতে although বসে।"
+  },
+  {
+   "q": "He worked hard ____ he might pass the exam.",
+   "options": [
+    "although",
+    "because",
+    "so that",
+    "unless"
+   ],
+   "answer": 2,
+   "why_bn": "উদ্দেশ্য বোঝাতে so that বসে।"
+  },
+  {
+   "q": "____ you work hard, you will not succeed.",
+   "options": [
+    "If",
+    "Unless",
+    "Although",
+    "Because"
+   ],
+   "answer": 1,
+   "why_bn": "কঠোর পরিশ্রম না করলে সফল হবে না; Unless = if not।"
+  },
+  {
+   "q": "She is intelligent. ____, she is very hardworking.",
+   "options": [
+    "Moreover",
+    "However",
+    "Otherwise",
+    "Therefore"
+   ],
+   "answer": 0,
+   "why_bn": "অতিরিক্ত গুণ যোগ করতে moreover বসে।"
+  },
+  {
+   "q": "Hurry up, ____ you will miss the train.",
+   "options": [
+    "and",
+    "so",
+    "or",
+    "because"
+   ],
+   "answer": 2,
+   "why_bn": "আদেশের পর 'নইলে' অর্থে or বসে।"
+  },
+  {
+   "q": "He did not come ____ he was ill.",
+   "options": [
+    "because",
+    "although",
+    "unless",
+    "however"
+   ],
+   "answer": 0,
+   "why_bn": "না আসার কারণ বোঝাতে because।"
+  },
+  {
+   "q": "____ the heavy rain, the match continued.",
+   "options": [
+    "Although",
+    "Because",
+    "Despite",
+    "Unless"
+   ],
+   "answer": 2,
+   "why_bn": "পরে noun phrase আছে, তাই despite বসবে।"
+  },
+  {
+   "q": "He was ill, ____ he stayed at home.",
+   "options": [
+    "but",
+    "because",
+    "although",
+    "so"
+   ],
+   "answer": 3,
+   "why_bn": "অসুস্থতার ফল বাড়িতে থাকা; তাই so।"
+  },
+  {
+   "q": "Many fruits are rich in vitamins; ____, oranges.",
+   "options": [
+    "however",
+    "in conclusion",
+    "for example",
+    "therefore"
+   ],
+   "answer": 2,
+   "why_bn": "উদাহরণ দেওয়ার জন্য for example।"
+  }
+ ]
+}

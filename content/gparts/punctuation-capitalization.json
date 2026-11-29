@@ -1,0 +1,285 @@
+{
+ "id": "punctuation-capitalization",
+ "title": "Punctuation and Capitalization",
+ "title_bn": "যতিচিহ্ন ও Capital Letter (Punctuation & Capitalization)",
+ "intro_bn": "সঠিক punctuation ও capital letter বাক্যের অর্থ পরিষ্কার করে। অসম্পূর্ণ চিহ্নযুক্ত বাক্য সংশোধন করা পরীক্ষায় প্রায়ই আসে।",
+ "sections": [
+  {
+   "h": "Capital Letters",
+   "bn": "",
+   "points": [
+    "বাক্যের প্রথম অক্ষর capital: The sun rises in the east।",
+    "Pronoun 'I' সবসময় capital: Rahim and I are friends।",
+    "Proper noun (ব্যক্তি, স্থান, দেশ, নদী, ভাষা, ধর্ম): Rahim, Dhaka, Bangladesh, the Padma, English, Islam।",
+    "সপ্তাহের দিন ও মাসের নাম: Monday, February; উৎসব: Eid, Pohela Boishakh।",
+    "Title ও উপাধি নামের সঙ্গে: Dr. Rahman, Mr. Karim, Prime Minister।",
+    "Book/poem-এর নামের প্রধান শব্দ: Gitanjali; Direct speech-এর শুরুর অক্ষর: He said, \"Come here.\""
+   ],
+   "examples": [
+    [
+     "My friend Rahim lives in Chattogram.",
+     "আমার বন্ধু রহিম চট্টগ্রামে থাকে।"
+    ],
+    [
+     "We celebrate Victory Day on 16 December.",
+     "আমরা ১৬ ডিসেম্বর বিজয় দিবস পালন করি।"
+    ],
+    [
+     "She said, \"I am ready.\"",
+     "সে বলল, \"আমি প্রস্তুত।\""
+    ]
+   ]
+  },
+  {
+   "h": "Full Stop, Question Mark, Exclamation Mark",
+   "bn": "",
+   "points": [
+    "Full stop (.) — বিবৃতি বা আদেশ বাক্যের শেষে: She reads a book।",
+    "Abbreviation-এও full stop: Dr., Mr., etc., a.m.।",
+    "Question mark (?) — প্রশ্নের শেষে: What is your name?",
+    "Indirect question-এ question mark বসে না: He asked what my name was।",
+    "Exclamation mark (!) — বিস্ময়, আনন্দ, দুঃখ, সম্বোধনের পর: What a beautiful day! Alas!",
+    "Wh-exclamation ও interjection (Hurrah!, Oh!) -এর পর ! বসে।"
+   ],
+   "examples": [
+    [
+     "Where do you live?",
+     "তুমি কোথায় থাকো?"
+    ],
+    [
+     "He asked where I lived.",
+     "সে জিজ্ঞাসা করল আমি কোথায় থাকি।"
+    ],
+    [
+     "Hurrah! We have won.",
+     "হুররে! আমরা জিতেছি।"
+    ]
+   ]
+  },
+  {
+   "h": "Comma and Semicolon",
+   "bn": "",
+   "points": [
+    "তালিকায় comma: He bought rice, dal, oil and salt।",
+    "সম্বোধন ও Yes/No-এর পর comma: Rahim, come here। Yes, I know।",
+    "Introductory clause-এর পর comma: When he came, I left।",
+    "Direct speech-এর আগে/পরে comma: He said, \"I am fine.\"",
+    "Non-defining অংশ comma-এর মাঝে: Dhaka, the capital of Bangladesh, is a big city।",
+    "Semicolon (;) — দুটি সংশ্লিষ্ট স্বাধীন clause যুক্ত করতে: He was ill; he did not come।"
+   ],
+   "examples": [
+    [
+     "Mina, please sit down.",
+     "মিনা, দয়া করে বসো।"
+    ],
+    [
+     "If it rains, we will stay home.",
+     "বৃষ্টি হলে আমরা বাড়িতে থাকব।"
+    ],
+    [
+     "I was tired; I went to bed.",
+     "আমি ক্লান্ত ছিলাম; ঘুমাতে গেলাম।"
+    ]
+   ]
+  },
+  {
+   "h": "Apostrophe",
+   "bn": "",
+   "points": [
+    "Possessive singular: 's — Rahim's book, the boy's bag।",
+    "Plural noun যার শেষে s: শুধু apostrophe — the boys' room, the teachers' office।",
+    "s ছাড়া plural: 's — children's park, men's room।",
+    "Contraction: don't (do not), it's (it is/it has), I'm (I am), can't (cannot)।",
+    "its (মালিকানা, apostrophe নেই) ও it's (it is) আলাদা: The cat licked its paw। It's raining।",
+    "Pronoun-এর possessive-এ apostrophe বসে না: yours, hers, ours, theirs।"
+   ],
+   "examples": [
+    [
+     "This is Rahim's pen.",
+     "এটি রহিমের কলম।"
+    ],
+    [
+     "The girls' hostel is new.",
+     "মেয়েদের হোস্টেল নতুন।"
+    ],
+    [
+     "It's a nice day.",
+     "দিনটি সুন্দর।"
+    ],
+    [
+     "The dog wagged its tail.",
+     "কুকুরটি তার লেজ নাড়ল।"
+    ]
+   ]
+  },
+  {
+   "h": "Colon, Quotation Marks, Hyphen and Dash",
+   "bn": "",
+   "points": [
+    "Colon (:) — তালিকা বা ব্যাখ্যার আগে: He has one aim: to pass the exam।",
+    "Colon time ও letter-এ: 10:30; Dear Sir:",
+    "Quotation marks (\" \" বা ' ') — সরাসরি উক্তি: She said, \"I like tea.\"",
+    "Book/poem/news title-ও quotation marks-এ বা italic-এ লেখা যায়।",
+    "Hyphen (-) — যৌগ শব্দ ও সংখ্যা: well-known, mother-in-law, twenty-five, a ten-year-old girl।",
+    "Dash (—) — হঠাৎ বিরতি বা অতিরিক্ত তথ্য: He is honest—very honest।"
+   ],
+   "examples": [
+    [
+     "Bring three things: a pen, a book and a bag.",
+     "তিনটি জিনিস আনো: কলম, বই ও ব্যাগ।"
+    ],
+    [
+     "\"I am happy,\" said Rina.",
+     "\"আমি খুশি,\" বলল রিনা।"
+    ],
+    [
+     "She is a well-known singer.",
+     "সে একজন সুপরিচিত গায়িকা।"
+    ]
+   ]
+  },
+  {
+   "h": "Correcting an Unpunctuated Sentence",
+   "bn": "ধাপে ধাপে সংশোধন করার নিয়ম।",
+   "points": [
+    "ধাপ ১: বাক্যের শুরু ও proper noun-এ capital বসাও।",
+    "ধাপ ২: বাক্য প্রশ্ন, আদেশ না বিস্ময় বুঝে শেষে ?, . বা ! বসাও।",
+    "ধাপ ৩: তালিকা, সম্বোধন ও Direct speech-এ comma ও quotation marks বসাও।",
+    "ধাপ ৪: Possessive ও contraction-এ apostrophe বসাও।",
+    "ধাপ ৫: সংশোধিত বাক্য আবার পড়ে দেখো।",
+    "Quotation-এর ভেতরে শেষ punctuation (. , ? !) থাকে।"
+   ],
+   "examples": [
+    [
+     "what is your name → What is your name?",
+     "তোমার নাম কী?"
+    ],
+    [
+     "rahim said i am going to dhaka → Rahim said, \"I am going to Dhaka.\"",
+     "রহিম বলল, \"আমি ঢাকা যাচ্ছি।\""
+    ],
+    [
+     "he bought mangoes apples and bananas → He bought mangoes, apples and bananas.",
+     "সে আম, আপেল ও কলা কিনল।"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "Proper noun, I, বাক্যের শুরু ও Direct speech-এর প্রথম অক্ষরে capital দিতে ভুলো না।",
+  "its (মালিকানা) ও it's (it is) গুলিয়ে ফেলো না।",
+  "Direct speech-এর আগে comma এবং উক্তির শেষে punctuation quotation mark-এর ভেতরে বসে।"
+ ],
+ "practice": [
+  {
+   "q": "Choose the correct sentence.",
+   "options": [
+    "what is your name?",
+    "What is your name.",
+    "What is your name?",
+    "what is your name."
+   ],
+   "answer": 2,
+   "why_bn": "বাক্যের শুরুতে capital এবং শেষে ? বসে।"
+  },
+  {
+   "q": "Choose the correctly punctuated sentence.",
+   "options": [
+    "He said, \"I am fine.\"",
+    "He said \"I am fine\".",
+    "He said, I am fine.",
+    "He said \"i am fine.\""
+   ],
+   "answer": 0,
+   "why_bn": "Comma, quotation marks ও capital I ঠিক আছে।"
+  },
+  {
+   "q": "This is ____ book.",
+   "options": [
+    "Rahims",
+    "Rahim's",
+    "Rahims'",
+    "Rahim`s"
+   ],
+   "answer": 1,
+   "why_bn": "Possessive singular-এ 's বসে।"
+  },
+  {
+   "q": "The cat licked ____ paws.",
+   "options": [
+    "it's",
+    "its'",
+    "it",
+    "its"
+   ],
+   "answer": 3,
+   "why_bn": "Possessive its-এ apostrophe বসে না।"
+  },
+  {
+   "q": "Choose the correct sentence.",
+   "options": [
+    "we live in dhaka.",
+    "We live in dhaka.",
+    "We live in Dhaka.",
+    "we live in Dhaka."
+   ],
+   "answer": 2,
+   "why_bn": "বাক্যের শুরু ও proper noun-এ capital।"
+  },
+  {
+   "q": "Choose the correct sentence.",
+   "options": [
+    "He bought rice dal, and oil.",
+    "He bought rice, dal and oil.",
+    "He bought, rice dal and oil.",
+    "He bought rice, dal, and, oil."
+   ],
+   "answer": 1,
+   "why_bn": "তালিকার আইটেমের মাঝে comma বসে।"
+  },
+  {
+   "q": "Choose the correct sentence.",
+   "options": [
+    "What a beautiful flower?",
+    "What a beautiful flower.",
+    "What a beautiful flower!",
+    "What a beautiful flower,"
+   ],
+   "answer": 2,
+   "why_bn": "বিস্ময়সূচক বাক্যের শেষে ! বসে।"
+  },
+  {
+   "q": "He had only one aim ____ to win.",
+   "options": [
+    "a comma (,)",
+    "a colon (:)",
+    "a full stop (.)",
+    "a question mark (?)"
+   ],
+   "answer": 1,
+   "why_bn": "ব্যাখ্যা বা লক্ষ্য দেখানোর আগে colon বসে।"
+  },
+  {
+   "q": "Choose the correct sentence.",
+   "options": [
+    "my friend rahim lives in chattogram.",
+    "My Friend Rahim lives in chattogram.",
+    "My friend Rahim lives in Chattogram.",
+    "my friend Rahim lives in Chattogram."
+   ],
+   "answer": 2,
+   "why_bn": "শুরুর অক্ষর ও proper noun-এ capital।"
+  },
+  {
+   "q": "She is a ____ girl.",
+   "options": [
+    "ten year old",
+    "ten year-old",
+    "ten, year, old",
+    "ten-year-old"
+   ],
+   "answer": 3,
+   "why_bn": "যৌগ বিশেষণে hyphen বসে।"
+  }
+ ]
+}

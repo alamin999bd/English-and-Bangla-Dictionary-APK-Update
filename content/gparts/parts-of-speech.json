@@ -1,0 +1,245 @@
+{
+ "id": "parts-of-speech",
+ "title": "Parts of Speech",
+ "title_bn": "পার্টস অব স্পিচ",
+ "intro_bn": "ইংরেজি শব্দ আট ভাগে ভাগ করা হয়। বাক্যে শব্দের কাজ দেখে তার part of speech চেনা যায়।",
+ "sections": [
+  {
+   "h": "Noun ও Pronoun",
+   "bn": "Noun হলো নাম, Pronoun হলো noun-এর বদলে বসা শব্দ।",
+   "points": [
+    "Noun-এর kinds: Proper (Dhaka), Common (boy), Collective (class), Material (gold), Abstract (honesty)।",
+    "Noun চেনার উপায়: the/a/an-এর পরে বসে, subject বা object হয়।",
+    "Pronoun-এর kinds: Personal (he, they), Possessive (mine, hers), Reflexive (himself), Demonstrative (this, those), Relative (who, which)।",
+    "Subject form: I, he, she, we, they; Object form: me, him, her, us, them।"
+   ],
+   "examples": [
+    [
+     "Honesty is the best policy.",
+     "Honesty abstract noun"
+    ],
+    [
+     "The teacher gave her a book.",
+     "her = object pronoun"
+    ],
+    [
+     "She hurt herself.",
+     "herself = reflexive pronoun"
+    ]
+   ]
+  },
+  {
+   "h": "Verb",
+   "bn": "Verb কাজ বা অবস্থা বোঝায়।",
+   "points": [
+    "Main verb ও Auxiliary (helping) verb: is, have, do, will, can।",
+    "Transitive verb-এর object লাগে (read a book); Intransitive-এর লাগে না (birds fly)।",
+    "Finite verb-এর subject ও tense থাকে; Non-finite verb (to go, going, gone) নয়।",
+    "Verb-এর তিন form: Present, Past, Past Participle (go-went-gone)।"
+   ],
+   "examples": [
+    [
+     "She writes a letter.",
+     "writes transitive verb"
+    ],
+    [
+     "The sun rises in the east.",
+     "rises intransitive verb"
+    ],
+    [
+     "He has gone home.",
+     "has = auxiliary, gone = main verb"
+    ]
+   ]
+  },
+  {
+   "h": "Adjective ও Adverb",
+   "bn": "Adjective noun-কে বর্ণনা করে; Adverb verb, adjective বা অন্য adverb-কে বর্ণনা করে।",
+   "points": [
+    "Adjective-এর kinds: quality (good), quantity (much), number (five), demonstrative (this), possessive (my)।",
+    "Adverb-এর kinds: manner (slowly), time (now), place (here), frequency (always), degree (very)।",
+    "অনেক adverb = adjective + ly (quick-quickly); কিন্তু fast, hard, late adjective ও adverb দুটোই হতে পারে।",
+    "Adjective be/seem/become-এর পরে বসে: She looks happy।"
+   ],
+   "examples": [
+    [
+     "He is a clever boy.",
+     "clever = adjective"
+    ],
+    [
+     "He speaks very clearly.",
+     "very ও clearly = adverb"
+    ],
+    [
+     "She runs fast.",
+     "fast = adverb"
+    ]
+   ]
+  },
+  {
+   "h": "Preposition",
+   "bn": "Noun/pronoun-এর আগে বসে অন্য শব্দের সঙ্গে সম্পর্ক বোঝায়।",
+   "points": [
+    "Time: at 5 pm, on Friday, in May, since 2020, for two hours।",
+    "Place: in the room, on the table, at the door, under the tree।",
+    "Preposition-এর পরে noun, pronoun বা gerund (-ing) বসে: good at swimming।",
+    "Appropriate preposition মুখস্থ করতে হয়: depend on, interested in, afraid of।"
+   ],
+   "examples": [
+    [
+     "She is good at English.",
+     "good at"
+    ],
+    [
+     "The book is on the table.",
+     "on = place"
+    ],
+    [
+     "He depends on his parents.",
+     "depend on"
+    ]
+   ]
+  },
+  {
+   "h": "Conjunction ও Interjection",
+   "bn": "Conjunction শব্দ বা বাক্য জোড়ে; Interjection হঠাৎ আবেগ প্রকাশ করে।",
+   "points": [
+    "Coordinating: and, but, or, so।",
+    "Subordinating: because, although, if, when, that, while।",
+    "Correlative: either…or, neither…nor, both…and, not only…but also।",
+    "Interjection-এর পরে সাধারণত ! বসে: Alas! Hurrah! Oh!"
+   ],
+   "examples": [
+    [
+     "I was tired, but I finished the work.",
+     "but = conjunction"
+    ],
+    [
+     "Although it rained, we went out.",
+     "although = subordinating conjunction"
+    ],
+    [
+     "Alas! He is dead.",
+     "Alas = interjection"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "একই শব্দ বাক্যে কাজ অনুযায়ী part of speech বদলায়: Fast (adj) / run fast (adv)।",
+  "Part of speech চিনতে শব্দটি বাক্যে কী কাজ করছে দেখো, শব্দের চেহারা নয়।",
+  "Noun-এর আগে adjective, verb-এর আগে/পরে adverb বসে।"
+ ],
+ "practice": [
+  {
+   "q": "In 'Honesty is a virtue.' which word is a verb?",
+   "options": [
+    "is",
+    "a",
+    "virtue",
+    "Honesty"
+   ],
+   "answer": 0,
+   "why_bn": "is হলো verb (be verb)।"
+  },
+  {
+   "q": "'She sings sweetly.' The word 'sweetly' is a/an ____.",
+   "options": [
+    "noun",
+    "verb",
+    "adjective",
+    "adverb"
+   ],
+   "answer": 3,
+   "why_bn": "sweetly verb sings-কে বর্ণনা করছে, তাই adverb।"
+  },
+  {
+   "q": "'Gold is a precious metal.' 'Gold' is a ____ noun.",
+   "options": [
+    "proper",
+    "collective",
+    "material",
+    "abstract"
+   ],
+   "answer": 2,
+   "why_bn": "Gold একটি পদার্থ, তাই material noun।"
+  },
+  {
+   "q": "He is afraid ____ snakes.",
+   "options": [
+    "of",
+    "at",
+    "to",
+    "with"
+   ],
+   "answer": 0,
+   "why_bn": "afraid of সঠিক preposition।"
+  },
+  {
+   "q": "'Alas! We have lost.' 'Alas' is a/an ____.",
+   "options": [
+    "preposition",
+    "conjunction",
+    "interjection",
+    "adverb"
+   ],
+   "answer": 2,
+   "why_bn": "দুঃখের হঠাৎ প্রকাশ, তাই interjection।"
+  },
+  {
+   "q": "'I hurt ____ yesterday.' (reflexive)",
+   "options": [
+    "mine",
+    "I",
+    "me",
+    "myself"
+   ],
+   "answer": 3,
+   "why_bn": "Subject ও object একই হলে reflexive pronoun myself বসে।"
+  },
+  {
+   "q": "'Birds fly.' The verb 'fly' here is ____.",
+   "options": [
+    "transitive",
+    "intransitive",
+    "auxiliary",
+    "non-finite"
+   ],
+   "answer": 1,
+   "why_bn": "fly-এর object নেই, তাই intransitive।"
+  },
+  {
+   "q": "'Class' in 'The class is silent' is a ____ noun.",
+   "options": [
+    "material",
+    "proper",
+    "abstract",
+    "collective"
+   ],
+   "answer": 3,
+   "why_bn": "একদল ছাত্রকে class বোঝায়, তাই collective noun।"
+  },
+  {
+   "q": "Which is a correlative conjunction pair?",
+   "options": [
+    "and…but",
+    "either…or",
+    "if…then so",
+    "because…so"
+   ],
+   "answer": 1,
+   "why_bn": "either…or একটি correlative conjunction।"
+  },
+  {
+   "q": "'This book is mine.' 'mine' is a ____ pronoun.",
+   "options": [
+    "possessive",
+    "relative",
+    "demonstrative",
+    "reflexive"
+   ],
+   "answer": 0,
+   "why_bn": "mine মালিকানা বোঝায়, তাই possessive pronoun।"
+  }
+ ]
+}

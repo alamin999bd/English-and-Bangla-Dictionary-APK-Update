@@ -1,0 +1,600 @@
+sort | n: a category of things distinguished by some common characteristic or quality // v: examine in order to test suitability | data: বাছাই করা; শ্রেণীবিভক্ত করা; প্রকার; বর্গ; জাত; রকম; ধরন
+section | n: a self-contained part of a larger composition (written or musical) // v: divide into segments | data: অধ্যায়; কর্তিত বা বিচ্ছিন্ন অংশ; ভাগ; অনুচ্ছেদ; বিভাগ; খণ্ড; শাখা
+reported | a: made known or told about; especially presented in a formal account | data: জ্ঞাপিত
+region | n: the extended spatial location of something | data: এলাকা; নির্দিষ্ট বৈশিষ্ট্যযুক্ত অঞ্চল; প্রশাসনিক এলাকা; স্থান; দেশাংশ; প্রদেশ; অংশ
+quickly | r: with rapid movements | data: দ্রুত; দ্রুততা; শিগ্গির; অবিলম্বে; শীঘ্র; চট্; ঝটিতি
+previous | a: just preceding something else in time or order | data: পূর্ববর্তী; পূর্বকালীন; পূর্বগামী; প্রাক্তন; আগেকার; পূর্বতন; সাবেক
+particular | n: a fact about some part (as opposed to general) // a: unique or specific to a person or thing or category | data: বিশেষ; সূক্ষ্ম অংশ; স্বতন্ত্র অংশ; ক্ষুদ্র অংশ; বিশেষ ঘটনা; বিশেষ বিবরণ; নির্দিষ্ট অংশ
+nearly | r: (of actions or states) slightly short of or not quite accomplished; all but | data: প্রায়; কাছাকাছি; কাছে; নাগাদ; ষৎ কম; ঘনিষ্ঠরূপে; ঘনিষ্ঠভাবে
+message | n: a communication (usually brief) that is written or spoken or signaled // v: send a message to | data: বার্তা; বাণী; সংবাদ; বার্তারুপে প্রেরণ করা; প্রেরণ করা
+loved | a: held dear | data: পছন্দ
+leading | n: thin strip of metal used to separate lines of type in printing // a: indicating the most important performer or role | data: নেতৃত্ব; নির্বাহ; পথপ্রদর্শন; পরিচালনা; নায়কতা; অধিনায়কত্ব; আধ্যাত্মিক উপদেশ
+kept | a: (especially of promises or contracts) not violated or disregarded | data: রাখা; গোপিত; পালিত; থোত্তয়া; নিহিত
+join | n: the shape or manner in which things come together and a connection is made // v: become part of; become a member of a group or organization | data: যোগদান করা; মিলন; জোড়; সংযোগ; সম্বদ্ধ করা; জোড়া; জোড়া দেত্তয়া
+interesting | a: arousing or holding the attention | data: আকর্ষণীয়; জবর; কৌতূহলোদ্দীপক; আকর্ষণপূর্ণ
+individual | n: a human being // a: being or characteristic of a single thing or person | data: ব্যক্তি; জন; লোক; বেটা; ব্যক্তিগত; স্বতন্ত্র; একক
+ice | n: water frozen in the solid state // v: decorate with frosting | data: বরফ; জমাট বাঁধান
+husband | n: a married man; a woman's partner in marriage // v: use cautiously and frugally | data: স্বামী; পতি; ভর্তা; জীবনসঙ্গী; ভাতার; ক্ষেত্রী; নাথ
+hi | n: an expression of greeting | data: হাই; মনোযোগ আকর্ষক অব্যয়; মনোযোগ আকর্ষক অব্যয়
+focus | n: the concentration of attention or energy on something // v: direct one's attention on something | data: ফোকাস; নাভিগত করান; রশ্মিকেন্দ্রীভূত করা; কেন্দ্রবিন্দু; নাভি; ফোক্স্; উত্সবিন্দু
+female | n: an animal that produces gametes (ova) that can be fertilized by male gametes (spermatozoa) // a: being the sex (of plant or animal) that produces fertilizable gametes (ova) from which off | data: মহিলা; মাদী; স্ত্রীজাতীয়; স্ত্রী-সংক্রান্ত; মেয়েলি; স্ত্রীসুলভ; মেয়েলী
+despite | n: lack of respect accompanied by a feeling of intense dislike | data: সত্ত্বেও; অবজ্ঞা; ঘৃণা; সত্ত্বেত্ত; দ্বেষ
+described | a: represented in words especially with sharpness and detail | data: বর্ণিত; কথিত; অঙ্কিত; আঁকা
+cross | n: a wooden structure consisting of an upright post with a transverse piece // v: travel across or pass over // a: extending or lying across; in a crosswise direction; at right angles to the long axis | data: ক্রুশ; বধকাষ্ঠ; রেখন; সঙ্কর; ক্লেশ; আড়াআড়ি; পার হইয়া যাত্তয়া
+credit | n: approval // v: give someone credit for something | data: বিশ্বাস; আস্থা; কৃতিত্ব; সুনাম; সুখ্যাতি
+content | n: everything that is included in a collection and that is held or included in something // v: satisfy in a limited way // a: satisfied or showing satisfaction with things as they are | data: অভ্যন্তরস্থ বস্তু
+completely | r: to a complete degree or to the full or entire extent (`whole' is often used informally for | data: সম্পূর্ণরূপে; সম্পূর্ণভাবে; পুরাপুরিভাবে; পুরাদস্তুরভাবে; পুরাপুরি; একদম; আমূল
+certainly | r: definitely or positively (`sure' is sometimes used informally for `surely') | data: অবশ্যই
+campaign | n: a race between candidates for elective office // v: run, stand, or compete for an office or a position | data: প্রচারাভিযান; সামরিক অভিযানসমূহ; যুদ্ধ; সংগঠিত ত্ত ব্যাপক প্রচারকার্য; অভিযান
+california | n: a state in the western United States on the Pacific; the 3rd largest state; known for eart | data: ক্যালিফর্নিয়া
+ass | n: the fleshy part of the human body that you sit on | data: গাধা; রামছাগল; রামবোকা; বুদ্ধু; পায়ু; মলদ্বার; গুহ্য
+tour | n: a journey or route all the way around a particular place or area // v: make a tour of a certain place | data: সফর; সফরে বাহির হত্তয়া; ভ্রমণ করা; বৃত্তাকারে পরিভ্রমণ; বৃত্তাকারে পরিভ্রমণ করা; ভ্রমণ; রোঁদ
+sale | n: a particular instance of selling | data: বিক্রয়; বিক্রি; মূল্যহ্রাস; বিক্রী; বিকি; বিকিকিনি; নিষ্ক্রয়
+positive | n: the primary form of an adjective or adverb; denotes a quality without qualification, compa // a: characterized by or displaying affirmation or acceptance or certainty etc. | data: ধনাত্মক; নির্দিষ্টরূপে বর্ণিত; স্পষ্টরূপে বর্ণিত; ডাহা; প্রকৃত; যথার্থ; নিশ্চিত
+link | n: the means of connection between things linked in series // v: make a logical or causal connection | data: চেন; শিকল ইত্যাদির এক একটি আংটা; দৈর্ঘ্যের একক; গ্রথিত বা গ্রন্থিত করা
+kid | n: a young person of either sex // v: tell false information to for fun | data: ছাগলছানা; ধাপ্পা দেত্তয়া; ভাঁত্ততা দেত্তয়া; প্রসব করা; ছাগলছানার চামড়া; অতিমোলায়েম; তামাসা করা
+jesus | n: a teacher and prophet born in Bethlehem and active in Nazareth; his life and sermons form  | data: যীশু; খ্রীষ্টধর্মের প্রবর্তক; মনুষ্যজাতির ত্রাণকত্র্তা
+fair | n: a traveling show; having sideshows and rides and games of skill etc. // v: join so that the external surfaces blend smoothly // a: free from favoritism or self-interest or bias or deception; conforming with established st // r: in conformity with the rules or laws and without fraud or cheating | data: ন্যায্য; উজ্জ্বলভাবে; স্পষ্টভাবে; পরিষ্কারভাবে; নির্দোষভাবে; সুন্দরভাবে; চমত্কারভাবে
+drop | n: a shape that is spherical and small // v: let fall to the ground | data: ঝরা; অবনতি; কণামাত্র; মদ বা মদের গেলাস; ছিটা; ছিট; বিন্দু
+contact | n: close interaction // v: be in or establish communication with | data: সংস্পর্শ; সংযোগ; ছোঁয়াচ; যোগাযোগ
+consider | v: deem to be | data: ভেবে দেখা; বিবেচনা করা; হিসেবের মধ্যে আনা; ধারণা করা
+winning | n: succeeding with great difficulty // a: having won | data: চিত্তাকর্ষক; জয়াবহ
+significant | a: important in effect or meaning | data: গুরুত্বপূর্ণ; কেতন; অর্থপূর্ণ; অর্থযুক্ত; সার্থক; সার্থ; লক্ষণযুক্ত
+quick | n: any area of the body that is highly sensitive to pain (as the flesh underneath the skin or // a: accomplished rapidly and without delay // r: with little or no delay | data: দ্রুত; অবিলম্বে; দ্রুতবেগে; সত্বর; তাড়াতাড়ি; ত্বরন্বিতভাবে; জীববর্গ
+numbers | n: the fourth book of the Old Testament; contains a record of the number of Israelites who fo | data: সংখ্যা
+nature | n: the essential qualities or characteristics by which something is recognized | data: প্রকৃতি; বিশ্বব্রহ্মাণ্ড; বস্তুবিশ্ব; জীবনযাত্রা; নিসর্গশোভা; স্বভাব; চরিত্র
+minute | n: a unit of time equal to 60 seconds or 1/60th of an hour // a: infinitely or immeasurably small | data: অতি ক্ষুদ্র; অতি সূক্ষ্ম; অতি অল্প; ঘন্টার বা ডিগ্রীর ষাট ভাগের এক ভাগ
+leaving | n: the act of departing | data: ছোড়
+immediately | r: without delay or hesitation; with no time intervening | data: অবিলম্বে; প্রত্যক্ষভাবে; তাৎক্ষণাৎ; বিলম্ব না করে; তখনই; অচিরাৎ; অচিরে
+extra | n: a minor actor in crowd scenes // a: more than is needed, desired, or required // r: unusually or exceptionally | data: অতিরিক্ত; অতিরিক্তভাবে; অতিরিক্ত বস্তু; ফাউ; বাড়তি মূল্য; বাড়তি মাসুল; বাড়তি অর্থপ্রদান
+earlier | a: (comparative and superlative of `early') more early than; most early // r: earlier in time; previously | data: পূর্বে
+conditions | n: the prevailing context that influences the performance or the outcome of a process | data: পরিবেশ
+additional | a: further or added | data: অতিরিক্ত; অন্য কিছুর সঙ্গে যুক্ত; বাড়তি; সংযোজিত; অপর; অধিক
+absolutely | r: completely and without qualification; used informally as intensifiers | data: একেবারে; সম্পূর্ণভাবে; নিছক; সম্পূর্ণরূপে; পুরাপুরিভাবে; নিপট
+statement | n: a message that is stated or declared; a communication (oral or written) setting forth part | data: বিবৃতি; উক্তি; বিবরণ; বর্ণনা; বিবৃত-করণ; বিবৃতিদান; নিবেদন
+spend | v: pass time in a specific way | data: ব্যয় করা; ঢালা; খরচ করা; অতিবাহন করা; অতিবাহিত করা; অতিপাত করা; ফুরাইয়া ফেলা
+sold | a: disposed of to a purchaser | data: বিক্রীত; বিকান
+scene | n: the place where some action occurs | data: দৃশ্য; ঘটনাস্থল; অকুস্থল; নাট্যমঁচ; গর্ভাঙ্ক; অভিনয়মঁচের দৃশ্যপট; অভিনয়মঁচের যবনিকা
+safety | n: the state of being certain that adverse effects will not be caused by some agent under def | data: নিরাপত্তা; ক্ষুর প্রয়োগ করা; ক্ষৌরি করা; কামানো; বাঁচন
+posted | a: publicly announced | data: দ্রুতবেগ
+photo | n: a representation of a person or scene in the form of a print or transparent slide; recorde | data: ছবি; আলোক; আলোকজ; আলোকচিত্র; প্রতিরুপ
+movement | n: a change of position that does not entail a change of location | data: নড়াচড়া; চলাফেরা; চলন; গতি; গতিবিধি; আন্দোলন; বিচলন
+manager | n: someone who controls resources and expenditures | data: পরিচালক; ব্যবস্থাপক; অধ্যক্ষ; কারকুন; শাসক; কার্যাধিপ; কার্যাধিক্ষ
+income | n: the financial gain (earned or unearned) accruing over a given period of time | data: আয়; রোজগার; অর্থাগম; উপার্জন; ধনাগম; কামাই; জমা
+favorite | n: something regarded with special favor or liking // a: appealing to the general public | data: প্রিয়; আনুকূল্যপ্রাপ্ত; প্রশ্রয়প্রাপ্ত; প্রি়; মান্য; সমাদৃত; প্রি়পাত্র
+episode | n: a happening that is distinctive in a series of related events | data: উপাখ্যান; অনুকাহিনী; কাহিনী; প্রাসঙ্গিক উপাখ্যান; ঘটনা; কাহিনীর বা কবিতার অন্তর্গত ক্ষুদ্রতর উপাখ্যান; অনুকাহিন
+construction | n: the act of constructing something | data: নির্মাণকার্য; নির্মাণ; গঠন; নির্মিত বস্তু; বাক্যের পদবিন্যাস
+canada | n: a nation in northern North America; the French were the first Europeans to settle in mainl | data: কানাডা
+agree | v: be in accord; be in agreement | data: একমত; মন করা; সম্মত হত্তয়া; রাজী হত্তয়া; মানা; মানিয়া লত্তয়া; মানাইয়া চলা
+subject | n: the subject matter of a conversation or discussion // v: cause to experience or suffer or make liable or vulnerable to // a: possibly accepting or permitting | data: বিষয়; দমন করা; বশে আনা; উপলক্ষ্য; প্রসঙ্গ; উদ্দেশ্য; অধীন লোক
+search | n: the activity of looking thoroughly in order to find something or someone // v: try to locate or discover, or try to establish the existence of | data: অনুসন্ধান; সন্ধান করা; খুঁজা; খোঁজা; খোঁজ করা; খোঁজ লত্তয়া; তালাস করা
+particularly | r: to a distinctly greater extent or degree than is common | data: বিশেষভাবে; বিশেষত; অত্যন্ত; অতি; অতিশয়; সাতিশয়; সূক্ষ্মরূপে
+heavy | n: an actor who plays villainous roles // a: of comparatively great physical weight or density // r: slowly as if burdened by much weight | data: ভারী; গুরু ভার; বোঝাই; গুরু; গুরুভার; গুরুত্বপূর্ণ; দুর্বহ
+gun | n: a weapon that discharges a missile at high velocity (especially from a metal tube or barre // v: shoot with a gun | data: বন্দুক; কামান; তোপ; রাইফেল; রিভলভর; অগ্নি-বর্ষক; বন্দুক দাগিয়া নির্দেশ
+friday | n: the sixth day of the week; the fifth working day | data: শুক্রবার
+expected | a: considered likely or probable to happen or arrive | data: প্রত্যাশিত; অপেক্ষিত; আশঁসিত; প্রতীক্ষিত
+designed | a: done or made or performed with purpose and intent | data: পরিকল্পিত; অভিপ্রেত; ছাঁদা
+definitely | r: without question and beyond doubt | data: স্পষ্টভাবে
+costs | n: pecuniary reimbursement to the winning party for the expenses of litigation | data: খরচ; মোকদ্দমার ব্যয়
+continued | a: without stop or interruption | data: বিস্তৃত; অপ্রতিহত
+collection | n: several things grouped together or considered as a whole | data: সংগ্রহ; সংকলন; আদায়; সম্ভার; সঙ্কলন; সমাহরণ; উপচয়
+coach | n: (sports) someone in charge of training an athlete or a team // v: teach and supervise (someone); act as a trainer or coach (to), as in sports | data: ঘোড়ায় টানা চার চাকার গাড়ি; গৃহশিক্ষক; প্রশিক্ষক
+calling | n: the particular occupation for which you are trained | data: জীবিকা; কোনো কর্মের প্রতি অন্তরে অনুভূত গভীর আহ্বান; পেশা; ব্যবসায়
+asking | n: the verbal act of requesting | data: চাহন; জিজ্ঞাসমান
+announced | a: declared publicly; made widely known | data: ঘোষিত; প্রকাশিত; প্রচারিত; বিজ্ঞাপিত; উত্কীর্তিত
+ability | n: the quality of being able to perform; a quality that permits or facilitates achievement or | data: ক্ষমতা; যোগ্যতা; দক্ষতা; সামর্থ্য; সক্ষমতা; বল; কার্যক্ষমতা
+unit | n: any division of quantity accepted as a standard of measurement or exchange | data: একক; এক; একমাত্র জিনিস; একমাত্র ব্যক্তি; সর্বনিম্ন পূর্ণসংখ্যা; হিসাবের মান; মাত্রা
+secretary | n: a person who is head of an administrative department of government | data: সচিব; সম্পাদক; মন্ত্রী; কেরাণী; কার্যনির্বাহক; মুনশি; লেখার টেীবল
+regular | n: a regular patron // a: in accordance with fixed order or procedure or principle | data: নিয়মিত; সুগঠিত; সুছাঁদ; সমাঙ্গ; সুসমঞ্জস আকৃতিবিশিষ্ট; নির্দিষ্ট ছাঁদে সাজানো; সুবিন্যস্ত
+product | n: commodities offered for sale | data: পণ্য; উত্পাদিত বস্তু; সৃষ্ট বস্তু; ফলাফল; কাজ; সন্তান; গুণফল
+plus | n: a useful or valuable quality // a: on the positive side or higher end of a scale | data: যোগ; সংযোজন; উদ্বৃত্ত অংশ; যোগচিহ্ন; যোগে; যোগ দিয়া; যুক্ত
+material | n: the tangible substance that goes into the makeup of a physical object // a: concerned with worldly rather than spiritual interests | data: জড়; গুরুত্বপূর্ণ; প্রয়োজনীয়; দৈহিক; আধ্যাত্মিক নয় এমন; পার্থিব; উপাদান
+leader | n: a person who rules or guides or inspires others | data: নেতা; দলপতি; সর্দার; অধিনায়ক; নায়ক; পথপ্রদর্শক; জননায়ক
+lady | n: a polite name for any woman | data: মহিলা; ভদ্রমহিলা; সম্ভ্রান্ত মহিলা; প্রেমিকা; কত্রী; গৃহিণী
+judge | n: a public official authorized to decide questions brought before a court of justice // v: determine the result of (a competition) | data: বিচারক; বিচারপূর্বক মীমাংসা করা; রায়দান করা; রায় দেত্তয়া; বিবেচনা করা; গণ্য করা; সাব্যস্ত করা
+interested | a: having or showing interest; especially curiosity or fascination or concern | data: আগ্রহী; কৌতূহলী; স্বার্থসম্পন্ন; পক্ষপাতপূর্ণ; অনুরাগী
+hotel | n: a building where travelers can pay for lodging and meals and other services | data: হোটেল; পান্থশালা; পান্থনিবাস; বড় সরাই; পান্থাবাস
+global | a: involving the entire earth; not limited or provincial in scope | data: বিশ্বব্যাপী; সর্বব্যাপক; পৃথিবীব্যাপী; ভূমণ্ডলীয়; সর্বত্র প্রযোজ্য; সার্বজনীন; সর্বব্যাপী
+german | n: a person of German nationality // a: of or pertaining to or characteristic of Germany or its people or language | data: জার্মান; খুড়তুত; জর্মানির; জর্মান-জাতীয়; জর্মান-জাতির; জর্মান-ভাষার; জর্মান-ভাষাভাষী
+generally | r: usually; as a rule | data: সাধারণত; সাধারণভাবে; সর্বজনীনভাবে; একত্রে; সচরাচর; প্রায় ক্ষেত্রেই; মোষের উপর
+fit | n: a display of bad temper // v: be agreeable or acceptable to // a: meeting adequate standards for a purpose | data: ফিট; মূচ্র্ছা; ক্ষণিক আক্রমণ; রোগের আক্রমণ; মৃগীরোগের আক্রমণ; অঙ্গাদির আক্ষেপ; যোগ্যতার মান
+developed | a: being changed over time so as to be e.g. stronger or more complete or more useful | data: উন্নত; বিকশিত; উন্নীত; কুপিত; উন্নমিত; উদ্দীপিত; উদ্বর্তিত
+dad | n: an informal term for a father; probably derived from baby talk | data: বাবা
+claim | n: an assertion of a right (as to money or property) // v: assert or affirm strongly; state to be true or existing | data: নিজের বলে দাবি করা; জোর দিয়ে বলা; অর্জন করা
+centre | n: a low-lying region in central France // v: move into the center | data: কেন্দ্র; আবর্তন-বিন্দু; নেতা; মধ্যপন্থী
+author | n: writes (books or stories or articles or the like) professionally (for pay) // v: be the author of | data: লেখক; প্রণেতা; রচয়িতা; সৃষ্টিকর্তা; গ্রন্থকার; গ্রন্থকর্তা; গ্রথনকার
+stupid | n: a person who is not very bright // a: lacking or marked by lack of intellectual acuity | data: মূঢ়; নির্বোধ ব্যক্তি; উদো; উদোমাদা; স্থূলবুদ্ধি; হতচেতন; মূর্খ
+seriously | r: in a serious manner | data: গম্ভীরভাবে
+rule | n: a principle or condition that customarily governs behavior // v: exercise authority over; as of nations | data: নিয়ম; শাসন করা; নিয়ন্ত্রণ করা; পরিচালনা করা; চালনা করা; আধিপত্য করা; প্রভুত্ব করা
+reach | n: the limits within which something can be effective // v: reach a destination, either real or abstract | data: নাগাল; প্রসারিত করা; লাভ করা; হাতে দেত্তয়া; নাগাল ধরা; হানা; নাগাল পাত্তয়া
+pro | n: an athlete who plays for pay // a: in favor of (an action or proposal etc.) // r: in favor of a proposition, opinion, etc. | data: স্বপক্ষে; কিছু যুক্তির সপক্ষে; অনুকূলে
+physical | a: involving the body as distinguished from the mind or spirit | data: শারীরিক; শারীর; প্রাকৃতিক; বাস্তব; প্রাকৃত; ভৌত; পদার্থবিদ্যাগত
+opinion | n: a personal belief or judgment that is not founded on proof or certainty | data: অভিমত; ধারণা; মত; বিবেচনা; অনুকূল ধারণা; অভিমতি; নজর
+opening | n: an open or empty space in or between things // a: first or beginning | data: উদ্বোধন; শুরু; প্রারম্ভ; ফাঁকা জায়গা; প্রারম্ভিক; জৃম্ভমান; আরম্ভ
+majority | n: the property resulting from being or relating to the greater in number of two parts; the m | data: অধিজন; সাবালকত্ব; প্রাধান্য; অতিজন; সংখ্যাধিক্য; সংখ্যাগুরু সম্প্রদায়; সংখ্যাধিক অংশ
+insurance | n: promise of reimbursement in the case of loss; paid to people or companies so concerned abo | data: বীমা; বিমা; বিমাপত্র; বিমার টাকা; বিমার কিশতি
+image | n: an iconic mental representation // v: render visible, as by means of MRI | data: ভাবমূর্তি; প্রতিমা গঠন করা; অঙ্কিত করা; প্রতিবিম্বিত করা; কল্পনা করা; প্রতিমূর্তি নির্মাণ করা; প্রতিরুপ
+hurt | n: any physical damage to the body caused by violence or accident or fracture etc. // v: be the source of pain // a: suffering from physical injury especially that suffered in battle | data: বেদনা বা যন্ত্রনা দেওয়া; আহত বা ক্ষত করা
+growing | n: (biology) the process of an individual organism growing organically; a purely biological u // a: relating to or suitable for growth | data: উঠতি; বৃদ্ধিমূলক; উঠন্ত; উদ্ভেদী; উত্থিতি
+france | n: a republic in western Europe; the largest country wholly in Europe | data: ফ্রান্স
+floor | n: the inside lower horizontal surface (as of a room, hallway, tent, or other structure) // v: surprise greatly; knock someone's socks off | data: মেঝে; মেঝে নির্মাণ করিয়া দেত্তয়া; ভূপাতিত করা; পরাভূত করা; জব্দ করা; হতবুদ্ধি করা; তল
+finished | a: (of materials or goods) brought to the desired final state | data: সমাপ্ত; সম্পূর্ণ; সারা; নিখুঁত; সাবাড়; গত; কারকিত
+degree | n: a position on a scale of intensity or amount or quality | data: ডিগ্রী; সমকোণের 90 ভাগের একভাগ; তাপাঙ্ক; মাত্রা; ধাপ; পরিমাপ; বিশ্ববিদ্যালয়ের উপাধি
+contract | n: a binding agreement between two or more persons that is enforceable by law // v: enter into a contractual arrangement | data: 
+brain | n: that part of the central nervous system that includes all the higher nervous centers; encl // v: hit on the head | data: মস্তিষ্ক; মেধা; মগজ; মাথার ঘিলু; বুদ্ধি; ধীশক্তি; ঝিকুট
+battle | n: a hostile meeting of opposing military forces in the course of a war // v: battle or contend against in or as if in a battle | data: যুদ্ধ; লড়াই করা; প্রতিযোগিতা করা; কঠোর প্রচেষ্টা করা; সাফল্য; লড়াই; সংগ্রাম
+bar | n: a room or establishment where alcoholic drinks are served over a counter // v: prevent from entering; keep out | data: বার; খিল দেত্তয়া; বন্ধ করা; বাধা দেত্তয়া; বাতিল করা; বাদ দেত্তয়া; দণ্ড
+anymore | r: at the present or from now on; usually used with a negative | data: আর
+annual | n: (botany) a plant that completes its entire life cycle within the space of a year // a: completing its life cycle within a year | data: বার্ষিক; বর্ষজীবী উদ্ভিদ; বার্ষিকী; বাত্সরিক; বত্সরের হিসাবে গণিত; বত্সরান্তরিক; বত্সরান্তিক
+worst | n: the least favorable outcome // v: defeat thoroughly // a: (superlative of `bad') most wanting in quality or value or condition // r: to the highest degree of inferiority or badness | data: পরাস্ত করা; চরম মন্দ
+wonder | n: the feeling aroused by something strange and surprising // v: have a wish or desire to know something | data: আশ্চর্য; বিস্ময়; বিস্ময়করতা; বিস্ময়কর ঘটনা; বিস্ময়কর বস্তু; বিস্ময়কর ব্যক্তি; বিস্ময়কর প্রাণী
+weekend | n: a time period usually extending from Friday night through Sunday; more loosely defined as  // v: spend the weekend | data: সপ্তাহান্তিক কাল
+trump | n: a playing card in the suit that has been declared trumps // v: produce a sound as if from a trumpet | data: ভেরী; নির্ভরযোগ্য লোক; তূরী; তুরুপ; তাস খেলার রং; ভাল লোক; রঙের তাস
+stock | n: the capital raised by a corporation through the issue of shares entitling holders to an ow // v: have on hand // a: repeated too often; overfamiliar through overuse | data: স্টক; বিক্রয়ার্থ রাখা; ভাণ্ডারজাত করা; ভাণ্ডারে রাখা; ভাণ্ডারে করা; ভাণ্ডারে জমান; বেড়ি পরান
+ship | n: a vessel that carries passengers or freight // v: transport commercially | data: জাহাজ; জাহাজের মধ্যে রাখা; জাহাজের আরোহণ করা; জাহাজের মধ্যে তোলা; জাহাজের মধ্যে লত্তয়া; জাহাজযোগে পাঠান; জাহাজের মধ্যে তুলা
+russia | n: a former communist country in eastern Europe and northern Asia; established in 1922; inclu | data: রাশিয়া
+none | n: a canonical hour that is the ninth hour of the day counting from sunrise // a: not any // r: not at all or in no way | data: না; কোনটি না; কেহ না; কেহ নহে; কোন অংশ না; কোন পরিমাণ না; কোন মাত্রায় নহে
+master | n: an artist of consummate skill // v: be or become completely proficient or skilled in // a: most important element | data: আয়ত্ত করা
+independent | n: a neutral or uncommitted person (especially in politics) // a: free from external control and constraint | data: স্বাধীন; আত্মনির্ভরশীল; আত্মনির্ভর; স্ববশ; অপরবশ; স্বতন্ত্র; অনধীন
+direction | n: a line leading to a place or point | data: অভিমুখ; দিক্; তরফ; পক্ষ; নেতৃত্ব; ব্যবস্থাপন; উদ্দেশ
+defense | n: (military) military action or resources protecting a country against potential enemies | data: প্রতিরক্ষা; প্রতিরোধ; রক্ষা; রক্ষণ; পক্ষসমর্থন; প্রতিবাদীর
+civil | a: applying to ordinary citizens as contrasted with the military | data: মানবসমাজ সংক্রান্ত; নাগরিক সভ্যতা সংক্রান্ত; অসামরিক; দেওয়ানি
+cancer | n: any malignant growth or tumor caused by abnormal and uncontrolled cell division; it may sp | data: ক্যান্সার; কর্কটরোগ; পচনশীল ক্ষত; ক্যানসার নামক মারাত্মক রোগ; কর্কটরাশি
+australian | n: a native or inhabitant of Australia // a: of or relating to or characteristic of Australia or its inhabitants or its languages | data: অস্ট্রেলিয়ান; অস্ট্রেলিয়া-মহাদেশীয়; অস্ট্রেলিয়াবাসী; অস্ট্রেলিয়া - মহাদেশীয়
+approach | n: ideas or actions intended to deal with a problem or situation // v: move towards | data: অভিগমন; কাছান; ঘেঁষা; এগন; সমীপবর্তী হত্তয়া; অভিগমন করা; সদৃশ হত্তয়া
+administration | n: a method of tending to or managing the affairs of a some group of people (especially the g | data: প্রশাসন; পরিচালন; আইন-প্রয়োগ; ওষুধের প্রয়োগ; পরিচালনা; শাসন; পরিপালন
+active | n: chemical agent capable of activity // a: tending to become more severe or wider in scope | data: সক্রিয়; ফলপ্রদ; কার্যকর; ক্ষিপ্র; চালু; কর্মশীল; ক্রিয়াশীল
+wear | n: impairment resulting from long use // v: be dressed in | data: পরা; পরিধান করা; অঙ্গে ধারণ করা; গায়ে দেত্তয়া; ধরা; ধারণ করা; নেত্তয়া
+telling | n: an act of narration // a: disclosing unintentionally | data: কহন; ফলপ্রদ; হৃদয়গ্রাহী; কার্যকর; অনুবাদী; জোরাল
+sunday | n: first day of the week; observed as a day of rest and worship by most Christians | data: রবিবার; এতবার
+spring | n: the season of growth // v: move forward by leaps and bounds | data: বসন্ত; ঝাঁপ দেত্তয়া; ঝম্প দেত্তয়া; লাফাইয়া ত্তঠা; লাফাইয়া তোলা; উল্লম্ফন দেত্তয়া; চমকাইয়া তোলা
+senior | n: an undergraduate student during the year preceding graduation // a: older; higher in rank; longer in length of tenure or service | data: জ্যেষ্ঠ; প্রবীণ; অগ্রজ; বরিষ্ঠ; বয়োজ্যেষ্ঠ; অধিকতর অগ্রসর
+secret | n: something that should remain hidden from others (especially information that is not to be  // a: not open or public; kept private or not revealed | data: গোপন; রহস্য; গোপনতা; গুপ্তরহস্য; গুপ্ত বিষয়; গুপ্ত অথ্য; গুপ্ত অথ্য প্রণালী
+operation | n: the state of being in effect or being operative | data: অপারেশন; কাজ; ক্রিয়া; ক্রিয়াশীলতা; ক্রিয়াকলাপ; সক্রিয়তা; শক্তিপ্রয়োগ
+older | a: advanced in years; (`aged' is pronounced as two syllables) | data: অগ্রজ; বয়োজ্যেষ্ঠ; জ্যেষ্ঠ
+multiple | n: the product of a quantity by an integer // a: having or involving or consisting of more than one part or entity or individual | data: বহুপদ
+learning | n: the cognitive process of acquiring skill or knowledge | data: শিক্ষা; পাণ্ডিত্য; বিদ্যা; শিক্ষণীয় বিষয়; বু্যত্পত্তি; ভাষা পাণ্ডিত্য; জ্ঞান
+latest | n: the most recent news or development // a: up to the immediate present; most recent or most up-to-date | data: সর্বশেষ
+lack | n: the state of needing something that is absent or unavailable // v: be without | data: অভাব; অনুপস্থিতি; অপ্রাতুলতা; ঘাটতি
+impact | n: the striking of one body against another // v: press or wedge together; pack together | data: প্রভাব; দৃঢ়ভাবে একত্র ঠাসা; সঙ্ঘৃষ্ট করা; আঘাত; সঙ্ঘর্ষ; ঠুকা; ঠোকা
+imagine | v: form a mental image of something that is not present or that is not the case | data: কল্পনা করা; আন্দাজ করা; অলীক কল্পনা করা; অসার কল্পনা করা; মনে মনে মূর্তিগঠন করা; মনে মনে অঙ্কন করা; ধারণা করা
+fighting | n: the act of fighting; any contest or struggle // a: engaged in or ready for military or naval operations | data: যুদ্ধ; লড়াইয়ে; সংগ্রামরত; লড়াইতে ব্যবহৃত; যুদ্ধনিরত; সংগ্রামী; সংগ্রামশীল
+fan | n: a device for creating a current of air by movement of a surface or surfaces // v: strike out (a batter), (of a pitcher) | data: পাখা; ঝাড়া; বাতাস দেত্তয়া; বাতাস করা; হাত্তয়া করা; পাখা করা; উত্তেজনা বাড়ান
+ended | a: having come or been brought to a conclusion | data: শেষ
+effort | n: earnest and conscientious activity intended to do or accomplish something | data: প্রচেষ্টা; চেষ্টা; প্রয়াস; বলপ্রয়োগ; শক্তিপ্রয়োগ; কঠোর প্রচেষ্টা; চেষ্টা-প্রচেষ্টা
+commercial | n: a commercially sponsored ad on radio or television // a: connected with or engaged in or sponsored by or used in commerce or commercial enterprises | data: বাণিজ্যসংক্রান্ত; বাণিজ্যিক
+clearly | r: without doubt or question | data: পরিষ্কারভাবে; স্পষ্টতই; নিঃসন্দেহে
+cash | n: money in the form of bills or coins // v: exchange for cash | data: নগদ টাকা
+beach | n: an area of sand sloping down to the water of a sea or lake // v: land on a beach | data: সৈকত; সমুদ্র, হ্রদ ইত্যাদির মৃদু ঢালযুক্ত তটভূমি; সমুদ্রতীর; বেলাভূমি; তট; কূল; সমুদ্র
+band | n: an unofficial association of people or groups // v: bind or tie together, as with a band | data: দল; বাঁধা; সংযোজিত হত্তয়া; সংযুক্ত হত্তয়া; মিলিত হত্তয়া; সঙ্ঘটিত হত্তয়া; একত্র হত্তয়া
+awesome | a: inspiring awe or admiration or wonder | data: ভয়ঙ্কর; ভীতি ও বিস্ময়জনক; সন্ত্রস্ত; ভয়ঙ্কর
+africa | n: the second largest continent; located to the south of Europe and bordered to the west by t | data: আফ্রিকা
+touch | n: the event of something coming in contact with the body // v: make physical contact with, come in contact with | data: স্পর্শ; কিছু পরিমাণে; ছোঁয়া; সামান্য ক্ষতিগ্রস্ত করা; অনুভব করা; পৌঁছানো; বিচলিত করা
+thus | n: an aromatic gum resin obtained from various Arabian or East African trees; formerly valued // r: (used to introduce a logical conclusion) from that fact or reason or as a result | data: এইভাবে; এইরূপে; এমতে; এই পর্যন্ত; ঐভাবে; ঐ ধরনে; এই প্রকারে
+sweet | n: English phonetician; one of the founders of modern phonetics (1845-1912) // a: having or denoting the characteristic taste of sugar // r: in an affectionate or loving manner (`sweet' is sometimes a poetic or informal variant of  | data: মিষ্টি; মিষ্ট ব্যঁজন; মিষ্ট খাদ্য; মিঠাই; প্রি় ব্যক্তি; মিঠা; মধুর
+supposed | a: required or under orders | data: অনুমিত; ভণ্ড; ছ্দ্মবেশী; ছদ্মবেশী; উপাত্ত
+speaking | n: the utterance of intelligible speech // a: capable of or involving speech or speaking | data: ভাষী; কথন; বাচন; কহন; বলন; ভাষায় প্রকাশ; উদীরণ
+skin | n: a natural protective body covering and site of the sense of touch // v: climb awkwardly, as if by scrambling | data: চামড়া; চামড়া ছাড়ান; চামড়া তোলা; ছাল ছাড়ান; ছাল খোলা; ছাল তোলা; ত্বক
+names | n: verbal abuse; a crude substitute for argument | data: নাম
+marriage | n: the state of being a married couple voluntarily joined for life (or until divorce) | data: বিবাহ; বিবাহ দেওয়া
+luck | n: your overall circumstances or condition in life (including everything that happens to you) | data: ভাগ্য; দৈব; অদৃষ্ট; কার্যসিদ্ধি; তকদির; নসিব; পড়তা
+literally | r: in a literal sense | data: আক্ষরিক
+indian | n: a member of the race of people living in America when Europeans arrived // a: of or relating to or characteristic of India or the East Indies or their peoples or langua | data: ভারতীয়; ভারতবর্ষসংক্রান্ত; ভারতবর্ষীয়; ভারতীয়; ভারতবর্ষীয়
+increased | a: made greater in size or amount or degree | data: বর্ধিত; কুপিত
+grand | n: the cardinal number that is the product of 10 and 100 // a: of behavior that is impressive and ambitious in scale or scope | data: মহীয়ান; সর্বপ্রধান; সর্বাধিক গুরুত্বপূর্ণ; মুখ্য; মহত্তম; অভিজাত; জবর
+easily | r: with ease (`easy' is sometimes used informally for `easily') | data: সহজে; অনায়াসে; স্বচ্ছন্দে; অক্লেশে; অবহেলে; অনায়াসে
+direct | v: command with authority // a: direct in spatial dimensions; proceeding without deviation or interruption; straight and s // r: without deviation | data: সরাসরি; সরাসরিভাবে; স্পষ্টাস্পষ্টিভাবে; সিধাপথে; অব্যবহিতভাবে; সম্মুখাভিমুখে; নাম-ঠিকানা লেখা
+details | n: true confidential information | data: খুঁটিনাটি
+competition | n: a business relation in which two parties compete to gain customers | data: প্রতিদ্বন্দ্বিতা; প্রতিযোগিতা; প্রতিযোগ; টেক্কা; পাল্লা; টক্কর; আসর
+commission | n: a special group delegated to consider some matter // v: put into commission; equip for service; of ships | data: কর্মভার অর্পণ; করণীয় কাজ; দস্তুরি; নিয়োগ করা
+christmas | n: period extending from Dec. 24 to Jan. 6 | data: বড়োদিনের উৎসব
+anyway | r: used to indicate that a statement explains or supports a previous statement | data: সকল অবস্থাতেই; যে কোন পথে; অবস্থা যাহাই হউক না কেন; যেমন করিযাই হউক; তাহলেও; যাই হোক না কেন; অন্ততপক্ষে
+analysis | n: an investigation of the component parts of a whole and their relations in making up the wh | data: বিশ্লেষণ; পরীক্ষা; রোগনির্ণয়
+address | n: (computer science) the code that identifies where a piece of information is stored // v: speak to | data: ঠিকানা; উদ্দেশ করিয়া চালান; উদ্দেশ করিয়া লেখা; ঠিকানা লেখা; আহ্বান করা; পাঠান; সম্ভাষণ করা
+trip | n: a journey for some purpose (usually including the return) // v: miss a step and fall or nearly fall | data: লেঙ; যাত্রা; প্রমোদ ভ্রমণ; লঘুপদ; লঘুপদে তাড়াতাড়ি চলা; হোঁচট খাইয়া পড়া; লেঙ মারা
+professor | n: someone who is a member of the faculty at a college or university | data: অধ্যাপক; প্রফেসর; শিক্ষক; পণ্ডিত; আচায্র্য; উপাধ্যায়
+planning | n: an act of formulating a program for a definite course of action | data: পরিকল্পনা
+overall | n: (usually plural) work clothing consisting of denim trousers (usually with a bib and should // a: involving only main features | data: সামগ্রিক; সর্বসমেত; পূর্ণাঙ্গ; সর্বাঙ্গীণ; আনুপূর্বিক; সামগ্রিকভাবে; মোট
+notice | n: an announcement containing information about an event; ; "a notice of sale // v: discover or determine the existence, presence, or fact of | data: বিজ্ঞপ্তি; নোটিস; সূচনা; বিজ্ঞপিত খবর; সংবাদ-জ্ঞাপন; জানানো; লক্ষ্য করা
+machine | n: any mechanical or electrical device that transmits or modifies energy to perform or assist // v: turn, shape, mold, or otherwise finish by machinery | data: কল; যন্ত্র; যে ব্যক্তি অন্যের যন্ত্রস্বরূপ
+greater | a: greater in size or importance or degree | data: অধিক
+glad | n: any of numerous plants of the genus Gladiolus native chiefly to tropical and South Africa  // a: showing or causing joy and pleasure; especially made happy | data: আনন্দিত; আহ্লাদিত; প্রীত; খুশি; সন্তুষ্ট; সুখী; আনন্দপূর্ণ
+germany | n: a republic in central Europe; split into East Germany and West Germany after World War II  | data: জার্মানী
+gay | n: someone who practices homosexuality; having a sexual attraction to persons of the same sex // a: bright and pleasant; promoting a feeling of cheer | data: গে; চপল; আমোদিত; প্রাণচঁচল; উজ্জ্বল; হাসিখুশি; প্রফুল্ল
+established | a: brought about or set up or accepted; especially long established | data: প্রবর্তিত; সংস্থাপিত; অধিশয়িত; লব্ধপ্রতিষ্ঠ; প্রতিষ্ঠাপিত
+driving | n: hitting a golf ball off of a tee with a driver // a: having the power of driving or impelling | data: ড্রাইভিং; পরিচালনা
+doubt | n: the state of being unsure of something // v: consider unlikely or have doubts about | data: সন্দেহ; নিশ্চিত হত্তয়া; সন্দিহান হত্তয়া; দ্বিধাগ্রস্ত হত্তয়া; অবিশ্বাস করা; সন্দিহান; অবিশ্বাস
+directly | r: without deviation | data: সরাসরি; সোজাসুজি; অবিলম্বে; প্রত্যক্ষভাবে; সিধাপথে; সিধা; হাতে-হাতে
+damage | n: the occurrence of a change for the worse // v: inflict damage upon | data: ক্ষতি; ক্ষতি করা; খারাপ করা; শয়তানি করা; ক্ষতি হানি; লোকসান; উপক্ষয়
+congress | n: the legislature of the United States government | data: প্রতিনিধিদের আলোচনাসভা; মহাসভা; একত্রিত হওয়া
+closed | a: not open or affording passage or access | data: সমাপ্ত; নিরূদ্ধ; পরিবেষ্টিত; মিলিত; নিমীলিত; আঁটা; আখোলা
+worse | n: something inferior in quality or condition or effect // a: (comparative of `bad') inferior to another in quality or condition or desirability // r: (comparative of `ill') in a less effective or successful or desirable manner | data: আরও খারাপ; অধিকতর মন্দ; অধিকতর অসুস্থ; অধিকতর মন্দরূপে; অধিকতর মন্দ জিনিস বা অবস্থা
+winter | n: the coldest season of the year; in the northern hemisphere it extends from the winter sols // v: spend the winter | data: শীতকালীন; শীত; শীতকাল; হিম; জাড়; ঠাণ্ডা আবহাত্তয়ার সময়; নিরানন্দ কাল
+texas | n: the second largest state; located in southwestern United States on the Gulf of Mexico | data: টেক্সাস
+spot | n: a point located with respect to surface features of some region // v: catch sight of | data: অকুস্থল; কলঙ্কিত করা; বাছিয়া লত্তয়া; ধরিতে পারা; স্থাননির্ণয় করা; গ্রেপ্তার করা; চরিত্রের কলঙ্ক
+smith | n: Rhodesian statesman who declared independence of Zimbabwe from Great Britain (born in 1919 | data: সেকরা; কামার; মিস্ত্রি; কর্মকার; নির্মাতা
+reality | n: all of your experiences that determine how things appear to you | data: সত্য; বাস্তবিকতা; তত্ত্ব; বাস্তবতা; বাস্তব অস্তিত্ব; প্রকৃত সত্য
+plant | n: buildings for carrying on industrial labor // v: put or set (seeds, seedlings, or plants) into the ground | data: উদ্ভিদ; রোপণ করা; বপন করা; প্রবর্তন করা; ঢোকান; স্থাপন করা; প্রতিষ্ঠিত করা
+mrs | n: a form of address for a married woman | data: পত্নী
+male | n: an animal that produces gametes (spermatozoa) that can fertilize female gametes (ova) // a: being the sex (of plant or animal) that produces gametes (spermatozoa) that perform the fe | data: পুরুষজাতীয়; পুরুষ
+laws | n: the first of three divisions of the Hebrew Scriptures comprising the first five books of t | data: আইন
+japan | n: a string of more than 3,000 islands to the east of Asia extending 1,300 miles between the  // v: coat with a lacquer, as done in Japan | data: বার্নিশ করা; কালো ও চকচকে করা; জাপান দ্বীপুপুঞ্জ
+holding | n: the act of retaining something | data: ধারণ; ধৃত বস্তু ইজারা বা পাট্টা লওয়া ভূ-সম্পত্তি; আয়ত্তি; ধরণ; ধৃতি; উপধান; প্রভাব
+highly | r: to a high degree or extent; favorably or with much respect | data: অত্যন্ত; অতিশয়; মাত্রাতিরিক্তভাবে; একেবারে; সম্পূর্ণভাবে; জোরে; সত্যই
+fully | r: to the greatest degree or extent; completely or entirely; (`full' in this sense is used as | data: সম্পূর্ণরূপে; পুরোপুরি; একেবারে; একদম; সম্পূর্ণত; অন্ততপক্ষে; নিদেনপক্ষে
+effects | n: property of a personal character that is portable but not used in business | data: প্রভাব; দ্রব্যাদি
+effective | a: producing or capable of producing an intended result or having a striking effect; -LewisMu | data: কার্যকর; ফলপ্রসূ; ফলপ্রদ; শক্তিমান্; কার্যোপযোগী; বাস্তবিক; সার্থক
+crime | n: (criminal law) an act punishable by law; usually considered an evil act | data: দণ্ডনীয় অপরাধ; কুকর্ম; কুকাজ; অন্যায় কাজ; অসামাজিক কাজ
+carry | n: the act of carrying something // v: move while supporting, either in a vehicle or in one's hands or on one's body | data: বহন; বয়ে নিয়ে যাওয়া; বহন করা; টানা; বহিয়া লইয়া যাত্তয়া; সংবাহন করা; ধারণ করা
+captain | n: an officer holding a rank below a major but above a lieutenant // v: be the captain of a sports team | data: অধিনায়ক; পোত চালান; নেতা; দলপতি; প্রধান; নায়ক; নিয়ন্তা
+basic | n: a popular programming language that is relatively easy to learn; an acronym for beginner's // a: pertaining to or constituting a base or basis | data: মৌলিক; প্রাথমিক; মৌল; বনিয়াদি; ভিত্তিস্বরূপ; ক্ষারকীয়; ক্ষারিকা
+theory | n: a well-substantiated explanation of some aspect of the natural world; an organized system  | data: তত্ত্ব; মতবাদ; কিছুর ব্যাখ্যা; কিছুর ক্রিয়াপদ্ধতি; সিদ্ধান্ত; ধারণা; মত
+sick | n: people who are sick // v: eject the contents of the stomach through the mouth // a: affected by an impairment of normal physical or mental function | data: অসুস্থ; পরিশ্রান্ত; পীড়িত; বমনেচ্ছুক; রোগী; রোগগ্রস্ত; রূগ্ণ
+showing | n: the display of a motion picture | data: প্রদর্শন; প্রদর্শক; প্রদর্শনপদ্ধতি; যুক্তি; স্বীকারোক্তি
+shop | n: a mercantile establishment for the retail sale of goods or services // v: do one's shopping | data: দোকান; পণ্যশালা; বিপণি; বিপণী; আপণ; কর্মশালা; শিল্পশালা
+responsible | a: worthy of or requiring responsibility or trust; or held accountable | data: দায়ী; দায়িক; জবাবদিহি করতে বাধ্য; দায়বদ্ধ; দায়িত্বপূর্ণ; দায়গ্রস্ত; ভদ্রদর্শন
+rates | n: a local tax on property (usually used in the plural) | data: হার
+purpose | n: an anticipated outcome that is intended or that guides your planned actions // v: propose or intend | data: উদ্দেশ্য; লক্ষ্যরুপে রাখা; উদ্দেশ্য করা; অভিপ্রায় করা; মনে মনে পোষণ করা; মতলব করা; অভিপ্রায়
+primary | n: a preliminary election where delegates or nominees are chosen // a: of first rank or importance or value; direct and immediate rather than secondary | data: প্রাথমিক; প্রধান বিষয়; মুখ্য বিষয়; প্রধান বস্তু; মুখ্য বস্তু; গ্রহ; মৌলিক
+peter | n: disciple of Jesus and leader of the Apostles; regarded by Catholics as the vicar of Christ | data: পিটার; সম্পূর্ণরূপে নিঃশেষিত হওয়া; সম্পূর্ণরূপে নিঃশেষিত হওয়া
+otherwise | a: other than as supposed or expected // r: in other respects or ways | data: অন্যভাবে; নইলে; তা নাহলে; অন্য প্রকারে; ভিন্ন প্রকারে; অন্যথায়; নতুবা
+nation | n: a politically organized body of people under a single government | data: জাতি; নেশন; দেশ; বহুজাতিক জনসমষ্টি; মহাজাতি; গোষ্ঠী; রাষ্ট্রের প্রজাপুঁজ
+lots | n: a large number or amount // r: to a very great degree or extent | data: প্রচুর
+killing | n: an event that causes someone to die // a: very funny | data: হত্যা; হত্যাকারী; নাশক; নাশী; নিহন্তা; মারাত্মক; প্রাণহানিকর
+holy | n: a sacred place of pilgrimage // a: belonging to or derived from or associated with a divine power | data: পবিত্র; পূতরচিতা; পবিত্রচেতা; বিশুদ্ধচেতা; পুণ্য; পুণ্যাত্মা; শুচি
+eventually | r: after an unspecified period of time or an especially long delay | data: অবশেষে
+equipment | n: an instrumentality needed for an undertaking or to perform a service | data: উপকরণ; সরঁজাম; সাজসরঁজাম; সাজসজ্জা; সজ্জা; সজ্জিতাবস্থা; সরঞ্জাম
+comment | n: a statement that expresses a personal opinion or belief or adds information // v: make or write a comment on | data: মন্তব্য; সমালোচনা; টীকা
+christian | n: a religious person who believes Jesus is the Christ and who is a member of a Christian den // a: relating to or characteristic of Christianity | data: খ্রিস্টীয়
+challenge | n: a demanding or stimulating situation // v: take exception to | data: প্রতিযোগিতা; অস্বীকার করা; নজর দাবি করা
+broken | a: physically and forcibly separated into pieces or cracked or split | data: ভাঙা; ছিন্ন; ভগ্ন; ভাঙ্গা; বিচ্ছিন্ন; টুটা; বন্ধুর
+block | n: a solid piece of something (usually having flat rectangular sides) // v: render unsuitable for passage | data: বাধা; কাঠ পাথর ইত্যাদির গুঁড়ি; কপিকল; সৌধশ্রেণী; এক ঝাঁক; নির্দয় লোক; কাঠ পাথর প্রভৃতির মোটা খণ্ড
+award | n: a grant made by a law court // v: give, especially as an honor or reward | data: পুরস্কার; বিচারপূর্বক রায় দেত্তয়া; বিনির্ণয় করা; নির্ধারণ করা; বৃত্তি দেত্তয়া; প্রদান করা; আনুষ্ঠানিকভাবে বা আদালতের রায় অনুসারে কোনোকিছু দেওয়া
+agreement | n: the statement (oral or written) of an exchange of promises | data: চুক্তি; মতৈক্য; ঐক্যমত; সম্মতি; মনের মিল; বনিবনাত্ত; মিল
+advice | n: a proposal for an appropriate course of action | data: পরামর্শ; উপদেশ; মন্ত্রণা; মন্ত্র; নির্দেশ; ব্যবস্থাপন; সংবাদ
+truly | r: in accordance with truth or fact or reality | data: প্রকৃতপক্ষে; যথার্থরূপে; ঠিকঠাক; যথাযথভাবে; বিশ্বস্তভাবে; আন্তরিকতার সহিত; প্রকৃতপ্রস্তাবে
+trial | n: the act of testing something | data: পরীক্ষা; দুঃখ; পরখ; আদালত প্রভৃতির বিচার; কষ্ট; ক্লেশ; আদালতের বিচার
+therefore | r: (used to introduce a logical conclusion) from that fact or reason or as a result | data: সুতরাং; সেই কারণে; সেইজন্য; এই কারণে; এইজন্য; অতএব; কাজেই
+status | n: the relative position or standing of things or especially persons in a society | data: অবস্থা; অবস্থান; সাবালকত্ব; ঠাটবাট; সামাজিক মর্যাদা; পদমর্যাদা; হাল
+saturday | n: the seventh and last day of the week; observed as the Sabbath by Jews and some Christians | data: শনিবার
+pop | n: an informal term for a father; probably derived from baby talk // v: bulge outward // a: (of music or art) new and of general appeal (especially among young people) // r: like a pop or with a pop | data: পপ; জনপ্রি়; হঠাৎ; সহসা; অকস্মাৎ; ফটফট্ শব্দ; পটাস্
+politics | n: social relations involving intrigue to gain authority or power | data: রাজনীতি; রাষ্ট্রনীতি; রাজনৈতিক মতাদি; রাজনৈতিক কার্যাদি; দণ্ডনীতি; অক্ষ; কূটনীতি
+operations | n: financial transactions at a brokerage; having to do with the execution of trades and keepi | data: অপারেশন
+nine | n: the cardinal number that is the sum of eight and one // a: denoting a quantity consisting of one more than eight and one less than ten | data: নয়; নয় সংখ্যক; নয়টা; ন'টা; নব
+mission | n: an organization of missionaries in a foreign land sent to carry on religious work | data: প্রচারকদিগের সমিতি বা আবাসস্থান; প্রেরিত জনসূমূহ; নিয়োজিত লোকদল
+mass | n: the property of a body that causes it to have weight in a gravitational field // v: join together into a mass or collect or form a mass // a: formed of separate units gathered into a mass or whole | data: পিণ্ড; স্তুপ; পুঞ্জ; কোন বস্তুতে যে পরিমান পদার্থ থাকে; জড়পিণ্ড; আকৃতি
+hall | n: an interior passage or corridor onto which rooms open | data: হল; জনসাধারণের ব্যবহার্য বা ব্যবহারার্থ বড় বাড়ি; বড় বাড়ির বৃহত্তম কক্ষ; ভোজনকক্ষ; হলঘর; কলেজ; ছাত্রাবাস
+foot | n: the part of the leg of a human being below the ankle joint // v: pay for something | data: পা; নাচা; হাঁটা; মাড়ান; যোগ দেত্তয়া; লাথি মারা; পায়ের পাতা
+executive | n: a person responsible for the administration of a business // a: having the function of carrying out plans or orders etc. | data: কার্যনির্বাহী; সম্পাদক; শাসনকার্য-পরিচালক; শাসক; নির্বাহিক; কার্যনির্বাহ-সংক্রান্ত; সম্পাদনমূলক
+drug | n: a substance that is used as a medicine or narcotic // v: administer a drug to | data: ড্রাগ; মাদকদ্রব্য সেবন করা; মাদকদ্রব্য; ঔষধ; ভেষজ উপাদান; ভেষজ; ঘুমপাড়ানি পদার্থ
+coast | n: the shore of a sea or ocean // v: move effortlessly; by force of gravity | data: উপকূল; তটভূমি; অনায়াসে সফল হওয়া
+cell | n: any small compartment | data: ক্ষুদ্র প্রকোষ্ঠ; মধুচক্রকোষ; সেল; কোষ
+catch | n: a drawback or difficulty that is not readily evident // v: discover or come upon accidentally, suddenly, or unexpectedly; catch somebody doing someth | data: ধরা; বুঝিতে পারা; পাকড়ান; পাকড়াত্ত করা; গ্রেপ্তার করা; ধারণ করা; অকস্মাৎ ধরা
+camera | n: equipment for taking photographs (usually consisting of a lightproof box with a lens at on | data: ক্যামেরা; আলোকচিত্র গ্রহণের যন্ত্র; গুপ্তকক্ষ; আলোকচিত্রগ্রহণযন্ত্র; কক্ষ; কামেরা
+avoid | v: stay clear from; keep away from; keep out of the way of someone or something | data: এড়াতে; এড়ান; এড়িয়ে যাত্তয়া; পরিহার করিয়া চলা; কৌশলে পরিহার করা; পরাঙ্মুখ হত্তয়া; বেঁচে যাত্তয়া
+agency | n: an administrative unit of government | data: এজেন্সি; কর্তৃত্ব; প্রতিনিধিত্ব; দালালি; আড়তদারি; আড়ত; নিযুক্তকস্থান
+walking | n: the act of traveling by foot // a: close enough to be walked to | data: হাঁটুনি; চলাফেরা; নড়াচড়া; পরিভ্রমণ; চরণ; পরিক্রমণ; চরণ - চারণ
+standing | n: social or financial or professional status or reputation // a: having a supporting base | data: স্থায়ী; প্রতিষ্ঠা; সামাজিক মর্যাদা; খ্যাতি; সময়কাল; কার্যকাল; খাড়া
+sitting | n: (photography) the act of assuming a certain position (as for a photograph or portrait) // a: (of persons) having the torso erect and legs bent with the body supported on the buttocks | data: অধিবেশন; সংসদ ইত্যাদির অধিবেশনকাল; নিবেশ; আসনগ্রহণ; নিষণ্ণ; উপবিষ্ট
+queen | n: the only fertile female in a colony of social insects such as bees and ants and termites;  // v: promote to a queen, as of a pawn in chess | data: রাণী; রাণী করা; রাণী হইয়া শাসন করা; মন্ত্রীতে পরিণত করা; শাসনকর্ত্রী; বেগম; রানী
+putting | n: hitting a golf ball that is on the green using a putter | data: স্থাপন
+murder | n: unlawful premeditated killing of a human being by a human being // v: kill intentionally and with premeditation | data: হত্যা; খুন
+location | n: a point or extent in space | data: অবস্থান
+located | a: situated in a particular spot or position | data: অবস্থিত; স্থিত; নিষণ্ণ
+interview | n: the questioning of a person (or a conversation in which information is elicited); often co // v: conduct an interview in television, newspaper, and radio reporting | data: সাক্ষাত্কার; পরস্পর সাক্ষাৎ
+heat | n: a form of energy that is transferred by a difference in temperature // v: make hot or hotter | data: তাপ; উত্তপ্ত করা; উত্তাপিত করা; উত্তপ্ত হত্তয়া; উমান; গরম; উষ্ণ
+google | n: a widely used search engine that uses text-matching techniques to find web pages that are  // v: search the internet (for information) using the Google search engine | data: গুগল
+flight | n: a formation of aircraft in flight // v: shoot a bird in flight | data: ফ্লাইট; উড্ডয়ন; শ্রেণী; ঝাঁক; দ্রুতগতি; পলায়ন; বেগে নিষ্ক্রমণ
+division | n: an army unit large enough to sustain combat | data: বিভাগ; মতানৈক্য; সীমান্তরেখা; বিভাজন; ভাগ; বিভেদ; বণ্টন
+condition | n: a state at a particular time // v: establish a conditioned response | data: শর্ত; অবস্থা; পরিস্থিতি; সামাজিক পদমার্যাদা; নির্ধারণ করা; প্রয়োজনীয় অবস্থায় আনা
+complex | n: a conceptual whole made up of complicated and related parts // a: complicated in structure; consisting of interconnected parts | data: জটিল; দুরূহ; মিশ্র; যৌগিক
+coffee | n: a beverage consisting of an infusion of ground coffee beans | data: কফি
+application | n: the act of bringing something to bear; using it for a particular purpose | data: আবেদন; দরখাস্ত; লিখিত আবেদন; প্রয়োগ; অধ্যবসায়; প্রযত্ন; একাগ্রতা
+activity | n: any specific behavior | data: কার্যকলাপ; কর্মকাণ্ড; কাজকর্ম; সক্রিয়তা; কর্মতত্পরতা; কার্যাশক্তি; কারিকা
+wearing | n: (geology) the mechanical process of wearing or grinding something down (as by particles wa // a: producing exhaustion | data: ধৃতি; ধারণ; পরা
+traffic | n: the aggregation of things (pedestrians or vehicles) coming and going in a particular local // v: deal illegally | data: ট্রাফিক; ব্যবসায় করা; বেসাতি করা; ব্যবসায়; বাণিজ্য; মালপত্রাদির বহন; ব্যাপার
+speech | n: the act of delivering a formal spoken communication to an audience | data: বক্তৃতা; কথা; বাকশক্তি; ভাষণ; কথাবার্তা; বাক্শক্তি; বক্তৃতার শক্তি
+species | n: (biology) taxonomic group whose members can interbreed | data: প্রজাতি; বর্গ; কুল; শ্রেণী; রকম; প্রকার
+signed | a: having a handwritten signature | data: নামাঙ্কিত; ঝলসান
+serve | n: (sports) a stroke that puts the ball in play // v: serve a purpose, role, or function | data: পরিবেশন করা; ভৃত্য বা চাকর হওয়া; চাকরগিরি; হানা; চাকরি করা; চাকর হত্তয়া; পরিচর্যা করা
+screen | n: a white or silvered surface where pictures can be projected for viewing // v: test or examine for the presence of disease or infection | data: পর্দা; যবনিকা; পার্টিশন; পরদা; আড়াল; আবরূ; আবরক
+royal | n: a sail set next above the topgallant on a royal mast // a: of or relating to or indicative of or issued or performed by a king or queen or other mona | data: রাজকীয়; রাজোচিত; রাজার মতো; রাজ্ঞীসুলভ; রাজবংশীয়; পাতশাহী; অত্যুত্তম
+robert | n: United States parliamentary authority and author (in 1876) of Robert's Rules of Order (183 | data: 
+ride | n: a journey in a vehicle (usually an automobile) // v: sit and travel on the back of animal, usually while controlling its motions | data: যাত্রায়; গাড়ীতে গমন; অশ্বারোহণ; অশ্বারোহণে গমন; ভাসিয়া চলা; অশ্বচালনা করা; চড়া
+religious | n: a member of a religious order who is bound by vows of poverty and chastity and obedience // a: concerned with sacred matters or religion or the church | data: ধার্মিক; সন্ন্যাসী-সম্প্রদায়গত; ধর্মনিষ্ঠ; ধর্মভীরু; ভক্ত; ধর্মসম্বন্ধীয়; ধর্মীয়
+receive | v: get something; come into possession of | data: গ্রহণ করা; প্রাপ্ত হওয়া; পাওয়া; লত্তয়া; পাত্তয়া; ধরা; সমাধান করা
+protection | n: the activity of protecting someone or something | data: রক্ষা; সংরক্ষণ; আশ্রয়; ত্রাণ; পালন; রক্ষণ; ছাড়পত্র
+prior | n: the head of a religious order; in an abbey the prior is next below the abbot // a: earlier in time | data: পূর্বে; পূর্ববর্তী; পূর্বতন; আগেকার; পূর্ববৎ
+powerful | a: having great power or force or potency or effect // r: (Southern regional intensive) very; to a great degree | data: ক্ষমতাশালী; ক্ষমতাবান; শক্তিধর; প্রবল; বিশাল; প্রচণ্ড; অতীব কার্যকর
+placed | a: situated in a particular spot or position | data: স্থাপিত; ন্যস্ত; নিহিত; অধিশয়িত; অধিশায়িত; অধিশ্রিত; অধিক্ষিপ্ত
+opened | a: used of mouth or eyes | data: অপাবৃত; উদ্ঘাটিত; উন্মেষিত
+northern | n: a dialect of Middle English that developed into Scottish Lallans // a: in or characteristic of a region of the United States north of (approximately) the Mason-D | data: উত্তর; উত্তুরে; উদীচীন; উদীচ্য; উত্তরদিক্স্থ; উত্তরদিক-সংক্রান্ত
+learned | a: having or showing profound knowledge | data: উপগত; পণ্ডিত; বিশেষজ্ঞ; পাণ্ডিত্যপূর্ণ শিক্ষিত; উপলব্ধ; কৃত; বিদ্বান্
+glass | n: a brittle transparent solid with irregular atomic structure // v: furnish with glass | data: কাচ; কাচে পরিণত করা; আয়না; কাচের তৈরি জিনিস; কাচের; কাঁচ; গ্লাস
+finding | n: the act of determining the properties of something, usually by research or calculation | data: আবিষ্কার; ঠাহর; রায়; জুরির রায়; জুরির মত
+fell | n: the dressed skin of an animal (especially a large animal) // v: cause to fall by or as if by delivering a blow // a: (of persons or their actions) able or disposed to inflict pain or suffering | data: হিংস্র; খোলস; গাত্রচর্ম; ভূপাতিত করা; পতন ঘটান; পাতিত করা; ভাঙ্গিয়া ফেলা
+fat | n: a soft greasy substance occurring in organic tissue and consisting of a mixture of lipids  // v: make fat or plump // a: having an (over)abundance of flesh | data: চর্বি; সমৃদ্ধ; স্থূল; মোটা; মেদবহুল; মেদজ; তৈলাক্ত
+exchange | n: chemical process in which one atom or ion or group changes places with another // v: give to, and receive from, one another | data: বিনিময়; বিনিময় করা; পণ্যবিনিময় করা; পরস্পর বিনিময় করা; বিনিময়ে চলা; বদল করা; অদলবদল করা
+eating | n: the act of consuming food | data: আহার; খাই; ভোজন; খাদ্যগ্রহণ; অদন; ভুক্তি; খাদন
+distance | n: the property created by the space between two objects or points // v: keep at a distance | data: দূরত্ব; দূরে স্থাপন করা; পাল্লা; ফরক; ব্যবধান; অন্তরাল; তফাৎ
+channel | n: a path over which electrical signals can pass // v: transmit or serve as the medium for transmission | data: গতিপথ; নদী পথ
+broke | a: lacking funds | data: কপর্দকশূন্য; সর্বস্বান্ত
+attempt | n: earnest and conscientious activity intended to do or accomplish something // v: make an effort or attempt | data: প্রয়াস; কোনো কাজের উদ্যোগ নেওয়া; প্রচেষ্টা করা; চেষ্টা করা; পাইতে চেষ্টা করা; আয়ত্ত করিতে চেষ্টা করা; আক্রমণ করা
+appear | v: give a certain impression or have a certain outward aspect | data: প্রদর্শিত; জন্মগ্রহণ করা; দৃষ্টিগোচর হত্তয়া; সম্মুখে আনা; চেহারা দেখান; অধিষ্ঠিত হত্তয়া; ফুটা
+actual | a: presently existing in fact and not merely potential or possible | data: আসল; বাস্তবিক; বর্তমান; বাস্তব; যথাযথ; অন্বর্থ; সত্য
+accept | v: consider or hold as true | data: স্বীকার করা; সত্য বলে স্বীকার করা; গ্রহণ করা; মানা; মানিয়া লত্তয়া; মেনে নেত্তয়া; মানিয়া চলা
+worry | n: something or someone that causes anxiety; a source of unhappiness // v: be worried, concerned, anxious, troubled, or uneasy | data: চিন্তা; ভাবনা; উদ্বেগ; হয়রানি; উদ্বেজন; উত্কলিকা; দৌর্মনস্য
+twice | r: two times | data: দ্বিগুণ; দুই বারে; দ্বিগুণ করিয়া; দ্বিতীয় বারে; দোকর; দুইবার
+traditional | a: consisting of or derived from tradition | data: ঐতিহ্যগত; চিরাচরিত; গতানুগতিক; বুনিয়াদি; বনিয়াদি; পুরুষানুক্রমিক; পুরুষ-পরম্পরাগত
+thomas | n: United States clockmaker who introduced mass production (1785-1859) | data: টমাস্
+structure | n: a thing constructed; a complex entity constructed of many parts // v: give a structure to | data: গঠন; সংযুতি; সংস্থান; গঠনপ্রণালী; সংযোজন; অবয়ব; গড়ন
+stopped | a: (of a nose) blocked | data: বন্ধ; স্থগিত; থামা; রূদ্ধগতি; স্তম্ভিত; স্তব্ধ; নিবর্ত
+square | n: (geometry) a plane rectangle with four equal sides and four right angles; a four-sided reg // v: make square // a: having four equal sides and four right angles or forming a right angle // r: in a straight direct way | data: বর্গক্ষেত্র; চতুষ্কোণ; সমচতুর্ভুজ; চৌকা; সমকোণী; বেশ চত্তড়া; বর্গসম
+southern | a: in or characteristic of a region of the United States south of (approximately) the Mason-D | data: দক্ষিণ; দক্ষিণবাসী; দক্ষিণী; দক্ষিণা; দক্ষিণস্থ; দক্ষিণাগত; দক্ষিণদিক্স্থ
+solution | n: a homogeneous mixture of two or more substances; frequently (but not necessarily) a liquid | data: সমাধান; দ্রবীকরণ; সল্যুশন; মীমাংসা; সুরাহা; সমস্যাপূরণ; বিশ্লেষণ
+raised | a: located or moved above the surround or above the normal position | data: উত্থাপিত; উদ্যত; উত্থিত; উন্নীত; উঠান যত্তয়া; সংগৃহীত; উন্নমিত
+partner | n: a person's partner in marriage // v: provide with a partner | data: অংশীদার; অংশীদার করা; অংশীদার হত্তয়া; অংশভাক্; অংশী; অংশভোগী; সহযোগী
+keeping | n: conformity or harmony | data: পালন; প্রতিপালক; সংরক্ষণ; জিম্মা; হেপাজত; সুসংগতি; সুসমঞ্জস
+investment | n: the act of investing; laying out money or capital in an enterprise with the expectation of | data: বিনিয়োগ; লগ্নী; অর্পণ; বিনিয়োগ
+famous | a: widely known and esteemed | data: বিখ্যাত; সুপরিচিত; সুবিদিত; অতি সুবিখ্যাত; খ্যাতিমান্; খ্যাতনামা; খ্যাত
+engine | n: motor that converts thermal energy to mechanical work | data: ইঞ্জিন; এনজিন; রেলগাড়ি; যন্ত্র; কল; চালকযন্ত্র; উপায়
+demand | n: an urgent or peremptory request // v: request urgently and forcefully | data: চাহিদা; জোর করে দাবি করা; দাবি করা; দাবী করা; সন্ধান করা; তলব করা; প্রশ্ন করা
+bottom | n: the lower side of anything // v: provide with a bottom or a seat // a: situated at the bottom or lowest position | data: পাদ; সর্বনিম্ন; সর্বনিম্নস্থ; তলি লাগান; তলদেশে পৌছান; তল পাত্তয়া; থই পাত্তয়া
+airport | n: an airfield equipped with control tower and hangars as well as accommodations for passenge | data: বিমানবন্দর; বিমানশালা; বিমানঘাটা; বিমানপত্তন
+agreed | a: united by being of the same opinion | data: একমত; অনুমত; অনুমোদিত
+twitter | n: a series of chirps // v: make high-pitched sounds, as of birds | data: টুইটার; কম্পমান ক্ষীণ কিচিরমিচির; শিরাসমূহের কম্পন; কিচিরমিচির করিয়া বলা; কিচিরমিচির শব্দ; কিচিরমিচির শব্দ করা; স্নায়ুর সামান্য কাঁপন লাগা
+totally | r: to a complete degree or to the full or entire extent (`whole' is often used informally for | data: সম্পূর্ণভাবে; সম্পূর্ণরূপে; সর্বাঙ্গে; সমগ্রভাবে; মোটে
+tom | n: (ethnic slur) offensive and derogatory name for a Black man who is abjectly servile and de | data: বৃহৎ ঘণ্টা
+throw | n: the act of throwing (propelling something with a rapid movement of the arm and wrist) // v: propel through the air | data: নিক্ষেপ; জোরে ঠেলিয়া দেওয়া; ছোড়া; নিক্ষেপ করা; ক্ষেপণ করা; নিক্ষিপ্ত করা; প্রক্ষেপ করা
+surface | n: the outer boundary of an artifact or a material layer constituting or resembling such a bo // v: come to the surface // a: on the surface | data: পৃষ্ঠ; ভাসিয়া ত্তঠা; কিছুর বহির্ভাগ পৃষ্ঠ বা উপরের স্তর; আয়তন; বাহ্যিক চেহেরা; ভাসিয়া ওঠা; শীর্ষদেশে থাকা
+smart | n: a kind of pain such as that caused by a wound or a burn or a sore // v: be the source of pain // a: showing mental alertness and calculation and resourcefulness | data: স্মার্ট; জ্বালাময়; তীক্ষ্ন; চট্পটে; বুদ্ধিমান; করিতকর্মা; ছিমছাম
+separate | n: a separately printed article that originally appeared in a larger publication // v: act as a barrier between; stand between // a: independent; not united or joint | data: আলাদা; আলাদা করা; প্রভেদ করা; বিছিন্ন করা; বিযুক্ত করা; বিশ্লিষ্ট করা; ছিন্ন করা
+score | n: a number or letter indicating quality (especially of a student's performance) // v: gain points in a game | data: স্কোর; খেলায় অর্জিত পয়েনট; সঙ্গীতের স্বরগ্রাম; দেনা; হিসাব; সাফল্যাঙ্ক; বিংশতি
+scale | n: an ordered reference standard // v: measure by or as if by a scale | data: স্কেল; আরোহণ করা; আঁশ ছাড়ান; ত্তজন করা; ত্তজনে হত্তয়া; দন্তমল; তুলাদণ্ড
+remain | v: stay the same; remain in a certain state | data: থাকা; বাকি পড়ে থাকা; অবস্থান করা; বাকি থাকা; অবশিষ্ট থাকা; বাকি পড়ে থাকা
+realize | v: be fully aware or cognizant of | data: সাধা; বাস্তবে পরিণত করা; সাধন করা; সত্য করিয়া তোলা; লাভ করা; গ্রহণ করা; ধারণা করা
+previously | r: at an earlier time or formerly | data: পূর্বে
+owner | n: (law) someone who owns (is legal possessor of) a business | data: মালিক; অধিকারী; স্বত্বাধিকারী; অধিকারী ব্যক্তি; ভোগদখলকারী; অধিপতি; অধীশ্বর
+mostly | r: in large part; mainly or chiefly | data: অধিকাংশ ক্ষেত্রে
+missed | a: not caught with the senses or the mind | data: মিস
+mental | a: involving the mind or an intellectual process | data: মানসিক; বুদ্ধিবৃত্তি বিষয়ক
+lake | n: a body of (usually fresh) water surrounded by land | data: হ্রদ; দীঘি; ঝিল; কোনো তরলজাতীয় পণ্যদ্রব্যের অতিপ্রাচুর্য; এক ধরনের গাঢ় লাল রং
+fresh | a: recently made, produced, or harvested // r: very recently | data: তাজা; নূতন করিয়া; পুনরায়; নূতন করে; নূতনরূপে; নতুন; অভিনব
+fourth | n: following the third position; number four in a countable series // a: coming next after the third and just before the fifth in position or time or degree or mag // r: in the fourth place | data: চতুর্থ; সিকি; চার নম্বর; তুরীয়
+forced | a: produced by or subjected to forcing | data: বাধ্য; কষ্টকৃত; কষ্টকল্পিত; অস্বাভাবিক; কৃত্রিম উপায়ে সৃষ্ট; ধর্ষিত
+digital | a: displaying numbers rather than scale positions | data: ডিজিটাল; অঙ্গুলিসংক্রান্ত; সংখ্যাগত
+critical | a: marked by a tendency to find and call attention to errors and flaws | data: সমালোচনামূলক; সমালোচনা সম্বন্ধীয়
+covered | a: overlaid or spread or topped with or enclosed within something; sometimes used as a combin | data: আচ্ছাদিত; ঢাকা; আবৃত; অন্তর্ভুক্ত; আচ্ছন্ন; গুণ্ঠিত; বৃত
+count | n: the total number counted // v: determine the number or amount of | data: 
+chicago | n: largest city in Illinois; a bustling Great Lakes port that extends 26 miles along the sout | data: শিকাগো
+cent | n: a fractional monetary unit of several countries | data: টাকা; ডলার ইত্যাদির একশ ভাগের এক ভাগ
+brand | n: a name given to a product or service // v: burn with a branding iron to indicate ownership; of animals | data: ব্র্যান্ড; ছেঁকা দিয়া চিহি্নত করা; অপযশ করা; কলঙ্কচিহ্ন আরোপ করা; ছাপ দেত্তয়া; মার্কা দেত্তয়া; দাগা
+understanding | n: the cognitive condition of someone who understands // a: characterized by understanding based on comprehension and discernment and empathy | data: প্রতীতি
+target | n: a reference point to shoot at // v: intend (something) to move towards a certain goal | data: লক্ষ্য; লক্ষ্যবস্তু; চাঁদমারি; চাঁদমারী; তাগ; তাক; গোলাকার নিশানা
+sexual | a: of or relating to or characterized by sexuality | data: যৌন; লিঙ্গগত; লৈঙ্গিক; কামজ
+seat | n: a space reserved for sitting (as in a theater or on a train or airplane) // v: show to a seat; assign a seat for | data: আসন; বসান; আসনযুক্ত করা; আসন লাগান; উপবিষ্ট হত্তয়া; প্রতিষ্ঠিত করা; সিট
+rose | n: any of many shrubs of the genus Rosa that bear roses // a: of something having a dusty purplish pink color | data: গোলাপ; গোলাপী; গুল; গোলাপ ফুল; গোলাপ গাছ; গোলাপী রঙ; কৃত্রিম গোলাপ
+push | n: the act of applying force in order to move something away // v: move with force, | data: ধাক্কা; ধাক্কা দিয়া ঠেলিয়া দেওয়া; বিক্রয়বৃদ্ধি চেষ্টা করা; ঠেলা; ধাক্কা দেত্তয়া; জিদ করা; অনুনয় করা
+pull | n: the act of pulling; applying force to move something toward or with you // v: cause to move by pulling | data: টান; টানিয়া তোলা বা তুলিয়া ফেলা; চয়ন করা; চুমুক দিয়া পান করা; টানা; উন্মুলিত করা; টান মারা
+profile | n: an analysis (often in graphical form) representing the extent to which something exhibits  // v: write about | data: প্রোফাইল; মোটামুটি রেখাচিত্র; মোটামুটি নকশা; পরিলেখ; পার্শ্বচিত্র; আদরা
+paris | n: the capital and largest city of France; and international center of culture and commerce | data: প্যারী
+mid | a: used in combination to denote the middle | data: মধ্যস্থিত; মধ্যবর্তী
+metal | n: any of several chemical elements that are usually shiny solids that conduct heat or electr // v: cover with metal // a: containing or made of or resembling or characteristic of a metal | data: ধাতু
+louis | n: United States prizefighter who was world heavyweight champion for 12 years (1914-1981) | data: লুই
+larger | a: large or big relative to something else | data: গরীয়ান
+jack | n: a small worthless amount // v: lift with a special device | data: কাঁঠাল গাছ; জন নামক ব্যক্তির ডাকনাম; জাহাজের সম্মুখভাগে উড্ডীয়মান জাতীয় পতকা; বেহায়া লোক; ছ্যাবলা ছোঁড়া; নাবিক; মাল্লা
+hill | n: a local and well-defined elevation of the land // v: form into a hill | data: পাহাড়; পাহাড় করা; উপগিরি করা; উপগিরি; ঢিপি; ঢিবি; পর্বত
+hearing | n: (law) a proceeding (usually by a court) where evidence is taken for the purpose of determi // a: able to perceive sound | data: শ্রবণ; শ্রবণ-শক্তি; শ্রবণশক্তি; শ্রুতি; মকদ্দমার শুনানি; শুনাইবার সুবিধা; শুনাইবার সুযোগ
+generation | n: all the people living at the same time or of approximately the same age | data: প্রজন্ম; সৃষ্টি; উত্পাদন; সংজনন; জন্ম; উদ্ভব; প্রজনন
+fund | n: a reserve of money set aside for some purpose // v: convert (short-term floating debt) into long-term debt that bears fixed interest and is re | data: তহবিল; টাকা যোগান; টাকা জোগান; টাকাকড়ি যোগান; স্থায়ী সঞ্চয়; কোষ; পুঁজি
+feature | n: a prominent attribute or aspect of something // v: have as a feature | data: বৈশিষ্ট্য; চেহারা হত্তয়া; উপাদান হত্তয়া; বৈশিষ্ট্য হত্তয়া; গঠন; অবয়ব; চেহারা
+fashion | n: how something is done or how it happens // v: make out of components (often in an improvising manner) | data: ফ্যাশন; তৈয়ারি করা; গঠন করা; নির্মাণ করা; উপযোগী করা; চল; ধুয়া
+faith | n: a strong belief in a supernatural power or powers that control human destiny | data: বিশ্বাস; ধর্মবিশ্বাস; আস্থা; ধর্ম; ভরসা; প্রতিশ্রুতি; সততা
+estate | n: everything you own; all of your assets (whether real property or personal property) and li | data: স্টেট; স্থাবর সম্পত্তি; অস্থাবর সম্পত্তি; ভূসম্পত্তি; জমিদারি; তালুক; অবস্থা
+click | n: a short light metallic sound // v: move or strike with a noise | data: টিক; টক; ক্লিক ইঃ শব্দ; কাজ হাসিল করা
+budget | n: a sum of money allocated for a particular purpose // v: make a budget | data: বাজেট; থলি বস্তু; আয়ব্যয়ক; আয়ব্যয়ক রচনা করা
+benefit | n: financial assistance in time of need // v: derive a benefit from | data: সুবিধা; হিত করা; উপকার করা; অনুগ্রহ করা; ফয়দা; উপকার; লাভ
+arms | n: weapons considered collectively | data: অস্ত্র; শস্ত্র; হাতিয়ার; আয়ুধ
+african | n: a native or inhabitant of Africa // a: of or relating to the nations of Africa or their peoples | data: আফ্রিকান; আফ্রিকা-মহাদেশীয়; আফ্রিকাবাসী; আফ্রিকা - মহাদেশীয়
+acting | n: the performance of a part or role in a drama // a: serving temporarily especially as a substitute | data: অভিনয়; সাময়িকভাবে স্থলাভিষিক্ত; কারক; কার্যনির্বাহক; কার; বদলি; স্থানাপন্ন
+weird | n: fate personified; any one of the three Weird Sisters // a: suggesting the operation of supernatural influences | data: জাদুবিদ্যা-সম্বন্ধীয়; ভাগ্য-সংক্রান্ত; অলৌকিক; অতিপ্রাকৃতিক; অদ্ভুত
+waste | n: any materials unused and rejected as worthless or unwanted // v: spend thoughtlessly; throw away // a: located in a dismal or remote area; desolate | data: নষ্ট করা; ধ্বংস করা; জনশূন্য করা; অপব্যয় করা; ক্ষয় করা; কম করা
+supply | n: an amount of something available for use // v: give something useful or necessary to | data: সরবরাহ; অভাব দূর করা; সরবাহকৃত বস্তু; সরবরাহ করা; জোগান; অনুপূরণ করা; প্রতিবিধান করা
+spread | n: process or result of distributing or extending over a wide expanse of space // v: distribute or disperse widely // a: distributed or spread over a considerable extent | data: বিস্তার; ছাত্তয়া; বিস্তার করা; ব্যাপা; বিস্তৃত হত্তয়া; বিকশিত হত্তয়া; ছড়াইয়া পড়া
+soul | n: the immaterial part of a person; the actuating cause of an individual life | data: আত্মা; জীবাত্মা; ব্যক্তি; আত্ম; মানুষের আত্মা; আত্মারাম; অন্ত:করণ
+silver | n: a soft white precious univalent metallic element having the highest electrical and thermal // v: coat with a layer of silver or a silver amalgam // a: made from or largely consisting of silver | data: রূপা; রূপার প্রলেপ দেত্তয়া; রূপালী করা; রূপালী হত্তয়া; রুপো; রুপা; রূপ্য
+selling | n: the exchange of goods for an agreed sum of money | data: নিষ্ক্রয়; চালু
+rise | n: a growth in strength or number or importance // v: move upward | data: ওঠা; উঠা; অগ্রসর হত্তয়া; উদ্গত হত্তয়া; চড়া; জন্মান; উত্থিত হত্তয়া
+ring | n: a characteristic sound // v: sound loudly and sonorously | data: রিং; চক্র; বৃত্ত; মণ্ডল; অঙ্গুরীয়ক; ঠ; রঙ্গভূমি
+prime | n: a number that has no factor but itself and 1 // v: insert a primer into (a gun, mine, or charge) preparatory to detonation or firing // a: first in rank or degree | data: প্রধান; দিনের প্রথম ভাগ; প্রারম্ভ; বসন্তকাল; মৌলিক সংখ্যা; সেরা অংশ; পূর্ণতা
+leaders | n: the body of people who lead a group | data: বিন্দুরেখা
+japanese | n: a native or inhabitant of Japan // a: of or relating to or characteristic of Japan or its people or their culture or language | data: জাপানি; জাপানী; জাপানের অধিবাসী; জাপানের ভাষা; জাপানের লোক; জাপানের
+http | n: a protocol (utilizing TCP) to transfer hypertext requests and information between servers  | data: এইচটিটিপি
+gain | n: a quantity that is added // v: obtain | data: লাভ; উন্নতিলাভ করা; লাভ করা; অর্জন করা; জিতিয়া লত্তয়া; সফল হত্তয়া; পরিমাণে বৃদ্ধি পাত্তয়া
+foundation | n: the basis on which something is grounded | data: ভিত; স্থাপন; মূলসূত্র; নিধি; ভিত্তি; বুনিয়াদ; ভিত্তি স্থাপন
+ex | n: a man who was formerly a certain woman's husband // a: out of fashion | data: অপ; পূর্বের; পূর্বে; অতি-
+enter | v: to come or go into | data: প্রবেশ করান; প্রবেশ করা; ঢোকা; ঢুকা; আসা; ভেদ করান; ভেদ করা
+dude | n: an informal form of address for a man | data: শহরবাসী; ফুলবাবু
+draw | n: a gully that is shallower than a ravine // v: cause to move by pulling | data: আঁকা; টেনে আনা; লটারি খেলায় ভাগ্যপরীক্ষা; আকৃষ্ট করা; আকর্ষণ; টান; ছবি আঁকা
+becoming | a: according with custom or propriety | data: মানানসই; সুন্দর; উচিত
+basis | n: a relation that provides the foundation for something | data: ভিত্তি; কোনো মিশ্রণের প্রধান উপাদান; মূল নীতি; বনিয়াদ; স্তম্ভের গোড়া; পীঠিকা; মূলসূত্র
+authority | n: the power or right to give orders or make decisions | data: কর্তৃত্ব; ক্ষমতা; অধিকার; কর্তা; প্রভুতা; প্রভুত্ব; বশ
+apply | v: put into service; make work or employ for a particular purpose or for its inherent or natu | data: প্রয়োগ করা; নিয়োগ বা মনোনিবেশ করা; উপযোগী হওয়া; প্রাসঙ্গিক হওয়া; লাগান; আবেদন করা; সংশ্লিষ্ট করা
+animal | n: a living organism characterized by voluntary movement // a: marked by the appetites and passions of the body | data: পশু; জান্তব; প্রাণিসংক্রান্ত; পাশব; পশুবৎ; পশুতুল্য; পশুপ্রকৃতি
+agent | n: an active and efficient cause; capable of producing a certain effect | data: প্রতিনিধি; নিযুক্তক; দালাল; এজেণ্ট; কর্তা; কর্মের কর্তা; কার্যকর্তা
+winner | n: the contestant who wins the contest | data: প্রতিযোগিতায় যে জয়ী হয়; বিজয়ী
+wild | n: a wild primitive state untouched by civilization // a: marked by extreme lack of restraint or control // r: in an uncontrolled and rampant manner | data: বন্য; পোষমানা নয় এমন; অকর্ষিত; অসভ্য; প্রচণ্ড; ব্যভিচারী
+strength | n: the property of being physically or mentally strong | data: শক্তি; প্রতিরোধশক্তি; শক্তিমত্তা; জোর; পরাক্রম; বল; প্রবলতা
+stone | n: a lump or mass of hard consolidated mineral matter // v: kill by throwing stones at // a: of any of various dull tannish or grey colors | data: পাথর; পাথর-সংক্রান্ত; পাথুরে; শিলা-সংক্রান্ত; শিলাময়; শিলাবৎ; পাথর ছুড়িয়া মারা
+somebody | n: a human being | data: কেহ; কেউ; কোনো লোক
+smaller | a: small or little relative to something else | data: ক্ষুদ্রতর
+senate | n: assembly possessing high legislative powers | data: সেনেট্; ব্যবস্থাপক সভা; সেনেট
+remains | n: any object that is left unused or still extant | data: দেহাবশেষ; পড়ে-থাকা অংশ; অবশিষ্ট যা-কিছু; অবশেষ; মৃতদেহ; পুরাণিদর্শন; ভগ্নাবশেষ
+prison | n: a correctional institution where persons are confined while on trial or for punishment | data: কারাগার; বন্দিনিবাস; জেল; কারা; গারদ; শ্রীঘর; বন্দিশালা
+option | n: the right to buy or sell property at an agreed price; the right is purchased and if it is  | data: পছন্দ; পছন্দ করিবার ক্ষমতা; ইচ্ছা; অভিলাষ; অভিরুচি; বিকল্প; পছন্দমতো বেছে নেবার
+obviously | r: unmistakably (`plain' is often used informally for `plainly') | data: স্পষ্টত; সম্ভবত; সুস্পষ্টরূপে
+monday | n: the second day of the week; the first working day | data: সোমবার
+mike | n: device for converting sound waves into electrical energy | data: মাইক্রোফনের সংক্ষেপ
+method | n: a way of doing something, especially a systematic way; implies an orderly logical arrangem | data: প্রণালী দ্বারা; প্রকার; পদ্ধতি; নিয়ম
+institute | n: an association organized to promote art or science or education // v: set up or lay the groundwork for | data: প্রতিষ্ঠান; স্থাপন করা; প্রবর্তন করা; নিযুক্ত করা; ঠাওরান; জারি করা; শিক্ষা দেত্তয়া
+healthy | a: having or indicating good health in body or mind; free from infirmity or disease | data: সুস্থ; স্বাস্থ্যকর; স্বাস্থ্যবান; অনাময; নিরাময়; অক্ষীণ; অগদ
+happening | n: an event that happens | data: ঘটনা; ঘটন; আপতন; সঙ্ঘটনকাল; নির্বন্ধ
+grade | n: a body of students who are taught together // v: assign a rank or rating to | data: শ্রেণী; ক্রমানুসারে সাজান; মাত্রাবিভক্ত করা; ক্রমবিভক্ত করা; নির্দিষ্ট ক্রর্মভুক্ত করা; বাছাই করা; ক্রম
+engineering | n: the practical application of science to commerce or industry | data: প্রকৌশল; যন্ত্রবিজ্ঞান; পূর্ববিদ্যা; যন্ত্রবিদ্যা
+edition | n: the form in which a text (especially a printed book) is published | data: সংস্করণ; প্রকাশন; জারি; কপিরসঙ্খ্যা; প্রচারসংখ্যা; সম্পাদনা
+chairman | n: the officer who presides at the meetings of an organization // v: act or preside as chair, as of an academic department in a university | data: চেয়ারম্যান
+artist | n: a person whose creative work shows sensitivity and imagination | data: শিল্পী; চিত্রকর; রুপকার; কলাভৃৎ; চারুশিল্পী; কারূশিল্পী
+apparently | r: from appearances alone; ; -Thomas Hardy | data: স্পষ্টত; আপাতদৃষ্টিতে; স্পষ্টভাবে; বাহ্যত; স্পষ্টতই; হয়ত; সম্ভবত
+adult | n: a fully developed person from maturity onward // a: (of animals) fully developed | data: প্রাপ্তবয়স্ক; পরিণত; বয়স্ক; বয়:প্রাপ্ত লোক; সাবালক; প্রাপ্তব্যবহার; পূর্ণবয়স্ক
+usa | n: North American republic containing 50 states - 48 conterminous states in North America plu | data: মার্কিন যুক্তরাষ্ট্র
+trouble | n: a source of difficulty // v: move deeply | data: কষ্ট; বিক্ষুব্ধ করা; অস্থির করা; অসুবিধায় ফেলা; উত্তেজিত করা; অত্যধিক খাটান; কষ্ট করা
+till | n: unstratified soil deposited by a glacier; consists of sand and clay and gravel and boulder // v: work land as by ploughing, harrowing, and manuring, in order to make it ready for cultivat | data: পর্যন্ত; তখন অবধি যখন; কর্ষণ করা; চষা; চাষ করা; সৈই মাত্রা অবধি; যাবৎ
+television | n: broadcasting visual images of stationary or moving objects | data: টিভি; দূরদর্শন; দূরেক্ষণ; টৈলিভিশন
+spirit | n: the vital principle or animating force within living things // v: infuse with spirit | data: আত্মা; অন্তরত্মা; আত্ম; মর্ম; সারমর্ম; সার; মানস
+removed | a: separated in relationship by a given degree of descent | data: অপসারিত; স্থানান্তরিত; উত্সারিত; উদ্ধৃত; উন্মুলিত; ধুত; স্থানচু্যত
+prevent | v: keep from happening or arising; make impossible | data: প্রতিরোধ; পূর্বাহ্নেই মেটান বা মিটাইবা ব্যবস্থা করা; সাফল্যের সহিত বাধা দেওয়া বা ব্যাহত করা; আটকান; বাধা দেত্তয়া; নিবারণ করা; বিরত করা
+negative | n: a reply of denial // v: vote against; refuse to endorse; refuse to assent // a: characterized by or displaying negation or denial or opposition or resistance; having no p | data: নেতিবাচক; অস্বীকৃতিপূর্ণ বিবৃতি; নাস্তিবাচক গঠনপ্রণালী; ঋণরাশি; মিথ্যা বলিয়া প্রতিপাদন করা; ভুল বলিয়া প্রতিপাদন করা; অস্বীকার করা
+indeed | r: in truth (often tends to intensify) | data: প্রকৃতপক্ষে; বস্তুত; যথার্থই; বাস্তবিক; যা বলেছ; সত্যই; বাস্তবিকপক্ষে
+handle | n: the appendage to an object that is designed to be held in order to use or move it // v: be in charge of, act on, or dispose of | data: হাতল; অত্যন্ত ক্ৰুদ্ধ হওয়া এবং আত্মসংযম হাৰান; পরিচালনা করা; কিছুর ব্যবসায় করা; হস্ত দ্বারা স্পর্শ করা; হস্ত দ্বারা স্পর্শ চালান; হাত লাগান
+greatest | a: highest in quality | data: সর্বাধিক; শ্রেষ্ঠ; বর; বরিষ্ঠ; গরিষ্ঠ
+firm | n: the members of a business organization that owns or operates one or more establishments // v: become taut or tauter // a: marked by firm determination or resolution; not shakable // r: with resolute determination | data: দৃঢ়; কারবারের অংশীদার; সার্থ; ব্যবসায়ালয়; অভেদ্য করা; অনড়; অটল
+extremely | r: to a high degree or extent; favorably or with much respect | data: অত্যন্ত; অতিমাত্রায়; অতি; অতিশয়; অতীব; নিতান্ত; নিরতিশয়
+ed | n: impotence resulting from a man's inability to have or maintain an erection of his penis | data: এড
+correct | v: make right or correct // a: free from error; especially conforming to fact or truth | data: সত্য; সঠিক; অভ্রান্ত; যথার্থ; উপযুক্ত
+christ | n: a teacher and prophet born in Bethlehem and active in Nazareth; his life and sermons form  | data: যিশুখ্রিস্ট; অবতার
+cast | n: the actors in a play // v: put or send forth | data: নিক্ষিপ্ত; ঢালাই; প্রক্ষিপ্ত; কার্যচু্যত; নিক্ষেপ; নিক্ষিপ্ত বস্তু; অক্ষপাত
+camp | n: temporary living quarters specially built by the army for soldiers // v: live in or as if in a tent // a: providing sophisticated amusement by virtue of having artificially (and vulgarly) mannered | data: শিবির; শিবির সন্নিবেশ করা; তাবু খাটান; ছাউনি; শিবির সন্নিবেশ-ভূমি; সেনা-শিবির; নিবেশ
+bet | n: the money risked on a gamble // v: maintain with or as if with a bet | data: বাজি; নিশ্চয়তা বোঝাতে; বাজি রাখা; পণ রাখা; বাজি ধরা; পণ; বাজির টাকা
+wood | n: the hard fibrous lignified substance under the bark of trees | data: কাষ্ঠ; বন
+van | n: any creative group active in the innovation and application of new concepts and techniques | data: অগ্রদূত; সৈন্য-মুখ; রণবহরের অগ্রভাগ; মাল-টানা ঢাকা যানবিশেষ; পণ্যবাহী বড় গাড়ি; তেতৃবৃন্দ; গাড়ী
+shut | v: move so that an opening or passage is obstructed; make shut // a: not open | data: বন্ধ; বন্ধ বা রুদ্ধ করা; বোজানো; বন্ধ করা; রূদ্ধ করা; আবদ্ধ করা; বুজা
+shooting | n: the act of firing a projectile | data: শুটিং
+require | v: require as useful, just, or proper | data: প্রয়োজন; চাত্তয়া; দাবি করা; আদেশ করা; প্রয়োজন ঘটান; বিনিময়ে দেত্তয়া; পড়া
+proud | a: feeling self-respect or pleasure in something by which you measure your self-worth; or bei | data: গর্বিত; অহঙ্কারী; অহঙ্কারপূর্ণ; গৌরবজনক; অহংকারী; উদ্ধত; মগরা
+progress | n: gradual improvement or growth or development // v: develop in a positive way | data: অগ্রগতি; অগ্রসর হত্তয়া; চলিতে থাকা; উন্নতির পথে অগ্রসর হত্তয়া; প্রগতির পথে অগ্রসর হত্তয়া; স্থান হইতে স্থানান্তরে যাত্তয়া; বৃদ্ধি পাত্তয়া
+produce | n: fresh fruits and vegetable grown for the market // v: bring forth or yield | data: উত্পাদন করা; সন্মুখে আনা; বাড়াইয়া দেওয়া; ফল; উত্পত্তি; আয়; কৃষিজাত দ্রব্য
+mary | n: the mother of Jesus; Christians refer to her as the Virgin Mary; she is especially honored | data: পাকস্থলি
+marketing | n: the exchange of goods for an agreed sum of money | data: মার্কেটিং; হাটে ক্রয়বিক্রয়; কেনাকাটা; বাজারকরণ; কেনাবেচা
+influence | n: a power to affect persons or events especially power based on prestige etc // v: have and exert influence or effect | data: প্রভাব; নৈতিক শক্তি; প্রভাব বিস্তারকারী ব্যক্তি; প্রভাবিত করা; প্রভাবসম্পন্ন হত্তয়া; গুণ করা; মৃদু আঘাতদ্বারা পরিবর্তিত করা
+helping | n: an individual quantity of food or drink taken as part of a meal | data: সাহায্যকারী; ভোজনকালে বণ্চিত খাদ্যের ভাগ; ভোজনকালের বন্টিত খাদ্যের ভাগ; সাহায্যদায়ক
+function | n: (mathematics) a mathematical relation such that each element of a given set (the domain of // v: perform as expected when applied | data: ক্রিয়া; অপেক্ষক; সম্পাদন; অনুষ্ঠান; কর্তব্য; স্বাভাবিক ক্রিয়া; স্বাভাবিক ধর্ম
+fifth | n: a quantity of liquor equal to one fifth of a United States gallon // a: coming next after the fourth and just before the sixth in position | data: পঞ্চম; একপঁচমাংশ; পঁচম
+eastern | a: lying toward or situated in the east | data: পূর্ব; প্রাচ্যবাসী; প্রাচ্য; পূর্বমুখ; পূর্বদিক্সংক্রান্ত; পূর্বদিক্স্থ; পুবাল
+dinner | n: the main meal of the day served in the evening or at midday | data: ডিনার; ভোজ খাত্তয়া; ভোজ দেত্তয়া; ভোজন করা; ভোজন করান; সারাদিনের প্রধান ভোজন; খানা
+aware | a: (sometimes followed by `of') having or showing knowledge or understanding or realization o | data: সচেতন; জ্ঞাত; অবহিত; সজাগ; অবগত; সতর্ক
+apart | a: remote and separate physically or socially // r: separated or at a distance in place or position or time | data: পৃথক্; দূরে; ব্যবধানে; তফাতে; একদিকে; একপাশে; বিশেষভাবে
+advantage | n: the quality of having a superior or more favorable position // v: give an advantage to | data: সুবিধা; সুবিধা দেত্তয়া; উপকার; সুফল; লাভ; প্রাধান্য; সুযোগ
+tough | n: someone who learned to fight in the streets rather than being formally trained in the spor // a: not given to gentleness or sentimentality | data: বলিষ্ঠ; ভাঙ্গা বা কাটা শক্ত এমন; শক্তিশালী; কষ্টসহিষ্ণু; অভদ্র; শিষ্টাচারহীন; একগুয়ে
+software | n: (computer science) written programs or procedures or rules and associated documentation pe | data: সফটওয়্যার; সফ্ট্বেরে; সফ্টওয়্যার; সফ্টওয়্যার
+setting | n: the context and environment in which something is set | data: বিন্যাস; পড়ন্ত; ডুবন্ত; নির্ধারণ; স্থাপন; স্রোতের গতি; গ্রামে স্থান
+rare | a: not widely known; especially valued for its uncommonness | data: বিরল; অত্যুত্তমভাবে; অসাধারণভাবে; দুষ্প্রাপ্য; অর্ধপক্ক; সচরাচর হয় না এমন; বিরল ঘটনা
+prove | v: be shown or be found to be | data: প্রমাণ করা; সাবুদ করা; পরীক্ষা করা; সত্য প্রতিপাদন করা; প্রমাণিত হত্তয়া; পরে প্রদর্শিত হত্তয়া; পরে প্রকাশিত হত্তয়া
+possibly | r: by chance | data: সম্ভবত; হয়ত; বা
+patient | n: a person who requires medical care // a: enduring trying circumstances with even temper or characterized by such endurance | data: রোগী; চিকিত্সাধীন ব্যক্তি; ব্যাধিগ্রস্ত ব্যক্তি; কেস; ধৈর্যশীল; সহিষ্ণু; অক্রোধন
+lucky | a: occurring by chance | data: ভাগ্যবান্; জোরকপালে; সৌভাগ্যদায়ক; সৌভাগ্যপূর্ণ; সৌভাগ্যসূচক; পয়মন্ত়; শুভ
+length | n: the linear extent in space from one end to the other; the longest dimension of something t | data: লম্বা; লম্বাই; দৈঘ্র্য; পূর্ণদেঘ্র্য; আয়াম; স্থায়িত্বের পরিমাণ; ব্যাপ্তি
+leadership | n: the activity of leading | data: নেতৃত্ব
+labor | n: a social class comprising those who do manual labor or work for wages // v: strive and make an effort to reach a goal | data: শ্রম; পরিশ্রম; কাজ; খাটুনি; কষ্ট পাত্তয়া; প্রসববেদনা; বেদনা
+journal | n: a daily written record of (usually personal) experiences and observations | data: রোজনামচা; দৈনিক হিসাব বই; দিন পজ্ঞী; দৈনিক সংবাদ; সাময়িক সংবাদপত্র বা পত্রিকা; সাময়িক পত্রিকা; দিনপত্রিকা
+israel | n: Jewish republic in southwestern Asia at eastern end of Mediterranean; formerly part of Pal | data: ইজরায়েল
+inc | n: a heterogeneous collection of groups united in their opposition to Saddam Hussein's govern | data: 
+housing | n: structures collectively in which people are housed | data: গৃহস্থালীর কাম
+host | n: a person who invites guests to a social event (such as a party in his or her own home) and // v: be the host of or for | data: হোস্ট; অতিথিসেবক; নিমন্ত্রণকর্তা; আমন্ত্রয়িরা; হোটেলত্তয়ালা; সরাইত্তয়ালা; সৈন্যবাহিনী
+garden | n: a plot of ground where plants are cultivated // v: work in the garden | data: বাগান; বাগান করা; বাগানে কাজ করা; উদ্যান; রাস্তার আখ্যাবিশেষ; বাগ; মলয়
+dear | n: a beloved person; used as terms of endearment // a: dearly loved // r: with affection | data: মহার্ঘ; প্রি়; প্রি়পাত্র; প্রি়পাত্রী; প্রি় ব্যক্তি; দয়িত; দামি
+copy | n: a reproduction of a written record (e.g. of a legal or school record) // v: copy down as is | data: অনুলিপি; নকল; পাণ্ডুলিপি
+concept | n: an abstract or general idea inferred or derived from specific instances | data: ধারণা; কল্পিত বিষয়
+completed | a: successfully completed or brought to an end | data: সম্পন্ন; সম্পূর্ণ; পূর্ণ
+charles | n: King of France from 1560 to 1574 whose reign was dominated by his mother Catherine de Medi | data: চার্লস্
+bridge | n: a structure that allows people or vehicles to cross an obstacle such as a river or canal o // v: connect or reduce the distance between | data: সেতু; সেতুরূপে সংযুক্ত করা; সেতুনির্মাণপূর্বক সংযুক্ত করা; সেতুবন্ধন করা; কাটাইয়া ত্তঠা; রাশিয়া থেকে উদ্ভূত তাস-খেলা; ব্যবধান
+birth | n: the time when something begins (especially life) // v: cause to be born | data: জন্ম; প্রসব; জন্মলাভ; জন্মদান; উদ্গম; পয়দা; জনি
+background | n: a person's social heritage: previous experience or training // v: understate the importance or quality of | data: পটভূমি; প্রেক্ষাপট; পটভূমিকা; পরিপ্রেক্ষিত; নেপথ্য; পশ্চাতপট; প্রস্থানভূমি
+wake | n: the consequences of an event (especially a catastrophic event) // v: be awake, be alert, be there | data: জাগরিত করা; জাগানো; উত্তেজিত করা; পুনর্জীবিত করা; জাগরিত হওয়া
+volume | n: the amount of 3-dimensional space occupied by an object | data: আয়তন; একখানি বই; অনেকখানি; প্রচুর পরিমাণ; স্বরের প্রাবল্য; পরিমাণ; খণ্ড
+vehicle | n: a conveyance that transports people or objects | data: বাহন; গাড়ি ইত্যাদি যান; গাড়ী; মাধ্যম; যান; সত্তয়ারি; রথ
+stick | n: an implement consisting of a length of wood // v: put, fix, force, or implant | data: লাঠি; ফোটানো; ফোঁড়া; আঠা দিয়ে আটকানো; সাঁটা; বিদ্ধ করা; ছুরিকাবিদ্ধ করা
+request | n: a formal message requesting something that is submitted to an authority // v: express the need or desire for; ask for | data: অনুরোধ; অনুরোধ করা; প্রার্থনা করা; আবেদন করা; আবেদন; প্রার্থনা; উপরোধ
+owned | a: having an owner; often used in combination | data: মালিক
+net | n: a computer network consisting of a worldwide network of computer networks that use the TCP // v: make as a net profit // a: remaining after all deductions | data: নেট; জাল দিয়া ঢাকা; জালে আটকান; জালে ধরা; জালের মত বোনা; জালের মত হত্তয়া; জাল বোনা
+map | n: a diagrammatic representation of the earth's surface (or part of it) // v: make a map of; show or establish the features of details of | data: মানচিত্র; নকশা; ভূচিত্র; মানচিত্র করা; বিশদভাবে বর্ণনা করা; চিত্রাঙ্কিত করা
+magic | n: any art that invokes supernatural powers // a: possessing or using or characteristic of or appropriate to supernatural powers | data: জাদু; যাদু; জাদুবিদ্যা; মায়া; ভোজবাজি; ভোজবাজির কৌশল; ভোজবিদ্যা
+liked | a: found pleasant or attractive; often used as a combining form | data: পছন্দ করেছে
+knowing | n: a clear and certain mental apprehension // a: evidencing the possession of inside information | data: বুদ্ধিমান; ক্রিয়াপদের সমস্ত অর্থে; কেউ বলতে পারে না; কেউই জানে না; চালাক; ধূর্ত; অবগতি
+florida | n: a state in southeastern United States between the Atlantic and the Gulf of Mexico; one of  | data: ফ্লোরিডা
+fellow | n: a boy or man | data: সহকর্মী; সাথী; প্রতিরুপ; সমকক্ষ সঙ্গী; জোড়ার একটি জুড়ি; লোক; মরদ
+dress | n: a one-piece garment for a woman; has skirt and bodice // v: put on clothes // a: suitable for formal occasions | data: পোশাক; ইস্ত্রি করা; সাজা; মসৃণ করা; বিন্যস্ত করা; প্রস্তুত করা; ছাঁটা
+connection | n: a relation between things or events (as in the case of one causing the other or sharing fe | data: সংযোগ; যোজন; সংযোগসাধন; সংযুক্তি; সম্পর্ক; আত্মীয়
+changing | a: marked by continuous change or effective action | data: পরিবর্তন; বদল; বিনিময়; অবস্থান্তর; রুপান্তর
+cards | n: a game played with playing cards | data: কার্ড; পিঁজা; তাস; শক্ত কাগজ; চিরূণী
+boss | n: a person who exercises control over workers // v: raise in a relief // a: exceptionally good | data: মনিব; পরিচালনা করা; নিয়ন্ত্রণ করা; কর্তৃত্ব করা; কর্মকর্তা; আদেশ দেওয়া; বাইরের দিকে বেরিয়ে থাকা অংশ
+bitch | n: an unpleasant difficulty // v: complain | data: দুশ্চরিত্রা; অভিযোগ করা; স্ত্রীকুকুর; শৃগাল বাধ; নেকড়ে বাধ; দুশ্চরিত্রা স্ত্রীলোক; কুক্কুরী
+balance | n: a state of equilibrium // v: bring into balance or equilibrium | data: ভারসাম্য; ত্তজন করা; ভারসাম্য রক্ষা করা; প্রতিমান করা; দুই দিকের ত্তজন সমান করা; মিট করা; জের মেটান
+alive | a: possessing life | data: জীবিত; প্রাণময়; জ্যান্ত; জীয়ন্ত; প্রাণযুক্ত; প্রাণোচ্ছল; জীবন্ত
+ad | n: a public promotion of some product or service // r: in the Christian era; used before dates after the supposed year Christ was born | data: বিজ্ঞাপন
+youth | n: a young person (especially a young man or boy) | data: যৌবন; যুবক; তারূণ্য; কৈশোর; প্রথম বয়স; প্রথমাবস্থা; বয়সকাল
+violence | n: an act of aggression (as one against a person who resists) | data: হিংস্রতা; অনিষ্ট; বল; বলাৎকার; উৎপীড়ন; আক্রমণ; জবরদস্তি
+variety | n: a collection containing a variety of sorts of things | data: বৈচিত্র্য; বিভিন্ন দ্রব্যের সমবায়; প্রকার; বিভিন্নতা; প্রভেদ; বিশেষ; পার্থক্য
+unique | a: radically distinctive and without equal | data: অনন্য; অদ্বিতীয়; অনুপম; নিরুপম; অপ্রতিম; অনন্যসুলভ
+treat | n: something considered choice to eat // v: interact in a certain way | data: আচরণ করা; মনোরঁজনার্থ আমোদপ্রমোদ; কোন বিষয়ে লেখা বা বলা; চিকিৎসা করা; আলোচনা করা; অনুশীলন করা; চিকিত্সা করা
+technical | n: a pickup truck with a gun mounted on it // a: of or relating to technique or proficiency in a practical skill | data: প্রযুক্তিগত; প্রয়োগিক বিজ্ঞানসংক্রান্ত; প্রযুক্তিক; প্রায়োগিক; কারখানাজাত; পরিভাষাগত
+surprise | n: the astonishment you feel when something totally unexpected happens to you // v: cause to be surprised | data: বিস্ময়; বিস্ময় করা; আশ্চর্যান্বিত হত্তয়া; চমকপ্রদ; অতর্কিতে আকর্ষণ বা গ্রেপ্তার; আকস্মিক বা অপ্রত্যাশিত ঘটনাদির ফলে চমক; হতচকিত করান
+suggest | v: make a proposal, declare a plan for something | data: সুপারিশ; ধারণা করা; স্মরণ করান; উত্থাপিত করা; ইঙ্গিত দেত্তয়া; সঙ্কেত দেত্তয়া; বাতলান
+slightly | r: to a small degree or extent | data: সামান্য; অবসন্নভাবে; সামান্য মাত্রায়; ক্ষুদ্র
+roll | n: rotary motion of an object around its own axis // v: move by turning over or rotating | data: রোল; গড়াইয়া যাত্তয়া; আবর্তিত হত্তয়া; আবর্তিত করান; দোলা; দোলান; হেলিয়া চলা
+raise | n: the amount a salary is increased // v: raise the level or amount of something | data: বৃদ্ধি; তোলা; ওঠানো; উত্তোলিত করা; বেতনবৃদ্ধি; আরোহণ; উন্নতি
+paying | a: yielding a fair profit | data: লাভজনক
+operating | a: involved in a kind of operation | data: অপারেটিং
+mexico | n: a republic in southern North America; became independent from Spain in 1810 | data: মেক্সিকো
+investigation | n: an inquiry into unfamiliar or questionable activities | data: তদন্ত; অনুসন্ধান; তদারক; অবেক্ষণ; অন্বেষণ; পর্যেষণা; তল্লাশ
+guide | n: someone employed to conduct others // v: direct the course; determine the direction of travelling | data: কৌশল; পথ দেখান; পথপ্রদর্শন করান; ভ্রমণকারীর পদপ্রদর্শক; প্রদর্শক; পথপ্রদর্শক; উপদেষ্টা
+frank | n: a member of the ancient Germanic peoples who spread from the Rhine into the Roman Empire i // v: stamp with a postmark to indicate date and time of mailing // a: characterized by directness in manner or speech; without subtlety or evasion | data: দিলদরিয়া; স্পষ্ট; সরল; দ্বিধাহীন; সাদাসিধে; অকুণ্ঠ; অকপট
+fly | n: two-winged insects characterized by active flight // v: travel through the air; be airborne // a: (British informal) not to be deceived or hoodwinked | data: মাছি; ত্তড়া; দ্রুত নড়া; চলিয়া যাত্তয়া; পলাইয়া যাত্তয়া; পৎ পৎ করা; এড়াইয়া চলা
+fix | n: informal terms for a difficult situation // v: restore by replacing a part or putting together what is torn or broken | data: স্থির করা; মুশকিল; উভয়সঙ্কট; সঙ্কটাবস্থা; ঝঁঝাট; ঝামেলা; ঠিক করা
+file | n: a set of related records (either written or electronic) kept together // v: record in a public office or in a court of law | data: ফাইল; দায়ের করা; ফাইলে রাখা; যথাস্থানে সাজাইয়া করা; পরপর সাজাইয়া করা; নথিভুক্ত করা; ফাইলজাত করা
+farm | n: workplace consisting of farm buildings and cultivated land as a unit // v: be a farmer; work as a farmer | data: খামার; ভাড়া দেত্তয়া; ভাড়া লত্তয়া; ইজারা দেত্তয়া; ইজারা লত্তয়া; চাষ করা; জমা দেত্তয়া
+existing | a: presently existing | data: বিদ্যমান; বিদ্যমান থাকা; উপস্থিত থাকা; থাকা; অস্তিমান থাকা; জীবিত থাকা; অধিষ্ঠিত হত্তয়া
+driver | n: the operator of a motor vehicle | data: চালক; গাড়ি-চালক; শকট-চালক; গাড়োয়ান; পরিচালক; গাড়ি-চালক
+cultural | a: of or relating to the arts and manners that a group favors | data: সংস্কৃতি-বিষয়ক; সাংস্কৃতিক; কৃষ্টিগত
+criminal | n: someone who has committed a crime or has been legally convicted of a crime // a: bringing or deserving severe rebuke or censure | data: বেআইনী; অপরাধমূলক; অপরাধসম্বন্ধীয়
+corner | n: a place off to the side of an area // v: gain control over | data: কোণা; কোণ; নিরিবিলি
+conversation | n: the use of speech for informal exchange of views or ideas or information etc. | data: কথাবার্তা; বাক্যালাপ; আলাপন; কথোপকথন; হালকা আলোচনা
+concerned | a: feeling or showing worry or solicitude | data: উদ্বিগ্ন; চিন্তান্বিত; চিন্তানিমগ্ন; অধীর; উত্ক
+buying | n: the act of buying | data: কেনা; ক্রয়; খরিদ
+busy | v: keep busy with // a: actively or fully engaged or occupied | data: ব্যস্ত; সম্পূর্ণ কর্মব্যস্ত রাখা; সম্পূর্ণ ব্যস্ত রাখা; নিরত করান; নিবিষ্ট করান; কর্মশীল; কর্মব্যস্ত
+billion | n: the number that is represented as a one followed by 12 zeros; in the United Kingdom the us // a: denoting a quantity consisting of one thousand million items or units in the United States | data: বিলিয়ন; শঙ্খ; এক লক্ষ কোটি
+beauty | n: the qualities that give pleasure to the senses | data: সৌন্দর্য; ছবি; সুন্দরতা; লাবণ্য; শোভা; শোভনতা; শ্রী
+aid | n: a resource // v: give help or assistance; be of service | data: সাহায্য; সাহায্য বা সহায়তা বা আনুকুল্য করা; কোনো উদ্দেশ্য সাধনের জন্য যা প্রয়োজন তা সরবরাহ করা; ভর্তুকি; সাহায্য করা; সহায়তা করা; সহযোগিতা করা
+wine | n: fermented juice (of grapes especially) // v: drink wine | data: মদ; বিভিন্ন রকমের মদ
+web | n: an intricate network suggesting something that was formed by weaving or interweaving // v: construct or form a web, as if by weaving | data: বুনট; জলচর পক্ষীর পায়ের আঙ্গুলের মাঝখানের চামড়া; সুতার বুনট
+strategy | n: an elaborate and systematic plan of action | data: কৌশল; সৈনাপত্য-বিদ্যা; সমরকৌশল; সৈনাপত্যবিদ্যা; কুশলী সৈন্যপরিচালনা
+stated | a: declared as fact; explicitly stated | data: নিদিষ্ট; বিবৃত; বর্ণিত; প্রকাশ; বিনিযুক্ত; প্রকাশিত
+somewhere | n: an indefinite or unknown location // r: in or at or to some place; (`someplace' is used informally for `somewhere') | data: কোথাও; একস্থানে
+reference | n: a remark that calls attention to something or someone // v: refer to | data: উল্লেখ; সম্পর্ক; প্রসঙ্গ; আরোপ; সম্পর্কস্থাপন; উদ্ঘাত
+prepared | a: made ready or fit or suitable beforehand | data: প্রস্তুত; উদ্যত; উপযোগীকৃত; উন্মুখ; সজ্জিত; আয়োজিত
+ordered | a: having a systematic arrangement; especially having elements succeeding in order according  | data: নিদিষ্ট; আজ্ঞাপিত; অনুমত; অনুমোদিত
+martin | n: French bishop who is a patron saint of France (died in 397) | data: পক্ষিবিশেষ
+magazine | n: a periodic publication containing pictures and stories and articles of interest to those w | data: সাময়িক পত্র; পত্রিকা; ক্ষুদ্র পুস্তক; অস্ত্রাগার; বারুদখানা
+mad | a: roused to anger | data: পাগল; ক্ষিপ্ত; ক্ষিপ্তবৎ; বিকৃতবুদ্ধি; উন্মাদ; খেপা; খেপাটে
+lovely | n: a very pretty girl who works as a photographer's model // a: appealing to the emotions as well as the eye | data: চমৎকার; সুন্দর; অপূর্ব; মনোরম; মনোহর; রমণীয়
+iron | n: a heavy ductile magnetic metallic element; is silver-white in pure form but readily rusts; // v: press and smooth with a heated iron // a: extremely robust | data: লোহা; লোহার; লৌহজাত; লৌহনর্মিত; লৌহনির্মিত; লৌহপূর্ণ; লৌহতুল্য
+injury | n: any physical damage to the body caused by violence or accident or fracture etc. | data: আঘাত; ক্ষত; অন্যায় আচরণ; ক্ষতি; জখম; অপকার; অহিত
+henry | n: a unit of inductance in which an induced electromotive force of one volt is produced when  | data: হেনরি
+funds | n: assets in the form of money | data: তহবিল; পুঁজি
+forever | r: for a limitless time | data: চিরতরে; চিরকাল; চিরদিন; বরাবর
+excited | a: (of persons) excessively affected by emotion | data: অধীর; উদ্দীপ্ত; উদ্দীপিত; উতলা; উত্ক; উন্মত্ত; অপ্রকৃতিস্থ
+evil | n: morally objectionable behavior // a: morally bad or wrong | data: মন্দ; অসদ্ভাবে; ক্ষতিকরভাবে; অশুভভাবে; অমঙ্গলজনক; অনিষ্টকর; অশুভ
+edge | n: the boundary of a surface // v: advance slowly, as if by inches | data: প্রান্ত; প্রান্তে স্থাপন করা; কিনারায় স্থাপন করা; শান দেত্তয়া; তীক্ষ্ন করা; তীব্র করা; কানা
+dry | n: a reformer who opposes the use of intoxicating beverages // v: remove the moisture from and make dry // a: free from liquid or moisture; lacking natural or normal moisture or depleted of water; or  | data: শুষ্ক; নির্জলা; বৃষ্টিহীন; বিশুষ্ক; শুকান; শুকাইয়া যাত্তয়া; শুষ্ক করা
+discovered | a: discovered or determined by scientific observation | data: আবিষ্কৃত; উদ্ঘাটিত
+breaking | n: the act of breaking something | data: ভঙ্গ; ভাঙ্গন
+bigger | a: large or big relative to something else | data: বড়
+appreciate | v: recognize with gratitude; be grateful for | data: তারিফ করা; সমাদর করা; মর্ম উপলব্ধি করা; গুণাবলী করা; গুণগ্রহণ করা; মূল্যবৃদ্ধি করা; দাম ধরা
+victory | n: a successful ending of a struggle or contest | data: বিজয়; শত্রুর পরাজয়; যুদ্ধ, খেলা ইত্যাদিতে জয়লাভ বা সাফল্য; জিত; জয়; ফতে
+taste | n: the sensation that results when taste buds in the tongue and throat convey information abo // v: have flavor; taste of something | data: স্বাদ; আস্বাদন করা; আস্বাদনপূর্বক উপলব্ধি করা; রসাস্বাদন করা; চাখা; চাখিয়া দেখা; একটুখানি খাত্তয়া
+stress | n: the relative prominence of a syllable or musical note (especially with regard to stress or // v: to stress, single out as important | data: জোর; চাপ দেত্তয়া; শাসন করা; পীড়ন করা; জোর করা; নিয়ামক প্রভাব; শ্বাসাঘাত
+steps | n: a flight of stairs or a flight of steps | data: পদক্ষেপ
+spanish | n: the Romance language spoken in most of Spain and the countries colonized by Spain // a: of or relating to or characteristic of Spain or the people of Spain | data: স্প্যানিশ; স্পেইনদেশীয়; স্পেইনের ভাষা; স্পেইনের লোক; স্পেনসম্পর্কিত
+solid | n: matter that is solid at room temperature and pressure // a: characterized by good substantial quality | data: কঠিন; ঘন; ভারি; শক্ত; দৃঢ়; নিরেট; সারবান্
+shoot | n: a new branch // v: hit with a missile from a weapon | data: অঙ্কুর; ছুটে বেড়ানো; অঙ্কুরিত করা; অভিক্ষিপ্ত করান; গুলি চালানো; গোলা চালান; গুলিবর্ষণ করা
+reduce | v: cut down on; make a reduction in | data: হ্রাস করা; কমান; সঙ্কুচিত করা; ছাঁটাই করা; দমন করা; উপযোগী করা; অনুবাদ করা
+reaction | n: (chemistry) a process in which one or more substances are changed into others | data: প্রতিক্রিয়া; বিক্রিয়া

@@ -1,0 +1,246 @@
+{
+ "id": "subject-verb-agreement",
+ "title": "Subject-Verb Agreement",
+ "title_bn": "সাবজেক্ট-ভার্ব এগ্রিমেন্ট",
+ "intro_bn": "Subject-এর সংখ্যা ও person অনুযায়ী verb বসানোই agreement। আসল subject চিনতে পারলে ভুল কমে।",
+ "sections": [
+  {
+   "h": "মূল নিয়ম ও each/every/either/neither",
+   "bn": "Subject singular হলে singular verb, plural হলে plural verb।",
+   "points": [
+    "Each, every, either, neither + singular noun → singular verb: Each boy has a pen।",
+    "Everyone, everybody, someone, nobody, anything ইত্যাদি → singular verb।",
+    "Either of / Neither of / Each of + plural noun → singular verb: Neither of the boys is present।",
+    "Many a + singular noun → singular verb: Many a student has failed।"
+   ],
+   "examples": [
+    [
+     "Every student has a book.",
+     "every + singular"
+    ],
+    [
+     "Each of the girls is clever.",
+     "each of + singular verb"
+    ],
+    [
+     "Neither of them was late.",
+     "neither of + singular"
+    ]
+   ]
+  },
+  {
+   "h": "Collective noun, news, mathematics",
+   "bn": "",
+   "points": [
+    "Collective noun (team, class, committee) একক হিসেবে কাজ করলে singular, আলাদা সদস্য হিসেবে হলে plural verb।",
+    "News, mathematics, physics, economics, politics, measles → singular verb।",
+    "Police, cattle, people → সবসময় plural verb: The police are coming।",
+    "Scissors, trousers, spectacles, jeans → plural verb।"
+   ],
+   "examples": [
+    [
+     "The committee has made its decision.",
+     "একক হিসেবে"
+    ],
+    [
+     "Mathematics is a difficult subject.",
+     "subject name singular"
+    ],
+    [
+     "The police have arrested the thief.",
+     "police plural"
+    ]
+   ]
+  },
+  {
+   "h": "A number of / The number of, Along with",
+   "bn": "",
+   "points": [
+    "A number of + plural noun → plural verb: A number of students are absent।",
+    "The number of + plural noun → singular verb: The number of students is large।",
+    "Subject-এর পরে along with, together with, as well as, with, besides বসলে verb প্রথম subject-এর অনুযায়ী হয়।",
+    "A pair of / a team of / a bunch of: head noun-এর অনুযায়ী (a pair of shoes is on the floor)।"
+   ],
+   "examples": [
+    [
+     "The teacher, along with his students, is coming.",
+     "প্রথম subject singular"
+    ],
+    [
+     "The boys, together with their father, are here.",
+     "প্রথম subject plural"
+    ],
+    [
+     "The number of cars is increasing.",
+     "the number of → singular"
+    ]
+   ]
+  },
+  {
+   "h": "Either…or, Neither…nor, Not only…but also",
+   "bn": "",
+   "points": [
+    "Either…or / Neither…nor / Not only…but also-এ verb পরের subject-এর (কাছের) অনুযায়ী হয়।",
+    "Both…and → সবসময় plural verb।",
+    "And দিয়ে জোড়া দুই subject → plural verb: Rina and Mita are friends।",
+    "তবে একই ব্যক্তি/বস্তু বোঝালে singular: Bread and butter is my breakfast।"
+   ],
+   "examples": [
+    [
+     "Neither Rahim nor his brothers are present.",
+     "কাছের subject plural"
+    ],
+    [
+     "Either you or he is wrong.",
+     "কাছের subject he"
+    ],
+    [
+     "Both Karim and Salma are students.",
+     "both…and plural"
+    ]
+   ]
+  },
+  {
+   "h": "There is/are ও Quantity",
+   "bn": "",
+   "points": [
+    "There is + singular/uncountable noun; There are + plural noun।",
+    "Compound subject থাকলে প্রথম noun-এর অনুযায়ী: There is a pen and two books on the table।",
+    "Distance, money, time, weight একক পরিমাণ হিসেবে → singular verb: Ten kilometres is a long way।",
+    "A lot of / Plenty of / Lots of: পরের noun-এর অনুযায়ী verb হয়।",
+    "The + adjective (the poor, the rich) → plural verb।"
+   ],
+   "examples": [
+    [
+     "There are many books on the shelf.",
+     "plural"
+    ],
+    [
+     "Fifty taka is enough for me.",
+     "money একক"
+    ],
+    [
+     "The rich are not always happy.",
+     "the + adjective → plural"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "Subject আর verb-এর মাঝের অংশ (of the boys, along with …) বাদ দিয়ে আসল subject খোঁজো।",
+  "Neither/Either-এর পরে of থাকলেও verb সাধারণত singular।",
+  "Either…or ও neither…nor-এ verb কাছের subject-কে অনুসরণ করে।"
+ ],
+ "practice": [
+  {
+   "q": "Each of the boys ____ a bag.",
+   "options": [
+    "were having",
+    "have",
+    "has",
+    "are having"
+   ],
+   "answer": 2,
+   "why_bn": "each of-এর পরে singular verb।"
+  },
+  {
+   "q": "Mathematics ____ my favourite subject.",
+   "options": [
+    "were",
+    "is",
+    "have",
+    "are"
+   ],
+   "answer": 1,
+   "why_bn": "Mathematics singular।"
+  },
+  {
+   "q": "A number of students ____ absent today.",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "has been"
+   ],
+   "answer": 1,
+   "why_bn": "a number of + plural verb।"
+  },
+  {
+   "q": "The number of students ____ increasing.",
+   "options": [
+    "is",
+    "were",
+    "have been",
+    "are"
+   ],
+   "answer": 0,
+   "why_bn": "the number of + singular verb।"
+  },
+  {
+   "q": "The teacher, along with his students, ____ here.",
+   "options": [
+    "were",
+    "are",
+    "have",
+    "is"
+   ],
+   "answer": 3,
+   "why_bn": "প্রথম subject The teacher singular।"
+  },
+  {
+   "q": "Neither the manager nor the clerks ____ present.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "has been"
+   ],
+   "answer": 0,
+   "why_bn": "কাছের subject clerks plural।"
+  },
+  {
+   "q": "There ____ many flowers in the garden.",
+   "options": [
+    "was",
+    "has",
+    "is",
+    "are"
+   ],
+   "answer": 3,
+   "why_bn": "flowers plural, তাই There are।"
+  },
+  {
+   "q": "Every boy in the class ____ a book.",
+   "options": [
+    "has",
+    "were having",
+    "have",
+    "are having"
+   ],
+   "answer": 0,
+   "why_bn": "every + singular, তাই has।"
+  },
+  {
+   "q": "The police ____ searching for the thief.",
+   "options": [
+    "was",
+    "is",
+    "are",
+    "has been"
+   ],
+   "answer": 2,
+   "why_bn": "police সবসময় plural।"
+  },
+  {
+   "q": "Ten kilometres ____ a long distance.",
+   "options": [
+    "are",
+    "were",
+    "have been",
+    "is"
+   ],
+   "answer": 3,
+   "why_bn": "দূরত্ব একক পরিমাণ হিসেবে singular।"
+  }
+ ]
+}

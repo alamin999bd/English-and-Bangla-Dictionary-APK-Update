@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>English &amp; Bangla Dictionary</title>
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="app.css"></head>
+<body>
+<div id="splash"><img src="logo.svg" alt=""><b>English &amp; Bangla Dictionary</b><span id="splashNet">Connecting…</span></div>
+<header id="bar">
+ <button class="ib" id="bMenu" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+ <h1 id="title">Home</h1>
+ <span id="netStatus" class="net-status offline" role="status" aria-live="polite">Offline</span>
+ <nav>
+  <button class="cb" data-go="home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg></button>
+  <button class="cb" data-go="bookmarks" aria-label="Bookmark"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+  <button class="cb" data-go="history" aria-label="History"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></button>
+  <button class="cb" data-go="games" aria-label="Games"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5M16 11h.01M18.5 14h.01"/></svg></button>
+  <button class="cb" id="bMore" aria-label="More"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="12" cy="19" r="1.5"/></svg></button>
+ </nav>
+</header>
+<div id="searchWrap">
+ <div id="sbox">
+  <button id="mode" title="Language">E→B</button>
+  <input id="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'EN' text here." enterkeyhint="search">
+  <button class="ib sm" id="clr" aria-label="Clear" hidden><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="ib sm" id="mic" aria-label="Voice"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
+  <button class="ib sm" id="cam" aria-label="OCR"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></button>
+ </div>
+ <div id="sugg" hidden></div>
+</div>
+<div id="tools">
+ <button id="tBack" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+ <button id="tFwd" aria-label="Forward"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+ <button id="tSearch" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg></button>
+ <button id="tSpeak" aria-label="Speak"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16 8a5 5 0 010 8M18.5 5.5a9 9 0 010 13"/></svg></button>
+ <button id="tBm" aria-label="Add bookmark"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4zM12 7v6M9 10h6"/></svg></button>
+ <button id="tClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<main id="main"></main>
+<div id="scrim" hidden></div>
+<aside id="drawer" aria-hidden="true"></aside>
+<div id="menu" hidden></div>
+<div id="toast" hidden></div>
+<div id="modal" hidden></div>
+<input type="file" id="fileOcr" accept="image/*" hidden>
+<input type="file" id="fileRestore" accept=".json,application/json" hidden>
+<script src="app.js"></script>
+</body></html>

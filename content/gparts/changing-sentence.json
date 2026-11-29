@@ -1,0 +1,311 @@
+{
+ "id": "changing-sentence",
+ "title": "Changing Sentences",
+ "title_bn": "বাক্য রূপান্তর (Changing Sentences)",
+ "intro_bn": "একই অর্থ ভিন্ন গঠনে প্রকাশ করাকে বাক্য রূপান্তর বলে। Voice, Narration, Degree ও Sentence structure পরীক্ষায় নিয়মিত আসে।",
+ "sections": [
+  {
+   "h": "Voice: Active to Passive",
+   "bn": "Transitive verb-এর object passive-এর subject হয়; verb হয় be + V3; কর্তার আগে by বসে।",
+   "points": [
+    "Active: Subject + Verb + Object → Passive: Object + be + V3 + by + Subject।",
+    "Simple Present: am/is/are + V3 — He writes a letter → A letter is written by him।",
+    "Present Continuous: am/is/are being + V3; Present Perfect: has/have been + V3।",
+    "Simple Past: was/were + V3; Past Continuous: was/were being + V3; Past Perfect: had been + V3।",
+    "Simple Future: will/shall be + V3; Future Perfect: will/shall have been + V3; Modal: can/may/must be + V3।",
+    "Pronoun পরিবর্তন: I → me, he → him, we → us, they → them; Intransitive verb-এর passive হয় না।"
+   ],
+   "examples": [
+    [
+     "She writes a letter. → A letter is written by her.",
+     "সে চিঠি লেখে।"
+    ],
+    [
+     "They are playing football. → Football is being played by them.",
+     "তারা ফুটবল খেলছে।"
+    ],
+    [
+     "He has completed the work. → The work has been completed by him.",
+     "সে কাজ শেষ করেছে।"
+    ],
+    [
+     "Who wrote the letter? → By whom was the letter written?",
+     "কে চিঠি লিখেছে?"
+    ],
+    [
+     "Open the door. → Let the door be opened.",
+     "দরজা খোলো।"
+    ]
+   ]
+  },
+  {
+   "h": "Narration: Direct to Indirect (Statement)",
+   "bn": "Reporting speech ও reported speech দুই অংশ; inverted commas বাদ যায়।",
+   "points": [
+    "Reporting verb: said → said (বা told); said to → told: He said to me, 'I am happy.' → He told me that he was happy।",
+    "Conjunction that বসে; inverted comma উঠে যায়।",
+    "Tense পিছিয়ে যায় (reporting verb past হলে): am/is/are → was/were; Present simple → Past simple।",
+    "Present continuous → Past continuous; Present perfect/Simple past → Past perfect।",
+    "will → would; can → could; may → might; shall → would।",
+    "Universal truth ও habitual fact-এর tense বদলায় না: He said, 'The sun rises in the east.' → He said that the sun rises in the east।"
+   ],
+   "examples": [
+    [
+     "He said, \"I am busy.\" → He said that he was busy.",
+     "সে বলল সে ব্যস্ত।"
+    ],
+    [
+     "She said, \"I shall go tomorrow.\" → She said that she would go the next day.",
+     "সে বলল সে আগামীকাল যাবে।"
+    ],
+    [
+     "They said, \"We have finished.\" → They said that they had finished.",
+     "তারা বলল তারা শেষ করেছে।"
+    ]
+   ]
+  },
+  {
+   "h": "Pronoun, Time and Place Changes",
+   "bn": "",
+   "points": [
+    "১ম পুরুষ (I, we) → reporting verb-এর subject অনুযায়ী বদলায়।",
+    "২য় পুরুষ (you) → reporting verb-এর object অনুযায়ী বদলায়।",
+    "৩য় পুরুষ (he, she, they) সাধারণত বদলায় না।",
+    "now → then; today → that day; tomorrow → the next day; yesterday → the previous day।",
+    "here → there; this → that; these → those; ago → before; last week → the previous week; next week → the following week।",
+    "come → go (দূরত্ব অনুযায়ী); Thank you → he thanked me।"
+   ],
+   "examples": [
+    [
+     "He said to me, \"You are late today.\" → He told me that I was late that day.",
+     "সে আমাকে বলল আমি আজ দেরি করেছি।"
+    ],
+    [
+     "She said, \"I will come here tomorrow.\" → She said that she would go there the next day.",
+     "সে বলল সে আগামীকাল সেখানে যাবে।"
+    ]
+   ]
+  },
+  {
+   "h": "Narration: Question, Command, Exclamation",
+   "bn": "",
+   "points": [
+    "Yes/No question: said to → asked; if/whether বসে; word order স্বাভাবিক: He said to me, 'Are you ill?' → He asked me if I was ill।",
+    "Wh-question: question word-ই joining word: She said to him, 'Where do you live?' → She asked him where he lived।",
+    "Reported question-এ প্রশ্নচিহ্ন ও do/does/did বাদ যায়।",
+    "Command/request: ordered/told/requested/advised + object + to-infinitive: He said to me, 'Go home.' → He ordered me to go home।",
+    "Negative command: Don't → not to / forbade: He said, 'Don't run.' → He told me not to run।",
+    "Exclamation: exclaimed with joy/sorrow that বা wished: He said, 'Alas! I am ruined.' → He exclaimed with sorrow that he was ruined।"
+   ],
+   "examples": [
+    [
+     "He said to me, \"What is your name?\" → He asked me what my name was.",
+     "সে আমার নাম জিজ্ঞাসা করল।"
+    ],
+    [
+     "The teacher said to us, \"Do your homework.\" → The teacher ordered us to do our homework.",
+     "শিক্ষক আমাদের হোমওয়ার্ক করতে বললেন।"
+    ],
+    [
+     "She said, \"Hurrah! I have won.\" → She exclaimed with joy that she had won.",
+     "সে আনন্দে বলে উঠল সে জিতেছে।"
+    ]
+   ]
+  },
+  {
+   "h": "Degree of Comparison",
+   "bn": "একই অর্থ তিন degree-তে প্রকাশ করা যায়।",
+   "points": [
+    "Superlative → Comparative: Dhaka is the largest city in Bangladesh → Dhaka is larger than any other city in Bangladesh।",
+    "Superlative → Positive: No other city in Bangladesh is as large as Dhaka।",
+    "Comparative → Positive: Rina is taller than Sumi → Sumi is not as tall as Rina।",
+    "Comparative → Superlative: Karim is wiser than any other boy → Karim is the wisest boy।",
+    "Superlative → Positive (বিকল্প): Very few boys in the class are as tall as he।",
+    "Comparative-এ any other + singular noun বসে; positive-এ no other + singular noun।"
+   ],
+   "examples": [
+    [
+     "He is the tallest boy in the class. → He is taller than any other boy in the class.",
+     "সে ক্লাসের সবচেয়ে লম্বা ছেলে।"
+    ],
+    [
+     "Gold is more precious than iron. → Iron is not as precious as gold.",
+     "সোনা লোহার চেয়ে মূল্যবান।"
+    ],
+    [
+     "Mount Everest is the highest peak. → No other peak is as high as Mount Everest.",
+     "এভারেস্ট সর্বোচ্চ শৃঙ্গ।"
+    ]
+   ]
+  },
+  {
+   "h": "Sentence Types and Structure",
+   "bn": "",
+   "points": [
+    "Assertive (বিবৃতি), Interrogative (প্রশ্ন), Imperative (আদেশ), Optative (প্রার্থনা), Exclamatory (বিস্ময়)।",
+    "Affirmative ↔ Negative: He is rich → He is not poor; Everybody likes honey → Nobody dislikes honey।",
+    "Simple sentence: একটি finite verb; Compound: দুই স্বাধীন clause (and, but, or, so); Complex: একটি main ও এক বা একাধিক subordinate clause।",
+    "Complex → Simple: Though he is poor, he is honest → In spite of being poor, he is honest।",
+    "Complex → Compound: Though he is poor, he is honest → He is poor but he is honest।",
+    "Exclamatory → Assertive: What a beautiful flower it is! → It is a very beautiful flower।"
+   ],
+   "examples": [
+    [
+     "He works hard and he succeeds. (compound)",
+     "সে পরিশ্রম করে এবং সফল হয়।"
+    ],
+    [
+     "Because it rained, we stayed at home. (complex)",
+     "বৃষ্টি হয়েছিল বলে আমরা বাড়িতে থাকলাম।"
+    ],
+    [
+     "Being tired, he went to bed. (simple)",
+     "ক্লান্ত হয়ে সে ঘুমাতে গেল।"
+    ]
+   ]
+  },
+  {
+   "h": "too…to, so…that, not only…but also",
+   "bn": "",
+   "points": [
+    "too … to = so … that + cannot/could not: He is too weak to walk → He is so weak that he cannot walk।",
+    "too … to-তে negative অর্থ থাকে, অথচ verb positive থাকে।",
+    "so … that-এর পর negative হলে সাধারণত cannot/could not বসে; subject আলাদা হলে সেটিও বসাতে হয়।",
+    "Not only … but also = both … and: She is not only clever but also kind → She is both clever and kind।",
+    "as well as (শেষে) = not only … but also: He is a poet as well as a singer।",
+    "too … to-এর পরে for + object থাকলে that-clause-এ সেই object subject হয়: The tea is too hot for me to drink → The tea is so hot that I cannot drink it।"
+   ],
+   "examples": [
+    [
+     "The boy is too weak to walk. → The boy is so weak that he cannot walk.",
+     "ছেলেটি এত দুর্বল যে হাঁটতে পারে না।"
+    ],
+    [
+     "She is not only intelligent but also hardworking. → She is both intelligent and hardworking.",
+     "সে বুদ্ধিমান এবং পরিশ্রমীও।"
+    ],
+    [
+     "He was so tired that he could not work. → He was too tired to work.",
+     "সে এত ক্লান্ত ছিল যে কাজ করতে পারল না।"
+    ]
+   ]
+  }
+ ],
+ "tips_bn": [
+  "Passive-এ সবসময় verb-এর tense ঠিক রাখো: tense একই থাকে, শুধু structure বদলায়।",
+  "Indirect speech-এ প্রশ্নের word order স্বাভাবিক (subject + verb) হবে, প্রশ্নচিহ্ন থাকবে না।",
+  "too…to এবং so…that একই অর্থ; সঠিক negative modal (cannot/could not) ব্যবহার করতে ভুলো না।"
+ ],
+ "practice": [
+  {
+   "q": "Change the voice: She writes a letter.",
+   "options": [
+    "A letter is written by her.",
+    "A letter was written by her.",
+    "A letter is being written by her.",
+    "A letter has been written by her."
+   ],
+   "answer": 0,
+   "why_bn": "Simple present passive: is + V3।"
+  },
+  {
+   "q": "Change the voice: They are playing football.",
+   "options": [
+    "Football is played by them.",
+    "Football was being played by them.",
+    "Football is being played by them.",
+    "Football has been played by them."
+   ],
+   "answer": 2,
+   "why_bn": "Present continuous passive: is/are being + V3।"
+  },
+  {
+   "q": "Change the voice: He has completed the work.",
+   "options": [
+    "The work was completed by him.",
+    "The work is completed by him.",
+    "The work had been completed by him.",
+    "The work has been completed by him."
+   ],
+   "answer": 3,
+   "why_bn": "Present perfect passive: has been + V3।"
+  },
+  {
+   "q": "Change the narration: Karim said to me, \"I am busy now.\"",
+   "options": [
+    "Karim told me that he was busy then.",
+    "Karim told me that I was busy now.",
+    "Karim told me that he is busy then.",
+    "Karim told me he had been busy then."
+   ],
+   "answer": 0,
+   "why_bn": "I → he, am → was, now → then।"
+  },
+  {
+   "q": "Change the narration: She said, \"I shall go tomorrow.\"",
+   "options": [
+    "She said that she will go tomorrow.",
+    "She said that she would go the next day.",
+    "She said that I would go the next day.",
+    "She said that she shall go the next day."
+   ],
+   "answer": 1,
+   "why_bn": "shall → would, tomorrow → the next day।"
+  },
+  {
+   "q": "Change the narration: He said to me, \"Where do you live?\"",
+   "options": [
+    "He asked me where did I live.",
+    "He told me where I lived.",
+    "He asked me where I lived.",
+    "He asked me if where I lived."
+   ],
+   "answer": 2,
+   "why_bn": "Wh-question: asked + question word + স্বাভাবিক word order।"
+  },
+  {
+   "q": "Positive degree of: Dhaka is the largest city in Bangladesh.",
+   "options": [
+    "Dhaka is larger than any city in Bangladesh.",
+    "No other city in Bangladesh is as large as Dhaka.",
+    "Dhaka is as large as other cities.",
+    "No other city is larger than Dhaka is not."
+   ],
+   "answer": 1,
+   "why_bn": "Superlative → Positive: No other ... as ... as।"
+  },
+  {
+   "q": "Change: The boy is too weak to walk.",
+   "options": [
+    "The boy is so weak that he cannot walk.",
+    "The boy is so weak that he can walk.",
+    "The boy is very weak that he cannot walk.",
+    "The boy is weak enough to walk."
+   ],
+   "answer": 0,
+   "why_bn": "too … to = so … that + cannot।"
+  },
+  {
+   "q": "Change: She is not only intelligent but also hardworking.",
+   "options": [
+    "She is neither intelligent nor hardworking.",
+    "She is both intelligent or hardworking.",
+    "She is intelligent but not hardworking.",
+    "She is both intelligent and hardworking."
+   ],
+   "answer": 3,
+   "why_bn": "not only … but also = both … and।"
+  },
+  {
+   "q": "Simple form of: Though he is poor, he is honest.",
+   "options": [
+    "In spite of he is poor, he is honest.",
+    "In spite of being poor, he is honest.",
+    "Despite he is poor, he is honest.",
+    "Though being poor, he is honest."
+   ],
+   "answer": 1,
+   "why_bn": "In spite of-এর পর noun/gerund বসে।"
+  }
+ ]
+}
