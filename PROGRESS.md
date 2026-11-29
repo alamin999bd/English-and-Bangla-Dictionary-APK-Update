@@ -73,3 +73,10 @@
 - Re-extracted the uploaded source and re-ran `node --check www/app.js` (passed) and validation of all 88 top-level runtime JSON assets (passed).
 - Android build remains blocked: this environment has no Android SDK platform jar, `aapt`, `dalvik-exchange`, `dx`, `d8`, `zipalign`, or `apksigner`. The Java compiler cannot resolve Android framework imports without `android.jar`.
 - No APK has been compiled, signed, signature-verified, or installed. Continue static review and arrange a secure Android build environment with the original private signing keystore kept outside the public repository.
+
+
+## API Key settings refinement — 2026-11-29
+- Confirmed the existing app already has a `Settings → API Key & PIN Settings` entry and stores the user's Gemini key through the Android secure-storage bridge; it does not contain a bundled developer key.
+- Updated the first-time setup so creating the six-digit PIN and Recovery Password no longer requires pasting an API key immediately. After setup, the API Security manager opens so the user can add their own key there, or return to Settings and add it later.
+- Existing behavior remains: the key is encrypted at rest with Android Keystore AES-GCM; PIN is required before viewing, replacing or removing the key; the search flow asks for PIN before using the key.
+- Re-ran `node --check www/app.js`: passed. This is a local working-copy change only; the complete source tree has not yet been pushed to GitHub, and APK build/signing remains pending due to missing Android SDK/build tools.
