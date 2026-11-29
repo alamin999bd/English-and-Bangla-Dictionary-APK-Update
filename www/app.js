@@ -49,20 +49,27 @@ checkNetwork();networkTimer=setInterval(checkNetwork,25000);
 function apiState(){
  try{return A&&A.getApiSecurityState?JSON.parse(A.getApiSecurityState()):null}catch(e){return null}
 }
+async function pasteApiKey(targetId){
+ const field=$(targetId);if(!field)return;
+ let value='';
+ try{if(A&&A.getClipboardText)value=A.getClipboardText()||''}catch(e){}
+ if(!value&&navigator.clipboard&&navigator.clipboard.readText){try{value=await navigator.clipboard.readText()}catch(e){}}
+ if(!value){field.focus();return toast('Clipboard থেকে Key পাওয়া যায়নি। ইনপুটে চেপে ধরে Paste করুন।')}
+ field.value=String(value).trim();toast('Clipboard থেকে API Key বসানো হয়েছে');
+}
 function apiPinReady(){const s=apiState();return !!(s&&s.hasPin&&s.hasKey)}
 function apiSecurityPage(){
  const s=apiState();
  if(!A||!A.getApiSecurityState){modal('<h2>Gemini API Security</h2><p class="mut">এই নিরাপদ Key Storage শুধুমাত্র Android APK-তে কাজ করে।</p><button class="btn" data-close="1">Close</button>');return}
  if(!s||!s.hasPin){
-  modal(`<h2>Gemini API Security</h2><p class="mut">একটি ৬ সংখ্যার PIN এবং আলাদা Recovery Password তৈরি করুন। PIN ভুলে গেলে Recovery Password দিয়ে নতুন PIN সেট করা যাবে।</p><label>নতুন ৬ সংখ্যার PIN</label><input class="f" id="pinNew" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"><label>PIN নিশ্চিত করুন</label><input class="f" id="pinConfirm" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"><label>Recovery Password (কমপক্ষে ৮ অক্ষর)</label><input class="f" id="recoveryNew" type="password" minlength="8" autocomplete="new-password"><label>Recovery Password নিশ্চিত করুন</label><input class="f" id="recoveryConfirm" type="password" minlength="8" autocomplete="new-password"><label>Gemini API Key</label><input class="f" id="gemKey" type="password" autocomplete="off" placeholder="Paste API Key"><button class="btn" id="createPinSave" style="width:100%;margin-top:10px">Save Securely</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
+  modal(`<h2>Gemini API Security</h2><p class="mut">প্রথমে একটি ৬ সংখ্যার PIN এবং আলাদা Recovery Password তৈরি করুন। Gemini API Key এখনই দেওয়া বাধ্যতামূলক নয়; পরে Settings থেকে যোগ করতে পারবেন।</p><label>নতুন ৬ সংখ্যার PIN</label><input class="f" id="pinNew" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"><label>PIN নিশ্চিত করুন</label><input class="f" id="pinConfirm" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"><label>Recovery Password (কমপক্ষে ৮ অক্ষর)</label><input class="f" id="recoveryNew" type="password" minlength="8" autocomplete="new-password"><label>Recovery Password নিশ্চিত করুন</label><input class="f" id="recoveryConfirm" type="password" minlength="8" autocomplete="new-password"><button class="btn" id="createPinSave" style="width:100%;margin-top:10px">Save PIN & Recovery Password</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
   $('#createPinSave').onclick=()=>{
-   const p=$('#pinNew').value.trim(),c=$('#pinConfirm').value.trim(),rp=$('#recoveryNew').value,rpc=$('#recoveryConfirm').value,k=$('#gemKey').value.trim();
+   const p=$('#pinNew').value.trim(),c=$('#pinConfirm').value.trim(),rp=$('#recoveryNew').value,rpc=$('#recoveryConfirm').value;
    if(!/^\d{6}$/.test(p))return toast('৬ সংখ্যার PIN দিন');
    if(p!==c)return toast('দুইটি PIN মেলেনি');
    if(rp.length<8||rp.length>128)return toast('Recovery Password কমপক্ষে ৮ অক্ষরের দিন');
    if(rp!==rpc)return toast('দুইটি Recovery Password মেলেনি');
-   if(!k)return toast('Gemini API Key দিন');
-   try{if(!A.createApiPin(p,rp))return toast('PIN ও Recovery Password তৈরি করা যায়নি');if(!A.setGeminiApiKey(p,k))return toast('PIN তৈরি হয়েছে, কিন্তু API Key সংরক্ষণ হয়নি। আবার Settings খুলে Key যোগ করুন।');$('#modal').hidden=true;toast('PIN, Recovery Password ও API Key নিরাপদে সংরক্ষিত হয়েছে');PAGES.settings()}catch(e){toast('Secure storage error')}
+   try{if(!A.createApiPin(p,rp))return toast('PIN ও Recovery Password তৈরি করা যায়নি');$('#modal').hidden=true;toast('PIN ও Recovery Password নিরাপদে সংরক্ষিত হয়েছে। API Key পরে Settings থেকে যোগ করুন।');PAGES.settings()}catch(e){toast('Secure storage error')}
   };
   return;
  }
@@ -76,7 +83,8 @@ function apiSecurityPage(){
 }
 function apiManageModal(pin){
  const s=apiState()||{};
- modal(`<h2>Gemini API Security</h2><p class="mut">${s.hasKey?'API Key সংরক্ষিত আছে':'এখনো API Key যোগ করা হয়নি'}। Key দেখতে আবার PIN যাচাই করতে হবে।</p>${s.hasKey?'<button class="btn g" id="gemKeyView" style="width:100%;margin-bottom:8px">View API Key (PIN required)</button>':''}<label>নতুন বা পরিবর্তিত Gemini API Key</label><input class="f" id="gemKeyUpdate" type="password" autocomplete="off" placeholder="Paste API Key"><button class="btn" id="gemKeySave" style="width:100%;margin-top:8px">Save API Key</button><button class="btn g" id="pinChangeOpen" style="width:100%;margin-top:6px">Change 6-digit PIN</button><button class="btn g" id="pinResetOpen" style="width:100%;margin-top:6px">Reset PIN (Recovery Password)</button>${s.hasKey?'<button class="btn g" id="gemKeyRemove" style="width:100%;margin-top:6px">Remove API Key</button>':''}<button class="btn g" data-close="1" style="width:100%;margin-top:6px">Close</button>`);
+ modal(`<h2>Gemini API Security</h2><p class="mut">${s.hasKey?'API Key সংরক্ষিত আছে':'এখনো API Key যোগ করা হয়নি'}। Key দেখতে আবার PIN যাচাই করতে হবে।</p>${s.hasKey?'<button class="btn g" id="gemKeyView" style="width:100%;margin-bottom:8px">View API Key (PIN required)</button>':''}<label>নতুন বা পরিবর্তিত Gemini API Key</label><input class="f" id="gemKeyUpdate" type="password" autocomplete="off" placeholder="Paste API Key"><button class="btn g" id="gemKeyPaste" style="width:100%;margin-top:6px">Paste from Clipboard</button><button class="btn" id="gemKeySave" style="width:100%;margin-top:8px">Save API Key</button><button class="btn g" id="pinChangeOpen" style="width:100%;margin-top:6px">Change 6-digit PIN</button><button class="btn g" id="pinResetOpen" style="width:100%;margin-top:6px">Reset PIN (Recovery Password)</button>${s.hasKey?'<button class="btn g" id="gemKeyRemove" style="width:100%;margin-top:6px">Remove API Key</button>':''}<button class="btn g" data-close="1" style="width:100%;margin-top:6px">Close</button>`);
+ $('#gemKeyPaste').onclick=()=>pasteApiKey('#gemKeyUpdate');
  $('#gemKeySave').onclick=()=>{const k=$('#gemKeyUpdate').value.trim();if(!k)return toast('নতুন API Key দিন');if(!A.setGeminiApiKey(pin,k))return toast('Key সংরক্ষণ হয়নি');$('#modal').hidden=true;toast('API Key নিরাপদে সংরক্ষণ হয়েছে');PAGES.settings()};
  const vw=$('#gemKeyView');if(vw)vw.onclick=viewApiKeyModal;
  const pc=$('#pinChangeOpen');if(pc)pc.onclick=()=>changeApiPinModal(pin);
