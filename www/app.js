@@ -112,7 +112,7 @@ function viewApiKeyModal(pin){
 }
 function renderGeminiResult(q,d){
  const en=d.english_word||q,bn=(d.bangla_meanings||[]),mean=(isBn(q)?bn:d.bangla_meanings||[]);
- let h=`<div class="card"><div class="row"><h2 class="word">${esc(en)}</h2>${sp(en)}<span class="badge w">AI-generated · যাচাই করুন</span></div><div class="row" style="margin:6px 0">${d.ipa?`<span class="ipa">/${esc(d.ipa)}/</span>`:''}${d.bangla_pronunciation?`<span class="chip">${esc(d.bangla_pronunciation)}</span>`:''}</div><h3>বাংলা অর্থ</h3>${bn.map(x=>`<div class="mean">• ${esc(x)}</div>`).join('')||'<div class="mut">অর্থ পাওয়া যায়নি</div>'}<h3>English meaning</h3>${(d.english_meanings||[]).map(x=>`<div class="mean">• ${esc(x)}</div>`).join('')||'<div class="mut">Meaning not available</div>'}</div>`;
+ let h=`<div class="card"><div class="row"><h2 class="word">${esc(en)}</h2>${sp(en)}<span class="badge w">${d.source==='MyMemory'?'MyMemory · মেশিন অনুবাদ':'Gemini AI · যাচাই করুন'}</span></div><div class="row" style="margin:6px 0">${d.ipa?`<span class="ipa">/${esc(d.ipa)}/</span>`:''}${d.bangla_pronunciation?`<span class="chip">${esc(d.bangla_pronunciation)}</span>`:''}</div><h3>বাংলা অর্থ</h3>${bn.map(x=>`<div class="mean">• ${esc(x)}</div>`).join('')||'<div class="mut">অর্থ পাওয়া যায়নি</div>'}<h3>English meaning</h3>${(d.english_meanings||[]).map(x=>`<div class="mean">• ${esc(x)}</div>`).join('')||'<div class="mut">Meaning not available</div>'}</div>`;
  if(d.examples&&d.examples.length)h+=`<div class="card"><h3>Examples · উদাহরণ</h3>${d.examples.slice(0,3).map(x=>`<div class="ex">${esc(x)}</div>`).join('')}</div>`;
  h+='<p class="mut small">AI-এর তৈরি তথ্য ভুল হতে পারে। গুরুত্বপূর্ণ ক্ষেত্রে নির্ভরযোগ্য অভিধান দিয়ে যাচাই করুন।</p>';
  show(en,h);curWord=en;
