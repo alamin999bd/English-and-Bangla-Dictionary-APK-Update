@@ -1,0 +1,8 @@
+# Private signing material and generated outputs
+ebd.keystore
+*.jks
+*.keystore
+*.apk
+/build/
+/tmp/
+*.log
