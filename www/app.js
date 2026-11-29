@@ -85,7 +85,7 @@ function apiSecurityPage(){
 }
 function apiManageModal(pin){
  const s=apiState()||{};
- modal(`<h2>Gemini AI Security</h2><p class="mut">আপনার Gemini API Key Android Keystore দিয়ে encrypt করা থাকে এবং APK-তে রাখা হয় না।</p><div class="security-status"><div>PIN protection: <b>${s.hasPin?'enabled':'disabled'}</b></div><div>Gemini API key: <b>${s.hasKey?'saved (hidden)':'not set'}</b></div></div><button class="btn" id="gemKeyUpdateOpen" style="width:100%;margin:12px 0 8px">Update API Key</button><button class="btn outline" id="gemKeyView" style="width:100%">View API Key</button><button class="btn outline" id="pinChangeOpen" style="width:100%">Change PIN</button><button class="btn outline" id="pinResetOpen" style="width:100%">Reset PIN &amp; Key</button>${s.hasKey?'<button class="btn outline" id="gemKeyRemove" style="width:100%">Remove API Key</button>':''}<button class="btn g" data-close="1" style="width:100%;margin-top:8px">Close</button>`);
+ modal(`<h2>Gemini AI Security</h2><p class="mut">আপনার Gemini API Key Android Keystore দিয়ে encrypt করা থাকে এবং APK-তে রাখা হয় না। PIN শুধু Key দেখা/পরিবর্তনের জন্য; সার্চের সময় সংরক্ষিত Key অ্যাপ নিজে ব্যবহার করবে, তাই সার্চে PIN লাগবে না।</p><div class="security-status"><div>PIN protection: <b>${s.hasPin?'enabled':'disabled'}</b></div><div>Gemini API key: <b>${s.hasKey?'saved (hidden)':'not set'}</b></div></div><button class="btn" id="gemKeyUpdateOpen" style="width:100%;margin:12px 0 8px">Update API Key</button><button class="btn outline" id="gemKeyView" style="width:100%">View API Key</button><button class="btn outline" id="pinChangeOpen" style="width:100%">Change PIN</button><button class="btn outline" id="pinResetOpen" style="width:100%">Reset PIN &amp; Key</button>${s.hasKey?'<button class="btn outline" id="gemKeyRemove" style="width:100%">Remove API Key</button>':''}<button class="btn g" data-close="1" style="width:100%;margin-top:8px">Close</button>`);
  $('#gemKeyUpdateOpen').onclick=()=>updateApiKeyModal(pin);
  $('#gemKeyView').onclick=()=>viewApiKeyModal(pin);
  $('#pinChangeOpen').onclick=()=>changeApiPinModal(pin);
@@ -138,12 +138,12 @@ Return only JSON matching the supplied schema.`;
   confidence:{type:"STRING",enum:["high","medium","low"]},
   note:{type:"STRING"}
  },required:["english_word","english_meanings","bangla_meanings","ipa","bangla_pronunciation","examples","confidence","note"],propertyOrdering:["english_word","english_meanings","bangla_meanings","ipa","bangla_pronunciation","examples","confidence","note"]};
- const models=['gemini-3.8-flash','gemini-3.6-flash','gemini-3.5-flash','gemini-3.5-flash-lite'];
+ const models=['gemini-3.8-flash','gemini-3.6-flash','gemini-3.5-flash-lite'];
  let last=null;
  for(const model of models){
-  for(let attempt=0;attempt<2;attempt++){
+  for(let attempt=0;attempt<1;attempt++){
    const controller=window.AbortController?new AbortController():null;
-   const timer=controller?setTimeout(()=>controller.abort(),30000):null;
+   const timer=controller?setTimeout(()=>controller.abort(),20000):null;
    try{
     const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},signal:controller?controller.signal:undefined,body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{temperature:0.15,maxOutputTokens:1600,responseMimeType:'application/json',responseSchema:schema,thinkingConfig:{thinkingLevel:'LOW'}}})});
     if(!response.ok){const er=await response.json().catch(()=>({}));const msg=er.error&&er.error.message||('HTTP '+response.status);const err=new Error(msg);err.status=response.status;throw err}
@@ -161,7 +161,7 @@ Return only JSON matching the supplied schema.`;
     last=e;
     const transient=e.name==='AbortError'||e.status===408||e.status===429||e.status===500||e.status===502||e.status===503||e.status===504||/high demand|busy|overload|resource exhausted|temporarily unavailable|timeout|timed out/i.test(String(e.message||''));
     if(!transient)break;
-    if(attempt===0)await new Promise(r=>setTimeout(r,1200));
+    if(attempt===0)await new Promise(r=>setTimeout(r,500));
    }finally{if(timer)clearTimeout(timer)}
   }
  }
@@ -169,8 +169,11 @@ Return only JSON matching the supplied schema.`;
 }
 async function fetchMyMemory(q){
  const bn=isBn(q),u='https://api.mymemory.translated.net/get?q='+encodeURIComponent(q)+'&langpair='+(bn?'bn|en':'en|bn');
- const response=await fetch(u);if(!response.ok)throw new Error('MyMemory HTTP '+response.status);
+ const controller=window.AbortController?new AbortController():null,timer=controller?setTimeout(()=>controller.abort(),15000):null;
+ let response;try{response=await fetch(u,{signal:controller?controller.signal:undefined})}finally{if(timer)clearTimeout(timer)}
+ if(!response.ok)throw new Error('MyMemory HTTP '+response.status);
  const j=await response.json(),t=j.responseData&&j.responseData.translatedText;
+ if(j.responseStatus&&Number(j.responseStatus)!==200)throw new Error('MyMemory translation rejected');
  if(!t||!String(t).trim())throw new Error('MyMemory কোনো অনুবাদ দেয়নি');
  const translated=String(t).trim();
  return bn?{english_word:translated,english_meanings:[translated],bangla_meanings:[q],ipa:'',bangla_pronunciation:'',examples:[],source:'MyMemory'}:{english_word:q,english_meanings:[],bangla_meanings:[translated],ipa:'',bangla_pronunciation:'',examples:[],source:'MyMemory'};
@@ -322,7 +325,7 @@ function tenseHint(s){const l=' '+s.toLowerCase().replace(/[^a-z' ]/g,' ')+' ';c
  else if(/ (am|is|are|was|were) [a-z]+ing /.test(l))o.push(/ (was|were) /.test(l)?'Past continuous (ঘটমান অতীত)':'Present continuous (ঘটমান বর্তমান)');
  else if(/ [a-z]+ed /.test(l)||/ (was|were|did|went|came|saw|took|made|got|had) /.test(l))o.push('Past tense (অতীতকাল)');else o.push('সম্ভবত Present tense (বর্তমানকাল)');
  if(/ (not|n't|never|no) /.test(l)||/n't/.test(s))o.push('Negative (নেতিবাচক)');return o}
-async function enSentence(q){const cached=cachedOnline(q);if(cached){renderGeminiResult(q,cached);return}const words=q.match(/[A-Za-z]+(?:'[a-z]+)?/g)||[];const hit=await phraseHit(q);let h='';
+async function enSentence(q){const cached=cachedOnline(q);if(cached){renderGeminiResult(q,cached);return}if(networkOnline&&apiPinReady()){await askGemini(q);return}const words=q.match(/[A-Za-z]+(?:'[a-z]+)?/g)||[];const hit=await phraseHit(q);let h='';
  if(hit)h+=`<div class="card"><h3>✓ বাক্যাংশ মিলেছে (যাচাইকৃত অনুবাদ)</h3><div class="row"><b style="font-size:18px">${esc(hit[1])}</b>${sp(hit[1])}</div><div class="mean">${esc(hit[2])}</div></div>`;
  else h+=`<div class="card"><div class="row"><b style="font-size:19px">${esc(q)}</b>${sp(q)}</div><div class="warn">পুরো বাক্যের স্বয়ংক্রিয় অনুবাদ অফলাইনে সম্ভব নয়। নিচে প্রতিটি শব্দের অর্থ ও উচ্চারণ দেওয়া হলো। পুরো বাক্যের বাংলা চাইলে "অনলাইন অনুবাদ" চাপুন।</div><button class="btn" data-ai-search="${esc(q)}">Gemini API দিয়ে অনুবাদ</button> <button class="btn g" data-online="${esc(q)}">অনলাইন অনুবাদ</button><div id="onl"></div></div>`;
  const rows=[];for(const w of words){let r=await lookupEn(w.replace(/'s$/,''));const k=w.toLowerCase();let m='',pr='',ip='';const e=r&&(r.lemma?r.le:r.e);if(r){const u=r.ud||UD[r.lemma||''];m=u&&u.n?u.n.slice(0,2).join(', '):(e.n||[]).slice(0,2).join(', ');pr=(r.e&&r.e.b)||(e&&e.b)||'';ip=(r.e&&r.e.i)||(e&&e.i)||''}rows.push(`<tr><td><a class="lnk" data-q="${esc(w)}">${esc(w)}</a>${r&&r.lemma?`<div class="mut small">← ${esc(r.lemma)}</div>`:''}</td><td class="small">${ip?'/'+esc(ip)+'/':''}<br>${esc(pr)}</td><td>${esc(m)||'<span class="mut">—</span>'}</td></tr>`)}
@@ -342,7 +345,7 @@ async function bnWord(q){const r=await lookupBn(q);curWord=null;
  if(r.list.length>14)h+=`<div class="mut small">আরও ${r.list.length-14}টি সম্ভাব্য শব্দ আছে। সবচেয়ে প্রাসঙ্গিকগুলো উপরে দেখানো হয়েছে।</div>`;
  show(q,h)}
 function bnPhrase(p){show(p[2],`<div class="card"><h3>✓ বাক্যাংশ মিলেছে</h3><div class="mean">${esc(p[2])}</div><div class="row"><b style="font-size:20px">${esc(p[1])}</b>${sp(p[1])}</div></div>`)}
-async function bnSentence(q,words){const cached=cachedOnline(q);if(cached){renderGeminiResult(q,cached);return}const hit=await phraseHit(q);if(hit)return bnPhrase(hit);const rows=[],eng=[];
+async function bnSentence(q,words){const cached=cachedOnline(q);if(cached){renderGeminiResult(q,cached);return}if(networkOnline&&apiPinReady()){await askGemini(q);return}const hit=await phraseHit(q);if(hit)return bnPhrase(hit);const rows=[],eng=[];
  for(const w of words){const clean=w.replace(/[।,.;:!?"'()]/g,'');if(!clean)continue;const r=await bnBest(clean);let en=r?r.en:'';let ip='',pr='';if(r&&!r.f&&r.en){const e=await getEn(r.en);if(e){ip=e.i||'';pr=e.b||''}}eng.push(en||'?');rows.push(`<tr><td>${esc(clean)}${r&&r.stem?`<div class="mut small">← ${esc(r.key)}</div>`:''}</td><td>${en?`<a class="lnk" data-q="${esc(en.split(' / ')[0])}">${esc(en)}</a>`:'<span class="mut">—</span>'}</td><td class="small">${ip?'/'+esc(ip)+'/':''}<br>${esc(pr)}</td></tr>`)}
  show(q.slice(0,22)+'…',`<div class="card"><div class="row"><b style="font-size:19px">${esc(q)}</b></div><div class="warn">অফলাইনে পুরো বাক্যের নিখুঁত অনুবাদ সম্ভব নয়; নিচে শব্দ ধরে ধরে ইংরেজি দেওয়া হলো (শব্দক্রম ও ব্যাকরণ ইংরেজির মতো নাও হতে পারে)। সম্পূর্ণ ইংরেজি বাক্য পেতে "অনলাইন অনুবাদ" চাপুন।</div><div class="mean"><b>${esc(eng.join(' '))}</b></div><button class="btn" data-ai-search="${esc(q)}">Gemini API দিয়ে অনুবাদ</button> <button class="btn g" data-online="${esc(q)}">অনলাইন অনুবাদ</button><div id="onl"></div></div><div class="card"><h3>শব্দ অনুযায়ী</h3><table><tr><th>বাংলা</th><th>English</th><th>উচ্চারণ</th></tr>${rows.join('')}</table></div>`)}
 
