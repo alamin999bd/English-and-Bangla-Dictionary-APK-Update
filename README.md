@@ -27,3 +27,6 @@ The update must use the original signing keystore, kept outside this public repo
 
 ## Licensing
 Review third-party dictionary and OCR licenses before redistribution. The project notes identify GPL-3.0 dictionary data; comply with applicable source-distribution obligations.
+
+## Secure GitHub Actions build template
+A workflow template is available at `.github/workflows/android-release.yml`. After the complete Android source tree is committed, it can build a signed APK using repository Actions secrets: `EBD_KEYSTORE_BASE64` (original keystore encoded as base64), `EBD_KEYSTORE_PASSWORD`, `EBD_KEY_ALIAS`, and `EBD_KEY_PASSWORD`. The workflow decodes the keystore only in the runner's temporary workspace and uploads the signed APK as a short-retention Actions artifact. It stops if the source tree or private signing secrets are missing. Never commit the keystore or passwords. A replacement key will not match an existing installation's signing certificate.
