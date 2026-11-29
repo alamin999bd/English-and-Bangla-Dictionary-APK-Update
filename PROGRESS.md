@@ -1,0 +1,39 @@
+# PROGRESS — English & Bangla Dictionary
+
+## Base project audited
+- Original package: `com.ebd.dictionary`; original versionCode 1 / versionName 1.0.
+- The user supplied the APK, source ZIP, original dictionary data ZIP, signing keystore and project PDF.
+- Recovered 84 generated dictionary shards from the supplied APK to preserve the exact offline database.
+- Extracted 28 original dictionary source shards from the data ZIP.
+- Confirmed the separately supplied keystore matches the copy inside the original source ZIP. Do not commit it.
+
+## Working-copy changes
+- Added `Online` / `Offline` status indicator and connectivity probing.
+- Kept local-first English and Bangla search paths.
+- Added Gemini lookup for missing words/phrases, with six-digit PIN verification before key use.
+- Kept the existing MyMemory translation feature.
+- Added local caching of Gemini results for later offline access.
+- Added Settings → Gemini API Security for PIN creation/change and API-key add/replace/remove.
+- API key is encrypted with Android Keystore AES-GCM; PIN uses a salted PBKDF2 hash and a temporary lockout after repeated incorrect attempts.
+- Fixed the data pipeline attachment path and stopped the build script from suppressing Java compilation errors.
+- Updated manifest to versionCode 2 / versionName 1.1 while preserving package name.
+
+## Checks
+- JavaScript syntax check (`node --check`) passed.
+- Recovered dictionary shards from the original APK; they were not regenerated.
+- Browser Playwright test could not complete because the environment blocked Chromium navigation.
+- Android SDK/build tools are not installed in this environment; updated APK has not yet been compiled, signed or tested on a phone.
+
+## Security
+- Never commit `ebd.keystore`, API keys, PINs, passwords or the credential-bearing project PDF.
+- Keep the original keystore private; it is required to sign an in-place update.
+- A six-digit PIN is an access gate, not a guarantee against a compromised or reverse-engineered device.
+- Gemini quota and billing limits may apply.
+
+## Next steps
+1. Complete static Java/JS review.
+2. Add the complete safe source tree and dictionary assets to this repository.
+3. Build using the original keystore in a secure environment.
+4. Verify package identity and APK signature.
+5. Test existing features and online/offline/PIN flows on Samsung Galaxy M12.
+6. Deliver the APK only after successful checks.
