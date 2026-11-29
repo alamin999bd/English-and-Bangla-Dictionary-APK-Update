@@ -325,3 +325,17 @@ Find a supported way to transfer the complete safe source tree and all dictionar
 
 ### Next action
 - Re-apply the missing API-setup and clipboard changes on top of the committed source, complete the license review, configure the original signing credentials privately as Actions secrets, then run the release build and final verification.
+
+
+## Live GitHub source corrections — 2026-11-29
+- Verified the full source tree is present on `main`: Android manifest/Java bridge, WebView app files, assets and the build script are readable from the repository.
+- Found that the committed v3 `www/app.js` still required a Gemini API key during first-time PIN/Recovery Password setup, despite the earlier local correction recorded above.
+- Updated `www/app.js`: first-time setup now creates only the six-digit PIN and separate Recovery Password; the Gemini API key can be added later from the protected Settings screen. Added a “Paste from Clipboard” action for the API-key settings field.
+- Updated `android/src/com/ebd/dictionary/MainActivity.java` with a native Android ClipboardManager bridge. The app reads clipboard text only after the user taps the paste action; the Web Clipboard API remains a fallback.
+- GitHub commits: app correction `023e28aa9a692d8be688c1d54a31efdb58713e45`; native clipboard bridge `4c0a724f9a01c5437e77583458d9ddea6fb0b3d2`.
+- Read-back checks confirm the first-time API-key requirement was removed, the protected API-key settings paste button calls the native clipboard bridge, the Java bridge and imports are present, and the package remains `com.ebd.dictionary`.
+- These are source-level read-back checks only. No Android build, APK signing, signature verification or phone test has occurred.
+- Remaining release blockers: run the Android release workflow; verify that the original signing-key Actions secrets (keystore Base64, keystore password, alias and key password) are configured correctly; complete third-party dictionary/OCR license review; then perform one consolidated build and test cycle. Never put signing credentials in chat or public source.
+
+### Next action
+- Confirm the original signing credentials are safely configured as GitHub Actions secrets, then manually run `Android release build` from the repository Actions tab. Inspect the build log before claiming success. Do not generate or substitute a new keystore.
