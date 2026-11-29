@@ -237,3 +237,14 @@ Find a supported way to transfer the complete safe source tree and all dictionar
 - Clarification: splitting creates smaller individual files (roughly 15 MB each for three parts), but does not reduce the combined data size; the parts must later be reassembled before extraction/build. The existing 45 MB ZIP is already below GitHub's 100 MB per-file hard limit, so splitting is not required to satisfy that limit.
 - Rechecked the available transfer route: current GitHub connector exposes text/blob/tree operations but no binary/local-file upload or release-asset upload; container DNS to GitHub remains unavailable, and the functions runtime cannot read the mounted source archive. Therefore splitting locally would not solve the missing transfer channel. No split archives were created and no upload is claimed.
 - Keep the 45 MB original ZIP intact. Next step remains obtaining a supported binary/file transfer path, then upload the complete source tree and proceed with the existing workflow. Do not alter the signing keystore or repeat full tests before the final consolidated verification.
+
+
+## Continuation — release transfer route recheck (2026-11-29)
+- Re-read the complete live PROGRESS.md at the start of this continuation. Current blob SHA before this entry: 7c3074cf29ba9a5c51cb52b3c8a11f24cbda0271.
+- Re-fetched the live README, `.github/workflows/android-release.yml` and `scripts/build.sh` from `main`. The checked-in release workflow is manual-only (`workflow_dispatch`), checks for the complete source tree, installs JDK 17 and Android SDK build-tools, and signs using private Actions secrets. The build script requires the original keystore and a correct alias/password; it does not create a replacement key.
+- Re-enumerated the currently available GitHub connector actions. File operations are limited to text fetch/create/update/delete and Git blob/tree/commit operations. No local-directory/binary archive upload, GitHub release-asset upload, or workflow-dispatch action is available in this session. The available file tools do not provide a connected cloud-drive upload route either.
+- Therefore the full 45 MB source ZIP / approximately 151 MB expanded tree still cannot be transferred from the mounted workspace into GitHub through the currently available tools. No split archive, partial source upload, workflow run, APK build, or release artifact was created. No claim of upload/build/test success is made.
+- No changes were made to app source or build scripts in this step; no repeated test cycle was run.
+
+### Next action
+- Resume only when a supported binary file-transfer route or GitHub workflow-dispatch capability is available. Then transfer the complete safe source tree (excluding the private keystore), configure original signing secrets only after the correct private credentials are confirmed, and run the single consolidated final release build and verification. Keep APK and complete source ZIP as one final delivery.
