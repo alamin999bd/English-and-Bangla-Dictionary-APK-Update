@@ -55,3 +55,13 @@
 - JavaScript syntax and 88 runtime JSON files pass checks; static contract checks pass.
 - Android SDK/build tools are unavailable in this environment, so no APK compile, signature verification or Samsung Galaxy M12 test has happened.
 - Full updated source remains in the prepared local ZIP, not yet committed as the full source tree to this GitHub repository.
+
+
+## Latest continuation — 2026-11-29
+- Fixed the PIN unlock screen so `Forgot PIN? Reset PIN` is reachable without knowing the current PIN; Recovery Password is required.
+- Added a PIN-gated `View API Key` action to the unlocked API settings; the revealed value clears from the field after 15 seconds.
+- Added a direct Recovery Password reset action in unlocked API settings.
+- PBKDF2 password spec now clears its temporary password copy; internet-check timeout is cleared on both success and failure.
+- Re-ran `node --check www/app.js`: passed. All 88 top-level runtime JSON files parse. Updated source ZIP integrity check passed.
+- New working archive: `English-Bangla-Dictionary-Hybrid-Source-v3.zip` (45 MB compressed). No keystore, APK, PDF or nested ZIP is included.
+- GitHub still contains documentation only, not the full 151 MB expanded source/assets. Android SDK/build tools are unavailable here, so APK build/signing/phone testing remain pending.
