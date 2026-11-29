@@ -196,3 +196,17 @@ Continue item 2: review the extracted source/build scripts and workflow for safe
 
 ### Next action
 Find a supported way to transfer the complete safe source tree and all dictionary assets from the mounted workspace into this GitHub repository. Do not ask the user to upload the same files again while they are available in this session. Once source transfer is solved, validate the exact GitHub checkout, confirm the original signing credentials privately, and run one complete release build plus final checks. APK and final source ZIP must be delivered together.
+
+
+## Continuation — source and signing-key inspection (2026-11-29)
+- Re-read the live GitHub PROGRESS.md before resuming, as required.
+- Confirmed the supplied source archive is mounted at `/mnt/data/English-Bangla-Dictionary-Hybrid-Source-v3.zip`; SHA-256 remains `d5b8cfdbbc5ef84e7b61fde4572b91c83089405c5a3a3c9ad906f2fb19be8eaa`. Extracted working tree is `/mnt/data/ebd_work/EBD_project`, with 189 files and approximately 151 MB expanded.
+- Inspected actual app source, Android manifest, resource folders, icons, build script and manual GitHub Actions workflow. Required source paths and all five launcher icon densities exist. Manifest remains package `com.ebd.dictionary`, versionCode 2/versionName 1.1, minSdk 24/targetSdk 33.
+- Ran a bounded scan across eligible text/source files for common API-key/private-key/password patterns; no matches were found. This is not a full semantic secret audit. Archive filename scan also found no keystore, APK, PDF or obvious credential-named files.
+- Confirmed the original signing keystore IS mounted in this active session at `/mnt/data/ebd(1).keystore` (2,642 bytes). It remains private and has not been uploaded or exposed. The keystore password is not known from the current project files; a metadata listing with an empty password failed, so no alias could be read. Do not guess the password or alias. The user should not upload the keystore again.
+- Android build environment remains incomplete: only Java/Javac/Keytool are present among checked tools; Android SDK platform jar, aapt/aapt2, d8, zipalign, apksigner, Gradle and sdkmanager are absent. No APK build/signing was attempted.
+- The GitHub repository still does not contain the complete source tree/assets. Available GitHub connector actions support text/blob/tree operations but no direct transfer of the mounted local directory or binary ZIP; the functions runtime cannot read the mounted `/mnt/data` path. Do not claim source upload or APK build.
+- No repeated full test cycle was run, consistent with the user's instruction to reserve consolidated verification for immediately before final APK delivery.
+
+### Next action
+- Continue investigating a supported transfer route for the complete safe source tree to GitHub. Separately, obtain the original keystore password and alias only if they are not already recorded in the user's private materials; do not request a new keystore. Once source is in the repo and signing credentials are available, configure GitHub Actions secrets privately, run the one consolidated release build, verify signing identity, and deliver signed APK plus complete source ZIP together.
