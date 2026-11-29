@@ -3,6 +3,8 @@ package com.ebd.dictionary;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.content.ClipboardManager;
+import android.content.ClipData;
 import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Bundle;
@@ -205,6 +207,16 @@ public class MainActivity extends Activity {
             } catch (Exception e) { return false; }
         }
         @JavascriptInterface public boolean verifyApiPin(String pin) { return verifyPinInternal(pin); }
+        @JavascriptInterface public String getClipboardText() {
+            try {
+                ClipboardManager cm = (ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
+                if (cm == null || !cm.hasPrimaryClip()) return "";
+                ClipData clip = cm.getPrimaryClip();
+                if (clip == null || clip.getItemCount() == 0) return "";
+                CharSequence text = clip.getItemAt(0).coerceToText(MainActivity.this);
+                return text == null ? "" : text.toString();
+            } catch (Exception e) { return ""; }
+        }
         @JavascriptInterface public boolean setGeminiApiKey(String pin, String value) {
             if (!verifyPinInternal(pin) || value == null) return false;
             String key = value.trim();
