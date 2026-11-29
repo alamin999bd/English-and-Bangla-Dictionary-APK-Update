@@ -62,20 +62,20 @@ async function pasteApiKey(targetId){
 function apiPinReady(){const s=apiState();return !!(s&&s.hasPin&&s.hasKey)}
 function apiSecurityPage(){
  const s=apiState();
- if(!A||!A.getApiSecurityState){modal('<h2>Gemini API Security</h2><p class="mut">এই নিরাপদ Key Storage শুধুমাত্র Android APK-তে কাজ করে।</p><button class="btn" data-close="1">Close</button>');return}
+ if(!A||!A.getApiSecurityState){modal('<h2>Gemini AI Security</h2><p class="mut">নিরাপদ Key Storage শুধু Android APK-তে কাজ করে।</p><button class="btn" data-close="1">Close</button>');return}
  if(!s||!s.hasPin){
-  modal(`<h2>Gemini API Security</h2><p class="mut">প্রথমে একটি ৬ সংখ্যার PIN এবং আলাদা Recovery Password তৈরি করুন। Gemini API Key এখনই দেওয়া বাধ্যতামূলক নয়; পরে Settings থেকে যোগ করতে পারবেন।</p><label>নতুন ৬ সংখ্যার PIN</label><input class="f" id="pinNew" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"><label>PIN নিশ্চিত করুন</label><input class="f" id="pinConfirm" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"><label>Recovery Password (কমপক্ষে ৮ অক্ষর)</label><input class="f" id="recoveryNew" type="password" minlength="8" autocomplete="new-password"><label>Recovery Password নিশ্চিত করুন</label><input class="f" id="recoveryConfirm" type="password" minlength="8" autocomplete="new-password"><button class="btn" id="createPinSave" style="width:100%;margin-top:10px">Save PIN & Recovery Password</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
+  modal(\`<h2>Gemini AI Security</h2><p class="mut">একটি ৬ সংখ্যার PIN এবং Recovery Password তৈরি করুন। API Key পরে যোগ করা যাবে।</p><label>নতুন ৬ সংখ্যার PIN</label><input class="f" id="pinNew" type="password" inputmode="numeric" maxlength="6"><label>PIN নিশ্চিত করুন</label><input class="f" id="pinConfirm" type="password" inputmode="numeric" maxlength="6"><label>Recovery Password (কমপক্ষে ৮ অক্ষর)</label><input class="f" id="recoveryNew" type="password" minlength="8"><label>Recovery Password নিশ্চিত করুন</label><input class="f" id="recoveryConfirm" type="password" minlength="8"><button class="btn" id="createPinSave" style="width:100%;margin-top:10px">Save PIN &amp; Recovery Password</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>\`);
   $('#createPinSave').onclick=()=>{
    const p=$('#pinNew').value.trim(),c=$('#pinConfirm').value.trim(),rp=$('#recoveryNew').value,rpc=$('#recoveryConfirm').value;
    if(!/^\d{6}$/.test(p))return toast('৬ সংখ্যার PIN দিন');
    if(p!==c)return toast('দুইটি PIN মেলেনি');
    if(rp.length<8||rp.length>128)return toast('Recovery Password কমপক্ষে ৮ অক্ষরের দিন');
    if(rp!==rpc)return toast('দুইটি Recovery Password মেলেনি');
-   try{if(!A.createApiPin(p,rp))return toast('PIN ও Recovery Password তৈরি করা যায়নি');$('#modal').hidden=true;toast('PIN ও Recovery Password নিরাপদে সংরক্ষিত হয়েছে। API Key পরে Settings থেকে যোগ করুন।');PAGES.settings()}catch(e){toast('Secure storage error')}
+   try{if(!A.createApiPin(p,rp))return toast('PIN ও Recovery Password তৈরি করা যায়নি');$('#modal').hidden=true;toast('PIN নিরাপদে সংরক্ষিত হয়েছে');PAGES.settings()}catch(e){toast('Secure storage error')}
   };
   return;
  }
- modal(`<h2>Gemini API Security</h2><p class="mut">Settings খুলতে ৬ সংখ্যার PIN দিন। PIN ভুলে গেলে Recovery Password দিয়ে Reset করতে পারবেন।</p><label>৬ সংখ্যার PIN</label><input class="f" id="pinUnlock" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password"><button class="btn" id="pinUnlockBtn" style="width:100%;margin-top:10px">Unlock Settings</button><button class="btn g" id="forgotPinOpen" style="width:100%;margin-top:6px">Forgot PIN? Reset PIN</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
+ modal(\`<h2>Gemini AI Security</h2><p class="mut">নিরাপত্তা সেটিংস খুলতে ৬ সংখ্যার PIN দিন।</p><label>৬ সংখ্যার PIN</label><input class="f" id="pinUnlock" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="pinUnlockBtn" style="width:100%;margin-top:10px">Unlock Security</button><button class="btn g" id="forgotPinOpen" style="width:100%;margin-top:6px">Forgot PIN? Reset PIN &amp; Key</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>\`);
  $('#pinUnlockBtn').onclick=()=>{
   const p=$('#pinUnlock').value.trim();
   if(!/^\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
@@ -85,25 +85,30 @@ function apiSecurityPage(){
 }
 function apiManageModal(pin){
  const s=apiState()||{};
- modal(`<h2>Gemini API Security</h2><p class="mut">${s.hasKey?'API Key সংরক্ষিত আছে':'এখনো API Key যোগ করা হয়নি'}। Key দেখতে আবার PIN যাচাই করতে হবে।</p>${s.hasKey?'<button class="btn g" id="gemKeyView" style="width:100%;margin-bottom:8px">View API Key (PIN required)</button>':''}<label>নতুন বা পরিবর্তিত Gemini API Key</label><input class="f" id="gemKeyUpdate" type="password" autocomplete="off" placeholder="Paste API Key"><button class="btn g" id="gemKeyPaste" style="width:100%;margin-top:6px">Paste from Clipboard</button><button class="btn" id="gemKeySave" style="width:100%;margin-top:8px">Save API Key</button><button class="btn g" id="pinChangeOpen" style="width:100%;margin-top:6px">Change 6-digit PIN</button><button class="btn g" id="pinResetOpen" style="width:100%;margin-top:6px">Reset PIN (Recovery Password)</button>${s.hasKey?'<button class="btn g" id="gemKeyRemove" style="width:100%;margin-top:6px">Remove API Key</button>':''}<button class="btn g" data-close="1" style="width:100%;margin-top:6px">Close</button>`);
+ modal(\`<h2>Gemini AI Security</h2><p class="mut">আপনার Gemini API Key Android Keystore দিয়ে encrypt করা থাকে এবং APK-তে রাখা হয় না।</p><div class="security-status"><div>PIN protection: <b>\${s.hasPin?'enabled':'disabled'}</b></div><div>Gemini API key: <b>\${s.hasKey?'saved (hidden)':'not set'}</b></div></div><button class="btn" id="gemKeyUpdateOpen" style="width:100%;margin:12px 0 8px">Update API Key</button><button class="btn outline" id="gemKeyView" style="width:100%">View API Key</button><button class="btn outline" id="pinChangeOpen" style="width:100%">Change PIN</button><button class="btn outline" id="pinResetOpen" style="width:100%">Reset PIN &amp; Key</button>\${s.hasKey?'<button class="btn outline" id="gemKeyRemove" style="width:100%">Remove API Key</button>':''}<button class="btn g" data-close="1" style="width:100%;margin-top:8px">Close</button>\`);
+ $('#gemKeyUpdateOpen').onclick=()=>updateApiKeyModal(pin);
+ $('#gemKeyView').onclick=()=>viewApiKeyModal(pin);
+ $('#pinChangeOpen').onclick=()=>changeApiPinModal(pin);
+ $('#pinResetOpen').onclick=resetApiPinModal;
+ const rm=$('#gemKeyRemove');if(rm)rm.onclick=()=>{if(confirm('Gemini API Key মুছে ফেলবেন?')){if(A.removeGeminiApiKey(pin)){GEMINI_SESSION_KEY=null;$('#modal').hidden=true;toast('API Key মুছে ফেলা হয়েছে');PAGES.settings()}else toast('Key মুছে ফেলা যায়নি')}};
+}
+function updateApiKeyModal(pin){
+ modal(\`<h2>Update Gemini API Key</h2><p class="mut">নতুন Key দিলে আগের Key প্রতিস্থাপিত হবে।</p><input class="f" id="gemKeyUpdate" type="password" autocomplete="off" placeholder="Paste API Key"><button class="btn outline" id="gemKeyPaste" style="width:100%">Paste from Clipboard</button><button class="btn" id="gemKeySave" style="width:100%;margin-top:8px">Save API Key</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>\`);
  $('#gemKeyPaste').onclick=()=>pasteApiKey('#gemKeyUpdate');
  $('#gemKeySave').onclick=()=>{const k=$('#gemKeyUpdate').value.trim();if(!k)return toast('নতুন API Key দিন');if(!A.setGeminiApiKey(pin,k))return toast('Key সংরক্ষণ হয়নি');GEMINI_SESSION_KEY=null;$('#modal').hidden=true;toast('API Key নিরাপদে সংরক্ষণ হয়েছে');PAGES.settings()};
- const vw=$('#gemKeyView');if(vw)vw.onclick=viewApiKeyModal;
- const pc=$('#pinChangeOpen');if(pc)pc.onclick=()=>changeApiPinModal(pin);
- const pr=$('#pinResetOpen');if(pr)pr.onclick=resetApiPinModal;
- const rm=$('#gemKeyRemove');if(rm)rm.onclick=()=>{if(A.removeGeminiApiKey(pin)){GEMINI_SESSION_KEY=null;$('#modal').hidden=true;toast('API Key মুছে ফেলা হয়েছে');PAGES.settings()}else toast('Key মুছে ফেলা যায়নি')};
 }
 function changeApiPinModal(oldPin){
- modal(`<h2>Change 6-digit PIN</h2><label>Recovery Password</label><input class="f" id="pinChangeRecovery" type="password" autocomplete="current-password"><label>নতুন PIN</label><input class="f" id="pinNext" type="password" inputmode="numeric" maxlength="6"><label>নতুন PIN নিশ্চিত করুন</label><input class="f" id="pinNext2" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="pinChangeSave" style="width:100%;margin-top:8px">Update PIN</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
- $('#pinChangeSave').onclick=()=>{const rp=$('#pinChangeRecovery').value,p=$('#pinNext').value.trim(),c=$('#pinNext2').value.trim();if(!rp)return toast('Recovery Password দিন');if(!/^\d{6}$/.test(p))return toast('৬ সংখ্যার PIN দিন');if(p!==c)return toast('দুইটি PIN মেলেনি');if(!A.changeApiPin(oldPin,rp,p))return toast('PIN বা Recovery Password সঠিক নয়, অথবা সাময়িকভাবে লক হয়েছে');$('#modal').hidden=true;toast('PIN পরিবর্তন হয়েছে')};
+ modal(\`<h2>Change PIN</h2><label>Recovery Password</label><input class="f" id="pinChangeRecovery" type="password"><label>নতুন ৬ সংখ্যার PIN</label><input class="f" id="pinNext" type="password" inputmode="numeric" maxlength="6"><label>PIN নিশ্চিত করুন</label><input class="f" id="pinNext2" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="pinChangeSave" style="width:100%;margin-top:8px">Update PIN</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>\`);
+ $('#pinChangeSave').onclick=()=>{const rp=$('#pinChangeRecovery').value,p=$('#pinNext').value.trim(),c=$('#pinNext2').value.trim();if(!rp)return toast('Recovery Password দিন');if(!/^\d{6}$/.test(p))return toast('৬ সংখ্যার PIN দিন');if(p!==c)return toast('দুইটি PIN মেলেনি');if(!A.changeApiPin(oldPin,rp,p))return toast('PIN বা Recovery Password সঠিক নয়, অথবা সাময়িকভাবে লক হয়েছে');GEMINI_SESSION_KEY=null;$('#modal').hidden=true;toast('PIN পরিবর্তন হয়েছে');PAGES.settings()};
 }
 function resetApiPinModal(){
- modal(`<h2>Reset PIN</h2><p class="mut">Recovery Password ছাড়া PIN Reset করা যাবে না।</p><label>Recovery Password</label><input class="f" id="resetRecovery" type="password" autocomplete="current-password"><label>নতুন ৬ সংখ্যার PIN</label><input class="f" id="resetPin1" type="password" inputmode="numeric" maxlength="6"><label>PIN নিশ্চিত করুন</label><input class="f" id="resetPin2" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="resetPinSave" style="width:100%;margin-top:8px">Verify &amp; Reset PIN</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
- $('#resetPinSave').onclick=()=>{const rp=$('#resetRecovery').value,p=$('#resetPin1').value.trim(),c=$('#resetPin2').value.trim();if(!rp)return toast('Recovery Password দিন');if(!/^\d{6}$/.test(p))return toast('৬ সংখ্যার PIN দিন');if(p!==c)return toast('দুইটি PIN মেলেনি');if(!A.resetApiPin(rp,p))return toast('Recovery Password ভুল, অথবা সাময়িকভাবে লক হয়েছে');toast('PIN Reset হয়েছে');apiSecurityPage()};
+ modal(\`<h2>Reset PIN &amp; Key</h2><p class="warn">Recovery Password যাচাইয়ের পর বর্তমান PIN এবং সংরক্ষিত Gemini API Key—দুটিই মুছে যাবে। এরপর নতুন PIN ও API Key সেট করতে হবে।</p><label>Recovery Password</label><input class="f" id="resetRecovery" type="password"><button class="btn" id="resetPinSave" style="width:100%;margin-top:8px">Verify &amp; Reset PIN &amp; Key</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>\`);
+ $('#resetPinSave').onclick=()=>{const rp=$('#resetRecovery').value;if(!rp)return toast('Recovery Password দিন');if(!confirm('PIN এবং Gemini API Key দুটোই মুছে যাবে। চালিয়ে যাবেন?'))return;if(!A.resetApiSecurity(rp))return toast('Recovery Password ভুল, অথবা সাময়িকভাবে লক হয়েছে');GEMINI_SESSION_KEY=null;toast('PIN ও API Key মুছে গেছে। নতুন PIN তৈরি করুন।');apiSecurityPage()};
 }
-function viewApiKeyModal(){
- modal(`<h2>View Gemini API Key</h2><p class="mut">API Key দেখার আগে PIN যাচাই করুন। Key ১৫ সেকেন্ড পর স্ক্রিন থেকে মুছে যাবে।</p><label>৬ সংখ্যার PIN</label><input class="f" id="viewKeyPin" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="viewKeyVerify" style="width:100%;margin-top:8px">Verify &amp; View Key</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
- $('#viewKeyVerify').onclick=()=>{const p=$('#viewKeyPin').value.trim();if(!/^\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');const key=A.getGeminiApiKey(p);if(!key)return toast('API Key পাওয়া যায়নি');modal(`<h2>Gemini API Key</h2><input class="f" id="revealedApiKey" type="text" readonly autocomplete="off"><p class="mut small">নিরাপত্তার জন্য ১৫ সেকেন্ড পর Key আড়াল করা হবে।</p><button class="btn g" id="hideRevealedKey" style="width:100%">Hide Key</button>`);$('#revealedApiKey').value=key;const clear=()=>{const el=$('#revealedApiKey');if(el){el.value='';$('#modal').hidden=true}};$('#hideRevealedKey').onclick=clear;setTimeout(clear,15000)};
+function viewApiKeyModal(pin){
+ const key=A.getGeminiApiKey(pin);if(!key)return toast('API Key পাওয়া যায়নি');
+ modal(\`<h2>View Gemini API Key</h2><input class="f" id="revealedApiKey" type="text" readonly autocomplete="off"><p class="mut small">নিরাপত্তার জন্য ১৫ সেকেন্ড পর Key আড়াল করা হবে।</p><button class="btn outline" id="hideRevealedKey" style="width:100%">Hide Key</button>\`);
+ $('#revealedApiKey').value=key;const clear=()=>{const el=$('#revealedApiKey');if(el){el.value='';$('#modal').hidden=true}};$('#hideRevealedKey').onclick=clear;setTimeout(clear,15000);
 }
 function renderGeminiResult(q,d){
  const en=d.english_word||q,bn=(d.bangla_meanings||[]),mean=(isBn(q)?bn:d.bangla_meanings||[]);
@@ -113,40 +118,52 @@ function renderGeminiResult(q,d){
  show(en,h);curWord=en;
 }
 async function geminiLookup(q,key){
- const prompt=`You are a cautious bilingual English-Bangla dictionary editor. Interpret ONLY this exact query: ${JSON.stringify(q)}. First detect the query language. If it is English, identify the exact English headword and its common dictionary senses. If it is Bangla, give the most natural English equivalent(s) for that Bangla word or phrase; do not treat Bangla letters as an English word. Do not silently change spelling or substitute a similar-looking word. Do not invent a definition, translation, part of speech, example, or pronunciation. If the spelling is unknown, the query is unclear, or you are not confident, set english_word to an empty string and put one brief uncertainty note in each meaning array; never guess. For multiple valid senses, list concise senses separately and preserve important context. Return ONLY valid JSON with exactly these keys: english_word (string; canonical English headword, or empty if not confidently identifiable), english_meanings (array of short English definitions/translations), bangla_meanings (array of concise natural Bengali meanings/translations), ipa (string; standard IPA only when certain, otherwise empty), bangla_pronunciation (string; approximate Bengali-script pronunciation only when certain, otherwise empty), examples (array of at most 3 short, grammatically correct examples relevant to the exact word). Do not add Markdown or extra keys. Temperature is low; accuracy is more important than completeness.`;
- const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent',{
-  method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},
-  body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{temperature:0.2,maxOutputTokens:700,responseMimeType:'application/json'}})
- });
- if(!response.ok){const er=await response.json().catch(()=>({}));const msg=er.error&&er.error.message||('HTTP '+response.status);throw new Error(response.status===429?'QUOTA: '+msg:msg)}
- const j=await response.json(),txt=j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts&&j.candidates[0].content.parts.map(x=>x.text||'').join('');
- if(!txt)throw new Error('Gemini কোনো ফল দেয়নি');
- const clean=txt.replace(/^\s*```(?:json)?/i,'').replace(/```\s*$/,'').trim();
- const d=JSON.parse(clean);
- if(typeof d.english_word!=='string'||!Array.isArray(d.bangla_meanings)||!Array.isArray(d.english_meanings))throw new Error('ফলাফলের ফরম্যাট সঠিক নয়');
- d.examples=Array.isArray(d.examples)?d.examples.slice(0,3):[];
- return d;
+ const prompt=\`You are a cautious bilingual English-Bangla dictionary editor. Interpret ONLY this exact query: \${JSON.stringify(q)}. Detect the query language. For English, identify only the exact English headword. For Bangla, give natural English equivalents. Never silently correct spelling or guess. Do not invent meanings, examples or pronunciation. If uncertain, return empty english_word and a short uncertainty note in both meaning arrays. Return only JSON with keys english_word, english_meanings, bangla_meanings, ipa, bangla_pronunciation, examples.\`;
+ const models=['gemini-3.8-flash','gemini-2.5-flash','gemini-2.0-flash'];
+ let last=null;
+ for(const model of models){
+  for(let attempt=0;attempt<2;attempt++){
+   try{
+    const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{temperature:0.1,maxOutputTokens:700,responseMimeType:'application/json'}})});
+    if(!response.ok){const er=await response.json().catch(()=>({}));const msg=er.error&&er.error.message||('HTTP '+response.status);const err=new Error(msg);err.status=response.status;throw err}
+    const j=await response.json(),txt=j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts&&j.candidates[0].content.parts.map(x=>x.text||'').join('');
+    if(!txt)throw new Error('Gemini কোনো ফল দেয়নি');
+    const clean=txt.replace(/^\s*[\x60]{3}(?:json)?/i,'').replace(/[\x60]{3}\s*$/,'').trim(),d=JSON.parse(clean);
+    if(typeof d.english_word!=='string'||!Array.isArray(d.bangla_meanings)||!Array.isArray(d.english_meanings))throw new Error('ফলাফলের ফরম্যাট সঠিক নয়');
+    d.examples=Array.isArray(d.examples)?d.examples.slice(0,3):[];d.source='Gemini';return d;
+   }catch(e){last=e;const transient=e.status===429||e.status===500||e.status===502||e.status===503||/high demand|busy|overload|resource exhausted|temporarily unavailable/i.test(String(e.message||e));if(!transient)break;if(attempt===0)await new Promise(r=>setTimeout(r,900))}
+  }
+ }
+ throw last||new Error('Gemini এখন সাড়া দিচ্ছে না');
+}
+async function fetchMyMemory(q){
+ const bn=isBn(q),u='https://api.mymemory.translated.net/get?q='+encodeURIComponent(q)+'&langpair='+(bn?'bn|en':'en|bn');
+ const response=await fetch(u);if(!response.ok)throw new Error('MyMemory HTTP '+response.status);
+ const j=await response.json(),t=j.responseData&&j.responseData.translatedText;
+ if(!t||!String(t).trim())throw new Error('MyMemory কোনো অনুবাদ দেয়নি');
+ const translated=String(t).trim();
+ return bn?{english_word:translated,english_meanings:[translated],bangla_meanings:[q],ipa:'',bangla_pronunciation:'',examples:[],source:'MyMemory'}:{english_word:q,english_meanings:[],bangla_meanings:[translated],ipa:'',bangla_pronunciation:'',examples:[],source:'MyMemory'};
 }
 async function runGeminiSearch(q,key){
- $('#modal').hidden=true;show(q,'<div class="card mut">Gemini দিয়ে খোঁজা হচ্ছে…</div>');
+ $('#modal').hidden=true;show(q,'<div class="card mut">অনলাইনে খোঁজা হচ্ছে…</div>');
  try{const d=await geminiLookup(q,key);storeOnline(q,d);renderGeminiResult(q,d)}
- catch(e){const m=String(e.message||e);show(q,`<div class="card"><h3>Online search failed</h3><p class="warn">${esc(m.includes('QUOTA:')?'Gemini API quota শেষ বা সীমায় পৌঁছেছে। পরে আবার চেষ্টা করুন।':m)}</p><button class="btn g" data-online="${esc(q)}">Try MyMemory Translation</button></div>`)}
+ catch(e){
+  try{const d=await fetchMyMemory(q);storeOnline(q,d);renderGeminiResult(q,d);toast('Gemini ব্যস্ত ছিল — MyMemory থেকে অনুবাদ দেখানো হয়েছে')}
+  catch(f){show(q,\`<div class="card"><h3>অনলাইন সার্চ এখন ব্যর্থ</h3><p class="warn">Gemini সাময়িকভাবে ব্যস্ত এবং MyMemory থেকেও ফল পাওয়া যায়নি। কিছুক্ষণ পর আবার চেষ্টা করুন।</p><button class="btn g" data-online="\${esc(q)}">MyMemory আবার চেষ্টা করুন</button></div>\`)}
+ }
 }
 async function askGemini(q){
  if(!networkOnline)return toast('ইন্টারনেট সংযোগ নেই — Offline mode');
- const s=apiState();if(!s||!s.hasKey){modal(`<h2>Gemini API Key</h2><p class="mut">Gemini দিয়ে নতুন শব্দ খুঁজতে আগে Settings থেকে API Key যোগ করুন।</p><button class="btn" id="openApiSettings">Open API Security</button><button class="btn g" data-close="1">Close</button>`);$('#openApiSettings').onclick=()=>{apiSecurityPage()};return}
- // PIN is requested once per app session, not for every dictionary lookup.
- if(GEMINI_SESSION_KEY){return runGeminiSearch(q,GEMINI_SESSION_KEY)}
- modal(`<h2>Gemini Search Unlock</h2><p class="mut">এই অ্যাপ চালু থাকা অবস্থায় Gemini ব্যবহার করতে PIN একবার দিন। এরপর প্রতিটি সার্চে আর PIN লাগবে না। অ্যাপ বন্ধ করলে আবার PIN চাইবে।</p><label>6-digit PIN</label><input class="f" id="gemSearchPin" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="gemSearchGo" style="width:100%;margin-top:8px">Unlock &amp; Search</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
+ const s=apiState();if(!s||!s.hasKey){modal(\`<h2>Gemini API Key</h2><p class="mut">Gemini দিয়ে নতুন শব্দ খুঁজতে আগে Settings থেকে API Key যোগ করুন।</p><button class="btn" id="openApiSettings">Open API Security</button><button class="btn g" data-close="1">Close</button>\`);$('#openApiSettings').onclick=()=>apiSecurityPage();return}
+ if(GEMINI_SESSION_KEY)return runGeminiSearch(q,GEMINI_SESSION_KEY);
+ show(q,'<div class="card mut">Gemini ব্যবহার করতে PIN একবার দিন। PIN দেওয়ার পর সার্চ শুরু হবে…</div>');
+ modal(\`<h2>Gemini Search Unlock</h2><p class="mut">অ্যাপ চালু থাকা অবস্থায় Gemini ব্যবহার করতে PIN একবার দিন। এরপর সার্চে আর PIN লাগবে না।</p><label>৬ সংখ্যার PIN</label><input class="f" id="gemSearchPin" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="gemSearchGo" style="width:100%;margin-top:8px">Unlock &amp; Search</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>\`);
  $('#gemSearchGo').onclick=async()=>{
   const p=$('#gemSearchPin').value.trim();if(!/^\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
   const key=A.getGeminiApiKey(p);if(!key)return toast('API Key পাওয়া যায়নি');
-  GEMINI_SESSION_KEY=key;
-  await runGeminiSearch(q,key);
+  GEMINI_SESSION_KEY=key;await runGeminiSearch(q,key);
  };
 }
-
-
 /* ---------- data ---------- */
 const cache={};
 function J(n){return cache[n]||(cache[n]=fetch(n).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({k:[],e:{}})))}
@@ -291,13 +308,19 @@ async function bnSentence(q,words){const cached=cachedOnline(q);if(cached){rende
  show(q.slice(0,22)+'…',`<div class="card"><div class="row"><b style="font-size:19px">${esc(q)}</b></div><div class="warn">অফলাইনে পুরো বাক্যের নিখুঁত অনুবাদ সম্ভব নয়; নিচে শব্দ ধরে ধরে ইংরেজি দেওয়া হলো (শব্দক্রম ও ব্যাকরণ ইংরেজির মতো নাও হতে পারে)। সম্পূর্ণ ইংরেজি বাক্য পেতে "অনলাইন অনুবাদ" চাপুন।</div><div class="mean"><b>${esc(eng.join(' '))}</b></div><button class="btn" data-ai-search="${esc(q)}">Gemini API দিয়ে অনুবাদ</button> <button class="btn g" data-online="${esc(q)}">অনলাইন অনুবাদ</button><div id="onl"></div></div><div class="card"><h3>শব্দ অনুযায়ী</h3><table><tr><th>বাংলা</th><th>English</th><th>উচ্চারণ</th></tr>${rows.join('')}</table></div>`)}
 
 /* ---------- online translate ---------- */
-async function online(q){const bn=isBn(q);const box=$('#onl');const tgt=box||null;const html=m=>{if(tgt)tgt.innerHTML=m;else toast(m.replace(/<[^>]+>/g,''))};
- html('<p class="mut">অনুবাদ হচ্ছে…</p>');
- try{const u='https://api.mymemory.translated.net/get?q='+encodeURIComponent(q)+'&langpair='+(bn?'bn|en':'en|bn');const j=await fetch(u).then(r=>r.json());const t=j.responseData&&j.responseData.translatedText;if(!t)throw 0;
-  const h=`<div class="card" style="margin-top:10px"><h3>অনলাইন অনুবাদ (MyMemory — মেশিন অনুবাদ, ভুল থাকতে পারে)</h3><div class="mean">${esc(t)}</div>${bn?sp(t):''}</div>`;
-  if(tgt)tgt.innerHTML=h;else{$('#main').insertAdjacentHTML('afterbegin',h)}}
- catch(e){const m='<p class="warn">ইন্টারনেট সংযোগ নেই বা সার্ভার সাড়া দিচ্ছে না।</p>';if(tgt)tgt.innerHTML=m;else toast('ইন্টারনেট সংযোগ নেই')}}
-
+async function online(q){
+ const bn=isBn(q),box=$('#onl');
+ const render=m=>{if(box){box.innerHTML=m}else{show(q,m)}};
+ render('<div class="card mut">MyMemory থেকে অনুবাদ হচ্ছে…</div>');
+ try{
+  const d=await fetchMyMemory(q);storeOnline(q,d);
+  const h=bn?\`<div class="card"><h3>অনলাইন অনুবাদ · MyMemory</h3><div class="mean">\${esc(q)} → \${esc(d.english_word)}</div><p class="mut small">মেশিন অনুবাদে ভুল থাকতে পারে। ফলটি অফলাইনে ব্যবহারের জন্য সংরক্ষণ করা হয়েছে।</p></div>\`:\`<div class="card"><h3>অনলাইন অনুবাদ · MyMemory</h3><div class="mean">\${esc(d.bangla_meanings[0]||'')}</div><p class="mut small">মেশিন অনুবাদে ভুল থাকতে পারে। ফলটি অফলাইনে ব্যবহারের জন্য সংরক্ষণ করা হয়েছে।</p></div>\`;
+  render(h);
+ }catch(e){
+  const h='<div class="card"><h3>অনলাইন অনুবাদ ব্যর্থ</h3><p class="warn">ইন্টারনেট সংযোগ বা MyMemory সার্ভারে সমস্যা হয়েছে। পরে আবার চেষ্টা করুন।</p><button class="btn g" data-online="'+esc(q)+'">আবার চেষ্টা করুন</button></div>';
+  render(h);
+ }
+}
 /* ---------- pages ---------- */
 let META={};fetch('meta.json').then(r=>r.json()).then(m=>META=m).catch(()=>{});
 async function home(){const m=META.words?META:await fetch('meta.json').then(r=>r.json()).catch(()=>({}));META=m;
@@ -315,7 +338,7 @@ const PAGES={
  gtopic(s){GR().then(g=>{const t=g[s.i];show(t.title,`<div class="card"><h2 style="margin:0">${esc(t.title_bn)}</h2><p>${esc(t.intro_bn)}</p></div>${t.sections.map(x=>`<div class="card"><h3>${esc(x.h)}</h3>${x.bn?`<p>${esc(x.bn)}</p>`:''}${(x.points||[]).map(p=>`<div>• ${esc(p)}</div>`).join('')}${(x.examples||[]).map(e=>`<div style="margin-top:8px"><div class="row"><b>${esc(e[0])}</b>${sp(e[0])}</div><div class="mut">${esc(e[1])}</div></div>`).join('')}</div>`).join('')}${(t.tips_bn||[]).length?`<div class="card"><h3>টিপস</h3>${t.tips_bn.map(x=>`<div>💡 ${esc(x)}</div>`).join('')}</div>`:''}<button class="btn a" data-gp="${s.i}" style="width:100%">অনুশীলন (১০টি MCQ)</button>`)})},
  gpractice(s){GR().then(g=>{const t=g[s.i];mcq(t.title+' · Practice',t.practice.map(q=>({q:q.q,o:q.options,a:q.options.indexOf(q.answer)>=0?q.options.indexOf(q.answer):(typeof q.answer==='number'?q.answer:'ABCD'.indexOf(String(q.answer).trim()[0])),w:q.why_bn})),'gr'+s.i)})},
  games(){show('Games',`<div class="grid"><button class="tile" data-game="en2bn"><i>🔤</i><b>English → বাংলা</b><span>সঠিক অর্থ বাছাই</span></button><button class="tile" data-game="bn2en"><i>🔡</i><b>বাংলা → English</b><span>সঠিক শব্দ বাছাই</span></button><button class="tile" data-game="scr"><i>🧩</i><b>Word Scramble</b><span>এলোমেলো অক্ষর সাজান</span></button><button class="tile" data-game="pron"><i>🔊</i><b>Listen &amp; Choose</b><span>শুনে শব্দ চিনুন</span></button></div><div class="card" style="margin-top:12px"><h3>সর্বোচ্চ স্কোর</h3>${['en2bn','bn2en','scr','pron'].map(k=>`<div class="row">${k}: <b>${LS.get('best_'+k,0)}/10</b></div>`).join('')}</div>`)},
- settings(){const as=apiState();show('Settings',`<div class="card"><div class="sw"><span>থিম</span><select class="f" id="sTheme" style="width:auto;margin:0"><option value="indigo">Indigo</option><option value="green">Emerald</option><option value="rose">Rose</option><option value="dark">Dark</option></select></div><div class="sw"><span>লেখার আকার</span><input type="range" id="sFs" min="14" max="22" value="${ST.fs}"></div><div class="sw"><span>শব্দ খুললে নিজে থেকে উচ্চারণ</span><input type="checkbox" id="sAuto" ${ST.auto?'checked':''}></div><div class="sw"><span>English সংজ্ঞা (WordNet) দেখান</span><input type="checkbox" id="sWn" ${ST.wn?'checked':''}></div></div><div class="card"><h3>Gemini AI Security</h3><p class="mut">${as&&as.hasKey?'API Key saved securely':'API Key not set'} · ৬ সংখ্যার PIN সুরক্ষা</p><button class="btn" id="apiSecurityOpen" style="width:100%">API Key &amp; PIN Settings</button></div><button class="btn" data-act="pron" style="width:100%;margin-bottom:10px">Pronunciation Settings</button><button class="btn g" data-act="clearAll" style="width:100%">ইতিহাস ও বুকমার্ক মুছুন</button>`);$('#sTheme').value=ST.theme;$('#sTheme').onchange=e=>{ST.theme=e.target.value;saveST();applyST()};$('#sFs').oninput=e=>{ST.fs=+e.target.value;saveST();applyST()};$('#sAuto').onchange=e=>{ST.auto=e.target.checked;saveST()};$('#sWn').onchange=e=>{ST.wn=e.target.checked;saveST()};$('#apiSecurityOpen').onclick=apiSecurityPage},
+ settings(){const as=apiState();show('Settings',\`<div class="card"><div class="sw"><span>থিম</span><select class="f" id="sTheme" style="width:auto;margin:0"><option value="indigo">Indigo</option><option value="green">Emerald</option><option value="rose">Rose</option><option value="dark">Dark</option></select></div><div class="sw"><span>লেখার আকার</span><input type="range" id="sFs" min="14" max="22" value="\${ST.fs}"></div><div class="sw"><span>শব্দ খুললে নিজে থেকে উচ্চারণ</span><input type="checkbox" id="sAuto" \${ST.auto?'checked':''}></div><div class="sw"><span>English সংজ্ঞা (WordNet) দেখান</span><input type="checkbox" id="sWn" \${ST.wn?'checked':''}></div></div><div class="card"><h3>Gemini AI Security</h3><p class="mut">Gemini API Key Android Keystore দিয়ে encrypt করা থাকে এবং APK-তে রাখা হয় না।</p><div class="security-status"><div>PIN protection: <b>\${as&&as.hasPin?'enabled':'not set'}</b></div><div>Gemini API key: <b>\${as&&as.hasKey?'saved (hidden)':'not set'}</b></div></div><button class="btn" id="apiSecurityOpen" style="width:100%;margin-top:12px">Open Gemini AI Security</button></div><button class="btn" data-act="pron" style="width:100%;margin-bottom:10px">Pronunciation Settings</button><button class="btn g" data-act="clearAll" style="width:100%">ইতিহাস ও বুকমার্ক মুছুন</button>\`);$('#sTheme').value=ST.theme;$('#sTheme').onchange=e=>{ST.theme=e.target.value;saveST();applyST()};$('#sFs').oninput=e=>{ST.fs=+e.target.value;saveST();applyST()};$('#sAuto').onchange=e=>{ST.auto=e.target.checked;saveST()};$('#sWn').onchange=e=>{ST.wn=e.target.checked;saveST()};$('#apiSecurityOpen').onclick=apiSecurityPage},
  themes(){PAGES.settings();toast('থিম এখান থেকে বদলান')},
  words(){const ks=Object.keys(UD);show('Add or Edit Words',`<div class="card"><h3>নতুন শব্দ যোগ করুন বা ভুল অর্থ ঠিক করুন</h3><label>English শব্দ</label><input class="f" id="uw" autocapitalize="off"><label>বাংলা অর্থ (কমা দিয়ে আলাদা করুন)</label><input class="f" id="un"><label>বাংলা উচ্চারণ (ঐচ্ছিক)</label><input class="f" id="ub"><button class="btn" id="uSave" style="width:100%">সংরক্ষণ</button></div><div class="card list"><h3>আপনার শব্দ (${ks.length})</h3>${ks.map(k=>`<div class="it"><div class="t" data-q="${esc(k)}"><b>${esc(k)}</b><span>${esc((UD[k].n||[]).join(', '))}</span></div><button class="sp" data-edit="${esc(k)}">✎</button><button class="sp" data-rmud="${esc(k)}">✕</button></div>`).join('')||'<div class="mut">এখনও কিছু নেই</div>'}</div>`);
   $('#uSave').onclick=()=>{const w=$('#uw').value.trim().toLowerCase(),n=$('#un').value.split(/[,،;]/).map(x=>x.trim()).filter(Boolean);if(!w||!n.length)return toast('শব্দ ও অর্থ দিন');UD[w]={n,b:$('#ub').value.trim()};saveUD();toast('সংরক্ষিত');PAGES.words()}},
