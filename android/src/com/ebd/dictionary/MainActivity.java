@@ -206,6 +206,22 @@ public class MainActivity extends Activity {
                 return true;
             } catch (Exception e) { return false; }
         }
+        @JavascriptInterface public boolean resetApiSecurity(String recoveryPassword) {
+            if (!verifyRecoveryInternal(recoveryPassword)) return false;
+            try {
+                KeyStore ks = KeyStore.getInstance("AndroidKeyStore");
+                ks.load(null);
+                if (ks.containsAlias(AES_ALIAS)) ks.deleteEntry(AES_ALIAS);
+                securePrefs().edit()
+                    .remove("pin_salt").remove("pin_hash")
+                    .remove("recovery_salt").remove("recovery_hash")
+                    .remove("gemini_iv").remove("gemini_cipher")
+                    .remove("pin_failures").remove("pin_lock_until")
+                    .remove("recovery_failures").remove("recovery_lock_until")
+                    .apply();
+                return true;
+            } catch (Exception e) { return false; }
+        }
         @JavascriptInterface public boolean verifyApiPin(String pin) { return verifyPinInternal(pin); }
         @JavascriptInterface public String getClipboardText() {
             try {
