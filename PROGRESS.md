@@ -166,3 +166,12 @@
 
 ### Next action
 Continue item 2: review the extracted source/build scripts and workflow for safe reproducible build readiness. Then determine a supported way to transfer the full source tree to GitHub without exposing the private keystore or losing large dictionary assets. Keep all updates in this PROGRESS.md only.
+
+
+## Repository file-storage rule confirmed by user — 2026-11-29
+- User clarified that all files newly created or modified for this project must be saved in the same GitHub repository, not only described in this journal.
+- Keep source code, app resources, scripts, tests and documentation in their appropriate folders in the repository. Do not place all source contents inside PROGRESS.md.
+- PROGRESS.md remains the single project journal / source of truth for hand-off: record each file added/changed, its repository path, why it changed, checks performed, current blockers and exact next step.
+- Before each work session or new chat, fetch and read the live PROGRESS.md and inspect the live repository state. At the end of each meaningful session, update this same file.
+- Never upload private signing keystores, passwords, API keys, PINs, recovery credentials or credential-bearing documents. Keep original keystore private.
+- The user expects all safe project files created or modified during this update to be committed to this repository; do not claim a file was saved unless a successful GitHub commit is confirmed.
