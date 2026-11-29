@@ -103,3 +103,9 @@ h2.sec{font-size:18px;margin:16px 0 8px}
 .net-status.online{background:#166534;color:#dcfce7}
 .net-status.offline{background:#4b5563;color:#f3f4f6}
 @media(max-width:390px){.net-status{padding:4px 5px;font-size:9px}#bar{gap:4px}#bar h1{font-size:17px}}
+
+/* Gemini AI Security controls */
+.btn.outline{background:transparent;color:var(--pri);border:1.5px solid var(--pri);margin:4px 0}
+[data-theme=dark] .btn.outline{color:#dce2ff;border-color:#8d9be8}
+.security-status{display:grid;gap:7px;background:var(--chip);border-radius:12px;padding:12px 14px;font-size:14px}
+.security-status b{font-weight:700}
