@@ -31,7 +31,7 @@ done
 
 B="$S/build"
 rm -rf "$B"
-mkdir -p "$B/classes" "$B/res" "$B/assets/www"
+mkdir -p "$B/classes" "$B/dex" "$B/res" "$B/assets/www"
 
 cp -R "$S/android/res/." "$B/res/"
 for density in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
