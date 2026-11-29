@@ -2,13 +2,6 @@ name: Android release build
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'android/**'
-      - 'assets/**'
-      - 'www/**'
-      - 'scripts/build.sh'
-      - '.github/workflows/android-release.yml'
 
 permissions:
   contents: read
@@ -24,6 +17,15 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
+      - name: Verify complete source tree
+        run: |
+          test -f scripts/build.sh
+          test -f android/src/com/ebd/dictionary/MainActivity.java
+          test -f android/AndroidManifest.xml
+          test -f www/index.html
+          test -f www/app.js
+          test -d assets/res
+
       - name: Set up Java
         uses: actions/setup-java@v4
         with:
@@ -38,22 +40,22 @@ jobs:
           sdkmanager --install 'platforms;android-35' 'build-tools;35.0.0'
           yes | sdkmanager --licenses >/dev/null
 
-      - name: Check source and private signing credentials
+      - name: Prepare original signing key outside repository
         env:
           KEYSTORE_B64: ${{ secrets.EBD_KEYSTORE_BASE64 }}
           KEYSTORE_PASS: ${{ secrets.EBD_KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.EBD_KEY_ALIAS }}
           KEY_PASS: ${{ secrets.EBD_KEY_PASSWORD }}
         run: |
-          test -f scripts/build.sh || { echo 'Full Android source tree is not present in this repository yet.'; exit 1; }
-          test -f android/src/com/ebd/dictionary/MainActivity.java
-          test -n "$KEYSTORE_B64" || { echo 'Missing EBD_KEYSTORE_BASE64 repository secret.'; exit 1; }
-          test -n "$KEYSTORE_PASS" || { echo 'Missing EBD_KEYSTORE_PASSWORD repository secret.'; exit 1; }
-          mkdir -p .private-build
-          printf '%s' "$KEYSTORE_B64" | base64 --decode > .private-build/ebd.keystore
-          echo "KEYSTORE=$PWD/.private-build/ebd.keystore" >> "$GITHUB_ENV"
+          test -n "$KEYSTORE_B64" || { echo 'Missing EBD_KEYSTORE_BASE64 secret'; exit 1; }
+          test -n "$KEYSTORE_PASS" || { echo 'Missing EBD_KEYSTORE_PASSWORD secret'; exit 1; }
+          test -n "$KEY_ALIAS" || { echo 'Missing EBD_KEY_ALIAS secret'; exit 1; }
+          KEY_FILE="$RUNNER_TEMP/ebd-original.keystore"
+          printf '%s' "$KEYSTORE_B64" | base64 --decode > "$KEY_FILE"
+          chmod 600 "$KEY_FILE"
+          echo "KEYSTORE=$KEY_FILE" >> "$GITHUB_ENV"
           echo "KEYSTORE_PASS=$KEYSTORE_PASS" >> "$GITHUB_ENV"
-          echo "KEY_ALIAS=${KEY_ALIAS:-ebd}" >> "$GITHUB_ENV"
+          echo "KEY_ALIAS=$KEY_ALIAS" >> "$GITHUB_ENV"
           echo "KEY_PASS=${KEY_PASS:-$KEYSTORE_PASS}" >> "$GITHUB_ENV"
 
       - name: Build and sign APK
