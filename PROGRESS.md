@@ -96,3 +96,61 @@
 - Reconfirmed the existing signing key and any APK are not present in the currently mounted workspace (`/mnt/data` contains the v3 source ZIP only). A new signing key must not be substituted because it would break update compatibility with the installed app.
 - Release workflow and README now describe the secure GitHub Actions build path. The workflow intentionally stops until the full Android source tree is in the repository and the original private signing credentials are configured as repository Actions secrets.
 - No repeated interim test cycle was run, per user instruction. The consolidated final verification remains reserved for the final APK build.
+---
+
+## MASTER CONTINUATION RULE — SINGLE SOURCE OF TRUTH (2026-11-29)
+
+**This section is the permanent hand-off instruction for every future chat and work session.**
+
+### Required start procedure — do this before changing anything
+1. Open this repository: https://github.com/alamin999bd/English-and-Bangla-Dictionary-APK-Update
+2. Read this entire PROGRESS.md from top to bottom, including the latest dated session at the end. Do not rely on chat memory, a previous assistant reply, or assumptions.
+3. Inspect the live repository's current branch/commit and relevant source files before editing. Treat the current GitHub state as authoritative for what is actually saved.
+4. Check the latest uploaded source archive and private signing-key availability in the active workspace. Do not assume a file from an older chat is still mounted.
+5. Resume from the first unfinished item in the latest Remaining work / Next action section. Do not redo completed work or repeat the same interim tests unless a change makes them necessary.
+
+### Single-file project journal rule
+- Keep the complete running work log, decisions, requirements, file changes, test evidence, blockers, build status, signing status, and exact next action in this PROGRESS.md file only.
+- At the end of every meaningful work session, update this same file on GitHub before stopping. Append a dated entry; do not create another progress/checkpoint/journal file.
+- When updating it, preserve all earlier entries. Fetch the current file and its current blob SHA first, then update it; never overwrite unseen newer work.
+- If the user starts a new chat, says “নতুন চ্যাটে যাই”, asks to continue, or the assistant is unsure what was done, first read this GitHub file and follow its latest instructions. Do not ask the user to repeat requirements already recorded here.
+- If GitHub cannot be reached, say so clearly and do not pretend the checkpoint was read or saved.
+
+### Permanent user requirements
+- User is phone-only and non-coder. Explain only the action the user actually needs to take; do not assign computer-only steps to them.
+- Preserve the existing app and its current features/data/design. Do not recreate from scratch or silently remove functionality.
+- Avoid repeated test cycles that waste time. Perform one consolidated final verification immediately before final APK delivery, except for targeted checks needed to verify a specific code change.
+- Final delivery must include both the signed update APK and the complete maintainable source ZIP. Do not send repeated interim source-ZIP links.
+- Never claim a build, test, signature check, upload, or phone installation succeeded unless there is direct evidence in the current session or GitHub Actions run.
+- Never fabricate an APK/download URL. If blocked, record the exact blocker and next actionable step here.
+
+### Security and signing rules
+- The original signing keystore is private. Never commit it, encode it into a public text file, expose its password/alias, or place it in the public source ZIP.
+- Never generate or substitute a new signing key: the installed app update must use the original signing identity.
+- Keep API keys, PINs, Recovery Passwords and credential-bearing documents out of GitHub.
+- The keystore supplied by the user is a sensitive signing credential; use it only in a secure build process and do not print its contents or secrets in chat.
+
+### Current-session file receipt (2026-11-29)
+- User re-uploaded the source archive; it is currently mounted at /mnt/data/English-Bangla-Dictionary-Hybrid-Source-v3.zip. ZIP integrity check passed (215 entries); SHA-256: d5b8cfdbbc5ef84e7b61fde4572b91c83089405c5a3a3c9ad906f2fb19be8eaa.
+- User also re-uploaded the original signing keystore; it is currently mounted at /mnt/data/ebd(1).keystore. Do not publish or print its contents. Its presence in this session does not mean it has been uploaded to GitHub; it must remain private.
+- The source ZIP and keystore are available in the current execution workspace, unlike the preceding session where the workspace was empty. Reinspect and extract/audit the archive before build work; do not rely solely on the historical audit notes.
+
+### Latest confirmed state at this checkpoint
+- The GitHub repository currently has documentation and a GitHub Actions workflow, but the complete Android source tree/assets have not yet been committed to GitHub.
+- Existing source archive is available in the current workspace and has passed ZIP integrity verification.
+- The original keystore file is available in the current workspace. Its password/alias still must be handled privately and must not be guessed or recorded in this public file.
+- No updated APK has yet been compiled, signed, signature-verified, installed, or tested on the Samsung Galaxy M12.
+- GitHub Actions release workflow exists but has not completed a build. It requires the complete safe source tree in the repository and private Actions secrets for the original signing keystore.
+
+### Remaining work — execute in this order
+1. Extract the current v3 source ZIP into a clean workspace; inspect its actual contents and verify it contains no keystore, API key, passwords, credential-bearing PDF, APK, or unrelated private files.
+2. Review the existing source/build scripts and workflow against the actual extracted files. Preserve existing project structure and all dictionary assets.
+3. Commit the complete safe source tree and assets to this repository. Do not commit the keystore or any secrets. Keep this PROGRESS.md updated in the same commit/session.
+4. Configure the original keystore as private GitHub Actions secrets only if the correct password and alias are securely available; never guess them. If not, record the exact blocker and use a secure supported signing path.
+5. Run one consolidated release build using the original signing identity.
+6. Verify the APK exists, package is com.ebd.dictionary, version is correct, and signing certificate matches the original installed app. Retain build logs/evidence without exposing secrets.
+7. Perform the consolidated feature and online/offline/security checks. Clearly separate automated checks from real-device checks; do not claim Samsung Galaxy M12 testing unless actually performed on that device.
+8. Produce the final signed APK and complete source ZIP together, verify both files, and then provide their real download links.
+9. Append the final build/test/delivery evidence and any remaining limitations to this same PROGRESS.md.
+
+**Next action on resume:** Start at item 1 above using the currently uploaded v3 ZIP and private keystore. First re-read this file from GitHub, then inspect the archive and proceed in order.
