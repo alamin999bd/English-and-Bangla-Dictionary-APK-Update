@@ -111,27 +111,58 @@ function viewApiKeyModal(pin){
  $('#revealedApiKey').value=key;const clear=()=>{const el=$('#revealedApiKey');if(el){el.value='';$('#modal').hidden=true}};$('#hideRevealedKey').onclick=clear;setTimeout(clear,15000);
 }
 function renderGeminiResult(q,d){
- const en=d.english_word||q,bn=(d.bangla_meanings||[]),mean=(isBn(q)?bn:d.bangla_meanings||[]);
- let h=`<div class="card"><div class="row"><h2 class="word">${esc(en)}</h2>${sp(en)}<span class="badge w">${d.source==='MyMemory'?'MyMemory · মেশিন অনুবাদ':'Gemini AI · যাচাই করুন'}</span></div><div class="row" style="margin:6px 0">${d.ipa?`<span class="ipa">/${esc(d.ipa)}/</span>`:''}${d.bangla_pronunciation?`<span class="chip">${esc(d.bangla_pronunciation)}</span>`:''}</div><h3>বাংলা অর্থ</h3>${bn.map(x=>`<div class="mean">• ${esc(x)}</div>`).join('')||'<div class="mut">অর্থ পাওয়া যায়নি</div>'}<h3>English meaning</h3>${(d.english_meanings||[]).map(x=>`<div class="mean">• ${esc(x)}</div>`).join('')||'<div class="mut">Meaning not available</div>'}</div>`;
+ const en=d.english_word||q,bn=(d.bangla_meanings||[]);
+ const tag=d.source==='MyMemory'?'MyMemory · মেশিন অনুবাদ':'Gemini AI · AI-তৈরি';
+ let h=`<div class="card"><div class="row"><h2 class="word">${esc(en)}</h2>${sp(en)}<span class="badge w">${tag}</span></div><div class="row" style="margin:6px 0">${d.ipa?`<span class="ipa">/${esc(d.ipa)}/</span>`:''}${d.bangla_pronunciation?`<span class="chip">${esc(d.bangla_pronunciation)}</span>`:''}</div><h3>বাংলা অর্থ</h3>${bn.map(x=>`<div class="mean">• ${esc(x)}</div>`).join('')||'<div class="mut">এই উৎসে বাংলা অর্থ পাওয়া যায়নি।</div>'}<h3>English meaning</h3>${(d.english_meanings||[]).map(x=>`<div class="mean">• ${esc(x)}</div>`).join('')||'<div class="mut">এই উৎসে English definition পাওয়া যায়নি।</div>'}${d.note?`<p class="mut small">${esc(d.note)}</p>`:''}${d.source==='Gemini'&&d.confidence==='low'?'<p class="warn small">এই ফলের নির্ভরযোগ্যতা কম—ব্যবহারের আগে যাচাই করুন।</p>':''}</div>`;
  if(d.examples&&d.examples.length)h+=`<div class="card"><h3>Examples · উদাহরণ</h3>${d.examples.slice(0,3).map(x=>`<div class="ex">${esc(x)}</div>`).join('')}</div>`;
- h+='<p class="mut small">AI-এর তৈরি তথ্য ভুল হতে পারে। গুরুত্বপূর্ণ ক্ষেত্রে নির্ভরযোগ্য অভিধান দিয়ে যাচাই করুন।</p>';
+ h+='<p class="mut small">AI বা মেশিন অনুবাদে ভুল থাকতে পারে। IPA/উচ্চারণ ফাঁকা থাকলে এই উৎসে নির্ভরযোগ্য উচ্চারণ পাওয়া যায়নি—অর্থ পাওয়া যায়নি, এমন নয়।</p>';
  show(en,h);curWord=en;
 }
 async function geminiLookup(q,key){
- const prompt=`You are a cautious bilingual English-Bangla dictionary editor. Interpret ONLY this exact query: ${JSON.stringify(q)}. Detect the query language. For English, identify only the exact English headword. For Bangla, give natural English equivalents. Never silently correct spelling or guess. Do not invent meanings, examples or pronunciation. If uncertain, return empty english_word and a short uncertainty note in both meaning arrays. Return only JSON with keys english_word, english_meanings, bangla_meanings, ipa, bangla_pronunciation, examples.`;
- const models=['gemini-3.8-flash','gemini-2.5-flash','gemini-2.0-flash'];
+ const prompt=`Act as a careful professional English-Bangla dictionary editor. The exact user query is: ${JSON.stringify(q)}.
+Rules:
+- Detect whether the query is English or Bangla. Answer for the exact query; never silently change spelling or substitute a different word.
+- For a single English word, give its correct standard Bangla meanings (include common senses, max 8), a reliable IPA pronunciation and Bangla-script pronunciation when known. Give concise English definitions too.
+- For a Bangla word, give the most natural English equivalent(s), and explain the Bangla word briefly in English when useful.
+- For a sentence or phrase, translate the whole expression naturally, not word-by-word. Put the natural translation in the relevant meaning array.
+- For rare, archaic, technical, regional or ambiguous words, state uncertainty in note and use confidence=low or medium. Do not invent a definition, IPA, Bangla pronunciation or examples. Empty strings/arrays are correct when information is not reliable.
+- Do not say a word does not exist merely because it is uncommon. Do not confuse a similar-looking word with the exact query.
+Return only JSON matching the supplied schema.`;
+ const schema={type:"OBJECT",properties:{
+  english_word:{type:"STRING"},
+  english_meanings:{type:"ARRAY",items:{type:"STRING"}},
+  bangla_meanings:{type:"ARRAY",items:{type:"STRING"}},
+  ipa:{type:"STRING"},
+  bangla_pronunciation:{type:"STRING"},
+  examples:{type:"ARRAY",items:{type:"STRING"}},
+  confidence:{type:"STRING",enum:["high","medium","low"]},
+  note:{type:"STRING"}
+ },required:["english_word","english_meanings","bangla_meanings","ipa","bangla_pronunciation","examples","confidence","note"],propertyOrdering:["english_word","english_meanings","bangla_meanings","ipa","bangla_pronunciation","examples","confidence","note"]};
+ const models=['gemini-3.8-flash','gemini-3.6-flash','gemini-3.5-flash','gemini-3.5-flash-lite'];
  let last=null;
  for(const model of models){
   for(let attempt=0;attempt<2;attempt++){
+   const controller=window.AbortController?new AbortController():null;
+   const timer=controller?setTimeout(()=>controller.abort(),30000):null;
    try{
-    const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{temperature:0.1,maxOutputTokens:700,responseMimeType:'application/json'}})});
+    const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},signal:controller?controller.signal:undefined,body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{temperature:0.15,maxOutputTokens:1600,responseMimeType:'application/json',responseSchema:schema,thinkingConfig:{thinkingLevel:'LOW'}}})});
     if(!response.ok){const er=await response.json().catch(()=>({}));const msg=er.error&&er.error.message||('HTTP '+response.status);const err=new Error(msg);err.status=response.status;throw err}
-    const j=await response.json(),txt=j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts&&j.candidates[0].content.parts.map(x=>x.text||'').join('');
-    if(!txt)throw new Error('Gemini কোনো ফল দেয়নি');
-    const clean=txt.replace(/^\s*[\x60]{3}(?:json)?/i,'').replace(/[\x60]{3}\s*$/,'').trim(),d=JSON.parse(clean);
+    const j=await response.json(),candidate=j.candidates&&j.candidates[0],txt=candidate&&candidate.content&&candidate.content.parts&&candidate.content.parts.map(x=>x.text||'').join('');
+    if(!txt)throw new Error('Gemini কোনো ফল দেয়নি বা উত্তর অসম্পূর্ণ');
+    const clean=txt.replace(/^\s*`{3}(?:json)?/i,'').replace(/`{3}\s*$/,'').trim(),d=JSON.parse(clean);
     if(typeof d.english_word!=='string'||!Array.isArray(d.bangla_meanings)||!Array.isArray(d.english_meanings))throw new Error('ফলাফলের ফরম্যাট সঠিক নয়');
-    d.examples=Array.isArray(d.examples)?d.examples.slice(0,3):[];d.source='Gemini';return d;
-   }catch(e){last=e;const transient=e.status===429||e.status===500||e.status===502||e.status===503||/high demand|busy|overload|resource exhausted|temporarily unavailable/i.test(String(e.message||e));if(!transient)break;if(attempt===0)await new Promise(r=>setTimeout(r,900))}
+    d.ipa=typeof d.ipa==='string'?d.ipa:'';d.bangla_pronunciation=typeof d.bangla_pronunciation==='string'?d.bangla_pronunciation:'';
+    d.examples=Array.isArray(d.examples)?d.examples.filter(x=>typeof x==='string').slice(0,3):[];
+    d.bangla_meanings=d.bangla_meanings.filter(x=>typeof x==='string'&&x.trim()).slice(0,8);
+    d.english_meanings=d.english_meanings.filter(x=>typeof x==='string'&&x.trim()).slice(0,8);
+    d.confidence=['high','medium','low'].includes(d.confidence)?d.confidence:'medium';d.note=typeof d.note==='string'?d.note:'';
+    d.source='Gemini';return d;
+   }catch(e){
+    last=e;
+    const transient=e.name==='AbortError'||e.status===408||e.status===429||e.status===500||e.status===502||e.status===503||e.status===504||/high demand|busy|overload|resource exhausted|temporarily unavailable|timeout|timed out/i.test(String(e.message||''));
+    if(!transient)break;
+    if(attempt===0)await new Promise(r=>setTimeout(r,1200));
+   }finally{if(timer)clearTimeout(timer)}
   }
  }
  throw last||new Error('Gemini এখন সাড়া দিচ্ছে না');
@@ -146,23 +177,31 @@ async function fetchMyMemory(q){
 }
 async function runGeminiSearch(q,key){
  $('#modal').hidden=true;show(q,'<div class="card mut">অনলাইনে খোঁজা হচ্ছে…</div>');
- try{const d=await geminiLookup(q,key);storeOnline(q,d);renderGeminiResult(q,d)}
- catch(e){
-  try{const d=await fetchMyMemory(q);storeOnline(q,d);renderGeminiResult(q,d);toast('Gemini ব্যস্ত ছিল — MyMemory থেকে অনুবাদ দেখানো হয়েছে')}
-  catch(f){show(q,`<div class="card"><h3>অনলাইন সার্চ এখন ব্যর্থ</h3><p class="warn">Gemini সাময়িকভাবে ব্যস্ত এবং MyMemory থেকেও ফল পাওয়া যায়নি। কিছুক্ষণ পর আবার চেষ্টা করুন।</p><button class="btn g" data-online="${esc(q)}">MyMemory আবার চেষ্টা করুন</button></div>`)}
+ try{
+  const d=await geminiLookup(q,key);
+  const useful=isBn(q)?!!(d.english_word&&d.english_word.trim()):d.bangla_meanings.length>0;
+  if(!useful)throw new Error('Gemini নির্ভরযোগ্য অর্থ দিতে পারেনি');
+  storeOnline(q,d);renderGeminiResult(q,d);
+ }catch(e){
+  try{
+   const d=await fetchMyMemory(q);
+   if(isBn(q)){if(!d.english_word||d.english_word===q)throw new Error('অনুবাদ মেলেনি')}
+   else if(!d.bangla_meanings||!d.bangla_meanings.length)throw new Error('অনুবাদ মেলেনি');
+   storeOnline(q,d);renderGeminiResult(q,d);toast('Gemini থেকে নিশ্চিত ফল পাওয়া যায়নি — বিকল্প অনুবাদ দেখানো হয়েছে');
+  }catch(f){
+   show(q,`<div class="card"><h3>নির্ভরযোগ্য ফল পাওয়া যায়নি</h3><p class="warn">Gemini ও বিকল্প অনুবাদ—কোনোটিই এই মুহূর্তে নিশ্চিত অর্থ দিতে পারেনি। শব্দের বানান যাচাই করুন অথবা কিছুক্ষণ পর আবার চেষ্টা করুন।</p><button class="btn" data-ai-search="${esc(q)}">আবার Gemini দিয়ে খুঁজুন</button> <button class="btn g" data-online="${esc(q)}">বিকল্প অনুবাদ আবার চেষ্টা করুন</button></div>`);
+  }
  }
 }
 async function askGemini(q){
- if(!networkOnline)return toast('ইন্টারনেট সংযোগ নেই — Offline mode');
- const s=apiState();if(!s||!s.hasKey){modal(`<h2>Gemini API Key</h2><p class="mut">Gemini দিয়ে নতুন শব্দ খুঁজতে আগে Settings থেকে API Key যোগ করুন।</p><button class="btn" id="openApiSettings">Open API Security</button><button class="btn g" data-close="1">Close</button>`);$('#openApiSettings').onclick=()=>apiSecurityPage();return}
- if(GEMINI_SESSION_KEY)return runGeminiSearch(q,GEMINI_SESSION_KEY);
- show(q,'<div class="card mut">Gemini ব্যবহার করতে PIN একবার দিন। PIN দেওয়ার পর সার্চ শুরু হবে…</div>');
- modal(`<h2>Gemini Search Unlock</h2><p class="mut">অ্যাপ চালু থাকা অবস্থায় Gemini ব্যবহার করতে PIN একবার দিন। এরপর সার্চে আর PIN লাগবে না।</p><label>৬ সংখ্যার PIN</label><input class="f" id="gemSearchPin" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="gemSearchGo" style="width:100%;margin-top:8px">Unlock &amp; Search</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
- $('#gemSearchGo').onclick=async()=>{
-  const p=$('#gemSearchPin').value.trim();if(!/^\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
-  const key=A.getGeminiApiKey(p);if(!key)return toast('API Key পাওয়া যায়নি');
-  GEMINI_SESSION_KEY=key;await runGeminiSearch(q,key);
- };
+ if(!networkOnline){show(q,'<div class="card"><h3>ইন্টারনেট সংযোগ নেই</h3><p class="mut">অনলাইন ফল পেতে ইন্টারনেট চালু করে আবার চেষ্টা করুন।</p></div>');return}
+ const s=apiState();
+ if(!s||!s.hasKey){show(q,'<div class="card"><h3>Gemini API Key সেট করা নেই</h3><p class="mut">Settings → Gemini AI Security থেকে API Key যোগ করুন। সার্চ করার সময় কোনো PIN বা পাসওয়ার্ড চাওয়া হবে না।</p></div>');return}
+ if(!GEMINI_SESSION_KEY){
+  try{GEMINI_SESSION_KEY=A&&A.getGeminiApiKeyForSearch?A.getGeminiApiKeyForSearch():null}catch(e){GEMINI_SESSION_KEY=null}
+ }
+ if(!GEMINI_SESSION_KEY){show(q,'<div class="card"><h3>API Key পড়া যাচ্ছে না</h3><p class="warn">Settings থেকে Gemini API Key পুনরায় সংরক্ষণ করুন। সার্চে PIN চাওয়া হবে না।</p></div>');return}
+ return runGeminiSearch(q,GEMINI_SESSION_KEY);
 }
 /* ---------- data ---------- */
 const cache={};
