@@ -17,7 +17,7 @@ English ↔ Bangla search, offline dictionary, pronunciation, voice input, OCR, 
 - Use Gemini for terms missing from local data, with a six-digit PIN gate.
 - Keep the existing MyMemory translation option.
 - Cache Gemini results for later offline use.
-- Encrypt the Gemini API key using Android Keystore AES-GCM; never store it in WebView localStorage or app backup JSON.
+- Encrypt the Gemini API key using Android Keystore AES-GCM; never store it in WebView localStorage or manual app backup JSON.\n- Require a six-digit PIN for API-key access, with a separate Recovery Password for PIN changes/resets. API-key reveal asks for PIN again and clears the display after 15 seconds. Android Auto Backup is disabled.
 
 ## Security
 See `SECURITY_NOTES.md`. The public repository must not contain the signing keystore, API key, PIN, passwords or the original credential-bearing project PDF.
