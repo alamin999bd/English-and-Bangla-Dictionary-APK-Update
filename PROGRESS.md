@@ -210,3 +210,9 @@ Find a supported way to transfer the complete safe source tree and all dictionar
 
 ### Next action
 - Continue investigating a supported transfer route for the complete safe source tree to GitHub. Separately, obtain the original keystore password and alias only if they are not already recorded in the user's private materials; do not request a new keystore. Once source is in the repo and signing credentials are available, configure GitHub Actions secrets privately, run the one consolidated release build, verify signing identity, and deliver signed APK plus complete source ZIP together.
+
+
+## Build-script synchronization — 2026-11-29
+- Compared the live GitHub `scripts/build.sh` with the extracted source working copy. The live repository version includes a required intermediate JAR creation step before D8; the local extracted copy was older and passed a classes directory directly to D8.
+- Synchronized the local working copy's `scripts/build.sh` to the current GitHub version, including `jar --create ...` and D8 input via `classes.jar`. `bash -n` passes after synchronization.
+- No GitHub script change was needed because the live repository already contains the corrected JAR/D8 flow. No APK build was attempted because Android SDK/build-tools are absent.
