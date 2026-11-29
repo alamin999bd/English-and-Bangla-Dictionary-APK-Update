@@ -239,6 +239,11 @@ public class MainActivity extends Activity {
             if (key.length() < 10 || key.length() > 512) return false;
             return saveEncryptedApiKey(key);
         }
+        // Search reads the locally encrypted key without prompting for PIN on every lookup.
+        // The key remains encrypted at rest with Android Keystore AES-GCM.
+        @JavascriptInterface public String getGeminiApiKeyForSearch() {
+            return readEncryptedApiKey();
+        }
         @JavascriptInterface public String getGeminiApiKey(String pin) {
             if (!verifyPinInternal(pin)) return null;
             return readEncryptedApiKey();
