@@ -248,3 +248,15 @@ Find a supported way to transfer the complete safe source tree and all dictionar
 
 ### Next action
 - Resume only when a supported binary file-transfer route or GitHub workflow-dispatch capability is available. Then transfer the complete safe source tree (excluding the private keystore), configure original signing secrets only after the correct private credentials are confirmed, and run the single consolidated final release build and verification. Keep APK and complete source ZIP as one final delivery.
+
+
+## Transfer-route investigation — 2026-11-29
+- Re-read the live PROGRESS.md before continuing. Current blob SHA before this entry: 15690d288838b89f86096cbb273cca4e0cbb6926.
+- Searched the currently available connected actions for a binary/file upload route, cloud-drive connector, GitHub release-asset upload, and workflow-dispatch action.
+- Result: no usable Drive/Dropbox/OneDrive upload connector, no GitHub local-file/binary upload action, no release-asset upload action, and no workflow-dispatch action are available in this session. GitHub text/blob/tree operations remain available, but the functions runtime cannot read the mounted local source ZIP or expanded workspace.
+- Gmail attachment actions are not a solution: they do not expose the mounted file bytes to the connector runtime, and the attachment limit is 25 MB, below the 45 MB source archive.
+- Therefore no alternate transfer route was established. No source files were partially uploaded, no APK build was triggered, and no test/build success is claimed. The original keystore remains private and untouched.
+- No app source files were changed and no repeated test cycle was run.
+
+### Next action
+- Continue only when a real file-transfer route becomes available that can access the existing source archive without requiring the user to repeat the failed phone file-picker upload. Then transfer the complete safe source tree, configure original signing credentials privately only when their correct values are confirmed, and run the single consolidated final release build/verification. Deliver the signed APK and complete source ZIP together.
