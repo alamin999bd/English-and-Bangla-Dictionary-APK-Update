@@ -53,12 +53,14 @@ jar --create --file "$B/classes.jar" -C "$B/classes" .
 "$D8" --lib "$ANDROID_JAR" --min-api "$MIN_API" \
   --output "$B/dex" "$B/classes.jar"
 [[ -f "$B/dex/classes.dex" ]] || { echo "D8 did not produce classes.dex" >&2; exit 1; }
+cp "$B/dex/classes.dex" "$B/classes.dex"
 
 "$AAPT" package -f \
   -M "$S/android/AndroidManifest.xml" \
   -S "$B/res" -A "$B/assets" \
   -I "$ANDROID_JAR" -F "$B/app.unsigned.apk"
-(cd "$B" && "$AAPT" add app.unsigned.apk dex/classes.dex >/dev/null)
+# classes.dex must be at the APK root, not in a nested folder.
+(cd "$B" && "$AAPT" add app.unsigned.apk classes.dex >/dev/null)
 "$ZIPALIGN" -f -p 4 "$B/app.unsigned.apk" "$B/app.aligned.apk"
 
 # Secrets are passed only through environment variables; never echo them.
