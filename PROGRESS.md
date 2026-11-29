@@ -88,3 +88,11 @@
 - Improved the API Key `Paste from Clipboard` button in the local working source: a native Android ClipboardManager bridge is now attempted first, with Web Clipboard API and manual paste as fallbacks. This avoids depending only on WebView clipboard permission behavior.
 - Added a GitHub Actions Android release workflow template to the local source. It installs Android API 35/build-tools 35 and builds/signs only when the full source tree is present and the original private signing key is provided as GitHub Actions secrets. The keystore is decoded only into the runner's temporary workspace and is not committed.
 - Remaining blockers: the full source tree is not yet present in this GitHub repository; this environment has no Android SDK/build-tools; and the original private signing keystore is not in the currently mounted upload/workspace. No APK can be responsibly built or signed yet. Do not generate a replacement signing key because it would not update the user's existing installation.
+
+
+## API integration and release-path review — 2026-11-29
+- Reviewed the live Gemini request implementation and confirmed it targets `gemini-3.8-flash` with the `x-goog-api-key` request header and `generateContent` endpoint; Google’s current developer pricing/model documentation lists this model. The app does not ship with a developer API key; the owner enters their own key through PIN-gated Settings.
+- Reviewed Android clipboard bridge: the API-key paste action first reads Android `ClipboardManager`, then falls back to the Web Clipboard API and manual input.
+- Reconfirmed the existing signing key and any APK are not present in the currently mounted workspace (`/mnt/data` contains the v3 source ZIP only). A new signing key must not be substituted because it would break update compatibility with the installed app.
+- Release workflow and README now describe the secure GitHub Actions build path. The workflow intentionally stops until the full Android source tree is in the repository and the original private signing credentials are configured as repository Actions secrets.
+- No repeated interim test cycle was run, per user instruction. The consolidated final verification remains reserved for the final APK build.
