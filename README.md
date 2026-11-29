@@ -1,32 +1,56 @@
 # English & Bangla Dictionary
 
-Android project: `com.ebd.dictionary`.
+Android app project: `com.ebd.dictionary`.
 
 ## Project rules
 - Preserve the existing design, navigation, dictionary data and all current features.
 - Keep the existing package name and sign updates with the original private keystore.
-- Do not commit API keys, signing keystores, passwords or credential-bearing PDFs.
-- Read `PROGRESS.md` before continuing work.
+- Never commit API keys, signing keystores, passwords, PINs, recovery credentials or credential-bearing documents.
+- Read the entire `PROGRESS.md` before every work session and update that same journal after meaningful work.
 
 ## Existing features to preserve
 English ↔ Bangla search, offline dictionary, pronunciation, voice input, OCR, bookmarks, history, Grammar (13 topics), Phrasebook, four games, Word of the Day, themes, user-added words, backup/restore and existing menus/settings.
 
-## Hybrid update plan
-- Display `Online` or `Offline` based on connectivity checks.
-- Search the local dictionary first.
-- Use Gemini for terms missing from local data, with a six-digit PIN gate.
-- Keep the existing MyMemory translation option.
-- Cache Gemini results for later offline use.
-- Encrypt the Gemini API key using Android Keystore AES-GCM; never store it in WebView localStorage or manual app backup JSON.\n- Require a six-digit PIN for API-key access, with a separate Recovery Password for PIN changes/resets. API-key reveal asks for PIN again and clears the display after 15 seconds. Android Auto Backup is disabled.
+## Hybrid update requirements
+- Display `Online` or `Offline` based on a validated internet connectivity check.
+- Search the bundled local dictionary first.
+- Use Gemini only for terms missing from local data and only when internet is available.
+- Keep the existing MyMemory online translation option.
+- Cache Gemini results for later offline access; do not claim live AI requests work offline.
+- Encrypt the Gemini API key using Android Keystore AES-GCM.
+- Require a six-digit PIN before viewing, replacing or removing the API key.
+- Require a separate Recovery Password for PIN changes/resets.
+- Clear a revealed API key from the display after 15 seconds.
+- Keep Android Auto Backup disabled for secure preferences.
 
 ## Security
-See `SECURITY_NOTES.md`. The public repository must not contain the signing keystore, API key, PIN, passwords or the original credential-bearing project PDF.
+See `SECURITY_NOTES.md`. The public repository must never contain the signing keystore, API key, PIN, Recovery Password, passwords or credential-bearing project PDF. The original signing identity is required for an in-place app update; do not generate a replacement key.
 
-## Build
-The update must use the original signing keystore, kept outside this public repository. Supply `KEYSTORE_PASS` and optionally `KEY_PASS`, `KEYSTORE`, and `KEY_ALIAS` as secure environment variables before running `scripts/build.sh`. Required tools include Android API 23 `android.jar`, `aapt`, `dalvik-exchange`, `zipalign`, and `apksigner`.
+## Build requirements
+The maintained build script is `scripts/build.sh`. It uses:
+- JDK 17 (`javac` and `jar`)
+- Android SDK platform `android-35` (or a compatible installed platform)
+- Android build-tools `35.0.0` (`aapt`, `d8`, `zipalign`, `apksigner`)
+
+Set `ANDROID_SDK_ROOT` (or `ANDROID_HOME`), `KEYSTORE`, `KEYSTORE_PASS`, `KEY_ALIAS`, and optionally `KEY_PASS` as secure environment variables. The script requires the original private keystore and will not generate a new one.
+
+Example:
+
+```bash
+bash scripts/build.sh /path/to/EBD_project
+```
+
+## GitHub Actions release workflow
+`.github/workflows/android-release.yml` is a manual-only workflow. Once the complete safe source tree is committed, it can build a signed APK using repository Actions secrets:
+- `EBD_KEYSTORE_BASE64`: base64-encoded original keystore
+- `EBD_KEYSTORE_PASSWORD`
+- `EBD_KEY_ALIAS`
+- `EBD_KEY_PASSWORD`
+
+The workflow writes the decoded keystore to the runner's temporary directory, outside the checked-out repository, and uploads the signed APK as a short-retention artifact. It must not be run until the complete source tree is present and the correct original signing credentials are configured.
+
+## Current repository completeness
+The repository is being populated from the user's supplied source archive. Check `PROGRESS.md` for the exact committed paths, missing source/assets, build status and next action. Do not assume the source archive has been fully uploaded until the journal records a verified commit.
 
 ## Licensing
-Review third-party dictionary and OCR licenses before redistribution. The project notes identify GPL-3.0 dictionary data; comply with applicable source-distribution obligations.
-
-## Secure GitHub Actions build template
-A workflow template is available at `.github/workflows/android-release.yml`. After the complete Android source tree is committed, it can build a signed APK using repository Actions secrets: `EBD_KEYSTORE_BASE64` (original keystore encoded as base64), `EBD_KEYSTORE_PASSWORD`, `EBD_KEY_ALIAS`, and `EBD_KEY_PASSWORD`. The workflow decodes the keystore only in the runner's temporary workspace and uploads the signed APK as a short-retention Actions artifact. It stops if the source tree or private signing secrets are missing. Never commit the keystore or passwords. A replacement key will not match an existing installation's signing certificate.
+Review third-party dictionary and OCR licenses before redistribution. The source notes identify GPL-3.0 dictionary data; comply with applicable source-distribution obligations.
