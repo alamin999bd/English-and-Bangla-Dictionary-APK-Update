@@ -87,11 +87,11 @@ function apiManageModal(pin){
  const s=apiState()||{};
  modal(`<h2>Gemini API Security</h2><p class="mut">${s.hasKey?'API Key সংরক্ষিত আছে':'এখনো API Key যোগ করা হয়নি'}। Key দেখতে আবার PIN যাচাই করতে হবে।</p>${s.hasKey?'<button class="btn g" id="gemKeyView" style="width:100%;margin-bottom:8px">View API Key (PIN required)</button>':''}<label>নতুন বা পরিবর্তিত Gemini API Key</label><input class="f" id="gemKeyUpdate" type="password" autocomplete="off" placeholder="Paste API Key"><button class="btn g" id="gemKeyPaste" style="width:100%;margin-top:6px">Paste from Clipboard</button><button class="btn" id="gemKeySave" style="width:100%;margin-top:8px">Save API Key</button><button class="btn g" id="pinChangeOpen" style="width:100%;margin-top:6px">Change 6-digit PIN</button><button class="btn g" id="pinResetOpen" style="width:100%;margin-top:6px">Reset PIN (Recovery Password)</button>${s.hasKey?'<button class="btn g" id="gemKeyRemove" style="width:100%;margin-top:6px">Remove API Key</button>':''}<button class="btn g" data-close="1" style="width:100%;margin-top:6px">Close</button>`);
  $('#gemKeyPaste').onclick=()=>pasteApiKey('#gemKeyUpdate');
- $('#gemKeySave').onclick=()=>{const k=$('#gemKeyUpdate').value.trim();if(!k)return toast('নতুন API Key দিন');if(!A.setGeminiApiKey(pin,k))return toast('Key সংরক্ষণ হয়নি');$('#modal').hidden=true;toast('API Key নিরাপদে সংরক্ষণ হয়েছে');PAGES.settings()};
+ $('#gemKeySave').onclick=()=>{const k=$('#gemKeyUpdate').value.trim();if(!k)return toast('নতুন API Key দিন');if(!A.setGeminiApiKey(pin,k))return toast('Key সংরক্ষণ হয়নি');GEMINI_SESSION_KEY=null;$('#modal').hidden=true;toast('API Key নিরাপদে সংরক্ষণ হয়েছে');PAGES.settings()};
  const vw=$('#gemKeyView');if(vw)vw.onclick=viewApiKeyModal;
  const pc=$('#pinChangeOpen');if(pc)pc.onclick=()=>changeApiPinModal(pin);
  const pr=$('#pinResetOpen');if(pr)pr.onclick=resetApiPinModal;
- const rm=$('#gemKeyRemove');if(rm)rm.onclick=()=>{if(A.removeGeminiApiKey(pin)){$('#modal').hidden=true;toast('API Key মুছে ফেলা হয়েছে');PAGES.settings()}else toast('Key মুছে ফেলা যায়নি')};
+ const rm=$('#gemKeyRemove');if(rm)rm.onclick=()=>{if(A.removeGeminiApiKey(pin)){GEMINI_SESSION_KEY=null;$('#modal').hidden=true;toast('API Key মুছে ফেলা হয়েছে');PAGES.settings()}else toast('Key মুছে ফেলা যায়নি')};
 }
 function changeApiPinModal(oldPin){
  modal(`<h2>Change 6-digit PIN</h2><label>Recovery Password</label><input class="f" id="pinChangeRecovery" type="password" autocomplete="current-password"><label>নতুন PIN</label><input class="f" id="pinNext" type="password" inputmode="numeric" maxlength="6"><label>নতুন PIN নিশ্চিত করুন</label><input class="f" id="pinNext2" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="pinChangeSave" style="width:100%;margin-top:8px">Update PIN</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
@@ -139,7 +139,7 @@ async function askGemini(q){
  if(GEMINI_SESSION_KEY){return runGeminiSearch(q,GEMINI_SESSION_KEY)}
  modal(`<h2>Gemini Search Unlock</h2><p class="mut">এই অ্যাপ চালু থাকা অবস্থায় Gemini ব্যবহার করতে PIN একবার দিন। এরপর প্রতিটি সার্চে আর PIN লাগবে না। অ্যাপ বন্ধ করলে আবার PIN চাইবে।</p><label>6-digit PIN</label><input class="f" id="gemSearchPin" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="gemSearchGo" style="width:100%;margin-top:8px">Unlock &amp; Search</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
  $('#gemSearchGo').onclick=async()=>{
-  const p=$('#gemSearchPin').value.trim();if(!/^\\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
+  const p=$('#gemSearchPin').value.trim();if(!/^\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
   const key=A.getGeminiApiKey(p);if(!key)return toast('API Key পাওয়া যায়নি');
   GEMINI_SESSION_KEY=key;
   await runGeminiSearch(q,key);
