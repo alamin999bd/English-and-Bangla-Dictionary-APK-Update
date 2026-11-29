@@ -12,6 +12,8 @@ function applyST(){document.documentElement.dataset.theme=ST.theme;document.docu
 applyST();
 let BM=LS.get('bm',[]),HI=LS.get('hi',[]),UD=LS.get('ud',{});
 let ONLINE_CACHE=LS.get('online_cache',{});
+// Decrypted API key is kept only in memory for the current app session after one PIN verification.
+let GEMINI_SESSION_KEY=null;
 const saveBM=()=>LS.set('bm',BM),saveHI=()=>LS.set('hi',HI),saveUD=()=>LS.set('ud',UD);
 const saveOnlineCache=()=>LS.set('online_cache',ONLINE_CACHE);
 const cacheKey=q=>String(q||'').normalize('NFC').toLowerCase().replace(/\s+/g,' ').trim();
@@ -111,7 +113,7 @@ function renderGeminiResult(q,d){
  show(en,h);curWord=en;
 }
 async function geminiLookup(q,key){
- const prompt=`You are a careful English-Bangla dictionary. Give dictionary information for this exact query: ${JSON.stringify(q)}. Detect whether it is English or Bangla. Return only JSON with keys english_word (string), english_meanings (array of short strings), bangla_meanings (array of short Bengali strings), ipa (string; empty if uncertain), bangla_pronunciation (string; approximate Bengali-script pronunciation), examples (array of at most 3 short example sentences). Do not invent IPA; leave it empty if uncertain. For a phrase, translate the phrase naturally. If the query is ambiguous, include a short note in meanings.`;
+ const prompt=`You are a cautious bilingual English-Bangla dictionary editor. Interpret ONLY this exact query: ${JSON.stringify(q)}. First detect the query language. If it is English, identify the exact English headword and its common dictionary senses. If it is Bangla, give the most natural English equivalent(s) for that Bangla word or phrase; do not treat Bangla letters as an English word. Do not silently change spelling or substitute a similar-looking word. Do not invent a definition, translation, part of speech, example, or pronunciation. If the spelling is unknown, the query is unclear, or you are not confident, return empty meaning arrays and explain uncertainty briefly in both meaning arrays rather than guessing. For multiple valid senses, list concise senses separately and preserve important context. Return ONLY valid JSON with exactly these keys: english_word (string; canonical English headword, or empty if not confidently identifiable), english_meanings (array of short English definitions/translations), bangla_meanings (array of concise natural Bengali meanings/translations), ipa (string; standard IPA only when certain, otherwise empty), bangla_pronunciation (string; approximate Bengali-script pronunciation only when certain, otherwise empty), examples (array of at most 3 short, grammatically correct examples relevant to the exact word). Do not add Markdown or extra keys. Temperature is low; accuracy is more important than completeness.`;
  const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent',{
   method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},
   body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{temperature:0.2,maxOutputTokens:700,responseMimeType:'application/json'}})
@@ -125,16 +127,22 @@ async function geminiLookup(q,key){
  d.examples=Array.isArray(d.examples)?d.examples.slice(0,3):[];
  return d;
 }
+async function runGeminiSearch(q,key){
+ $('#modal').hidden=true;show(q,'<div class="card mut">Gemini দিয়ে খোঁজা হচ্ছে…</div>');
+ try{const d=await geminiLookup(q,key);storeOnline(q,d);renderGeminiResult(q,d)}
+ catch(e){const m=String(e.message||e);show(q,`<div class="card"><h3>Online search failed</h3><p class="warn">${esc(m.includes('QUOTA:')?'Gemini API quota শেষ বা সীমায় পৌঁছেছে। পরে আবার চেষ্টা করুন।':m)}</p><button class="btn g" data-online="${esc(q)}">Try MyMemory Translation</button></div>`)}
+}
 async function askGemini(q){
  if(!networkOnline)return toast('ইন্টারনেট সংযোগ নেই — Offline mode');
  const s=apiState();if(!s||!s.hasKey){modal(`<h2>Gemini API Key</h2><p class="mut">Gemini দিয়ে নতুন শব্দ খুঁজতে আগে Settings থেকে API Key যোগ করুন।</p><button class="btn" id="openApiSettings">Open API Security</button><button class="btn g" data-close="1">Close</button>`);$('#openApiSettings').onclick=()=>{apiSecurityPage()};return}
- modal(`<h2>Gemini Search</h2><p class="mut">API Key ব্যবহার করতে ৬ সংখ্যার PIN দিন।</p><label>6-digit PIN</label><input class="f" id="gemSearchPin" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="gemSearchGo" style="width:100%;margin-top:8px">Search Online</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
+ // PIN is requested once per app session, not for every dictionary lookup.
+ if(GEMINI_SESSION_KEY){return runGeminiSearch(q,GEMINI_SESSION_KEY)}
+ modal(`<h2>Gemini Search Unlock</h2><p class="mut">এই অ্যাপ চালু থাকা অবস্থায় Gemini ব্যবহার করতে PIN একবার দিন। এরপর প্রতিটি সার্চে আর PIN লাগবে না। অ্যাপ বন্ধ করলে আবার PIN চাইবে।</p><label>6-digit PIN</label><input class="f" id="gemSearchPin" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="gemSearchGo" style="width:100%;margin-top:8px">Unlock &amp; Search</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
  $('#gemSearchGo').onclick=async()=>{
-  const p=$('#gemSearchPin').value.trim();if(!/^\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
+  const p=$('#gemSearchPin').value.trim();if(!/^\\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
   const key=A.getGeminiApiKey(p);if(!key)return toast('API Key পাওয়া যায়নি');
-  $('#modal').hidden=true;show(q,'<div class="card mut">Gemini দিয়ে খোঁজা হচ্ছে…</div>');
-  try{const d=await geminiLookup(q,key);storeOnline(q,d);renderGeminiResult(q,d)}
-  catch(e){const m=String(e.message||e);show(q,`<div class="card"><h3>Online search failed</h3><p class="warn">${esc(m.includes('QUOTA:')?'Gemini API quota শেষ বা সীমায় পৌঁছেছে। পরে আবার চেষ্টা করুন।':m)}</p><button class="btn g" data-online="${esc(q)}">Try MyMemory Translation</button></div>`)}
+  GEMINI_SESSION_KEY=key;
+  await runGeminiSearch(q,key);
  };
 }
 
