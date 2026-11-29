@@ -285,3 +285,23 @@ Find a supported way to transfer the complete safe source tree and all dictionar
 
 ### Next action
 - Resolve a supported transfer route for the full safe source tree from the mounted workspace into GitHub. Then reconcile the source/archive mismatches above against the documented latest implementation, complete the secret and third-party-license review, and commit the full tree. The original signing keystore must remain private and be used only after its correct password and alias are securely confirmed. Perform the single consolidated final build/test cycle only after the complete source and original signing identity are available.
+
+
+## Source review and local corrections — 2026-11-29
+- Re-read the live journal and inspected the actual uploaded archive from the active workspace. Extracted source root: `/mnt/data/ebd_work/EBD_project` (188 source files; approximately 151 MiB).
+- Rechecked archive integrity: PASS; 215 ZIP entries. Confirmed all 88 current WebView runtime JSON assets plus 42 additional JSON files parse successfully (130/130); Android manifest XML parses; `node --check www/app.js` passes; `bash -n scripts/build.sh` passes.
+- Performed a bounded scan of 160 source/text files for common credential patterns. One apparent Google API-key pattern was a false positive inside the embedded Tesseract WASM/base64 payload; no credential-shaped value was found in app configuration/source. This is not a complete semantic or license audit.
+- Identified and corrected the first-time API security setup in the local working copy: creating the six-digit PIN and Recovery Password no longer requires an API key; the user can add the key in the following secure settings screen or later from Settings. The Java bridge already supports PIN/recovery creation without a key.
+- Synchronized the local working copy of `scripts/build.sh` and `README.md` with the maintained JDK 17 + Android SDK build-tools + D8 pipeline already present in this repository. Updated the local `.gitignore` to exclude signing material and generated build outputs.
+- Local working-copy file hashes:
+  - `www/app.js`: `bc1549044dfa8b542f1dd4a8dd020b900985ea1096cc28380799c02fa3882e1f`
+  - `scripts/build.sh`: `1547e067e44368973a2df9ebcd30bfc124b75cc9891183ff49a33c1621c3996c`
+  - `README.md`: `9a33e1027cdeb61c3b2a529f70b1db7a240b95275989ea5ed36c46dc9e228222`
+  - `.gitignore`: `3980b8a0833ad2734bbbb3d51172cbef5e4a0dafffca4002e3257dab14514b31`
+- Important: these four corrections are in the local extracted working copy only. They have NOT been committed to GitHub because the current GitHub connector cannot read the mounted local files or upload a local directory/binary archive, and this container cannot resolve github.com. The live GitHub repository still contains documentation/workflow only, not the app source tree.
+- Android SDK/build-tools are still absent (`android.jar`, Gradle, `aapt`, `d8`, `zipalign`, `apksigner` unavailable). The original signing keystore is not mounted in this active workspace. No APK compile, signing, or device test was attempted.
+- The source tree has third-party dictionary/OCR components but no standalone license files were found in the archive. Complete third-party license/redistribution review remains required before publishing the full tree.
+- No full repeated test cycle was run, per the user's instruction to reserve consolidated verification for immediately before final APK delivery.
+
+### Next action
+- Establish a supported binary/local-directory transfer path into GitHub (or have the user use the already-agreed Claude upload route). Once the complete safe source tree is actually present on `main`, verify it, reconcile the local corrections, complete the license review, and then proceed to the original signing-key setup and one consolidated release build/test. Do not claim source upload or APK success before verified evidence.
