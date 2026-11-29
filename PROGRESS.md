@@ -305,3 +305,8 @@ Find a supported way to transfer the complete safe source tree and all dictionar
 
 ### Next action
 - Establish a supported binary/local-directory transfer path into GitHub (or have the user use the already-agreed Claude upload route). Once the complete safe source tree is actually present on `main`, verify it, reconcile the local corrections, complete the license review, and then proceed to the original signing-key setup and one consolidated release build/test. Do not claim source upload or APK success before verified evidence.
+
+
+## Local patch preserved — 2026-11-29
+- Preserved the current local-only corrections as a unified patch at `/mnt/data/ebd_work/patches/source-corrections.patch` (SHA-256 `20b147916c3c308401ae07eb5186033005318edb15a2e3fd571cda4c30e25366`). It contains changes to `www/app.js`, `scripts/build.sh`, `README.md`, `.gitignore`, and the source project's own `PROGRESS.md`.
+- This patch is a hand-off aid only; it is not a substitute for committing the complete source tree and all dictionary assets. The original ZIP remains intact.
