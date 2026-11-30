@@ -75,22 +75,29 @@ function apiSecurityPage(){
   };
   return;
  }
- modal(`<h2>Gemini AI Security</h2><p class="mut">নিরাপত্তা সেটিংস খুলতে ৬ সংখ্যার PIN দিন।</p><label>৬ সংখ্যার PIN</label><input class="f" id="pinUnlock" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="pinUnlockBtn" style="width:100%;margin-top:10px">Unlock Security</button><button class="btn g" id="forgotPinOpen" style="width:100%;margin-top:6px">Forgot PIN? Reset PIN &amp; Key</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
+ modal(`<h2>Gemini AI Security</h2><p class="mut">নিরাপত্তা সেটিংস খুলতে ৬ সংখ্যার PIN দিন।</p><label>৬ সংখ্যার PIN</label><input class="f" id="pinUnlock" type="password" inputmode="numeric" maxlength="6"><button class="btn" id="pinUnlockBtn" style="width:100%;margin-top:10px">Unlock Security</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
  $('#pinUnlockBtn').onclick=()=>{
   const p=$('#pinUnlock').value.trim();
   if(!/^\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
   apiManageModal(p);
  };
- $('#forgotPinOpen').onclick=resetApiPinModal;
+}
+function confirmSecurityPin(action){
+ modal(`<h2>Security Verification</h2><p class="mut">${esc(action)} চালু করতে আবার ৬ সংখ্যার PIN দিন।</p><label>৬ সংখ্যার PIN</label><input class="f" id="actionPin" type="password" inputmode="numeric" maxlength="6" autocomplete="off"><button class="btn" id="actionPinConfirm" style="width:100%;margin-top:10px">Verify PIN</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
+ $('#actionPinConfirm').onclick=()=>{
+  const p=$('#actionPin').value.trim();
+  if(!/^\\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
+  action(p);
+ };
 }
 function apiManageModal(pin){
  const s=apiState()||{};
  modal(`<h2>Gemini AI Security</h2><p class="mut">আপনার Gemini API Key Android Keystore দিয়ে encrypt করা থাকে এবং APK-তে রাখা হয় না। PIN শুধু Key দেখা/পরিবর্তনের জন্য; সার্চের সময় সংরক্ষিত Key অ্যাপ নিজে ব্যবহার করবে, তাই সার্চে PIN লাগবে না।</p><div class="security-status"><div>PIN protection: <b>${s.hasPin?'enabled':'disabled'}</b></div><div>Gemini API key: <b>${s.hasKey?'saved (hidden)':'not set'}</b></div></div><button class="btn" id="gemKeyUpdateOpen" style="width:100%;margin:12px 0 8px">Update API Key</button><button class="btn outline" id="gemKeyView" style="width:100%">View API Key</button><button class="btn outline" id="pinChangeOpen" style="width:100%">Change PIN</button><button class="btn outline" id="pinResetOpen" style="width:100%">Reset PIN &amp; Key</button>${s.hasKey?'<button class="btn outline" id="gemKeyRemove" style="width:100%">Remove API Key</button>':''}<button class="btn g" data-close="1" style="width:100%;margin-top:8px">Close</button>`);
- $('#gemKeyUpdateOpen').onclick=()=>updateApiKeyModal(pin);
- $('#gemKeyView').onclick=()=>viewApiKeyModal(pin);
- $('#pinChangeOpen').onclick=()=>changeApiPinModal(pin);
- $('#pinResetOpen').onclick=resetApiPinModal;
- const rm=$('#gemKeyRemove');if(rm)rm.onclick=()=>{if(confirm('Gemini API Key মুছে ফেলবেন?')){if(A.removeGeminiApiKey(pin)){GEMINI_SESSION_KEY=null;$('#modal').hidden=true;toast('API Key মুছে ফেলা হয়েছে');PAGES.settings()}else toast('Key মুছে ফেলা যায়নি')}};
+ $('#gemKeyUpdateOpen').onclick=()=>confirmSecurityPin('Update API Key',p=>updateApiKeyModal(p));
+ $('#gemKeyView').onclick=()=>confirmSecurityPin('View API Key',p=>viewApiKeyModal(p));
+ $('#pinChangeOpen').onclick=()=>confirmSecurityPin('Change PIN',p=>changeApiPinModal(p));
+ $('#pinResetOpen').onclick=()=>confirmSecurityPin('Reset PIN & Key',()=>resetApiPinModal());
+ const rm=$('#gemKeyRemove');if(rm)rm.onclick=()=>confirmSecurityPin('Remove API Key',p=>{if(confirm('Gemini API Key মুছে ফেলবেন?')){if(A.removeGeminiApiKey(p)){GEMINI_SESSION_KEY=null;$('#modal').hidden=true;toast('API Key মুছে ফেলা হয়েছে');PAGES.settings()}else toast('Key মুছে ফেলা যায়নি')}});
 }
 function updateApiKeyModal(pin){
  modal(`<h2>Update Gemini API Key</h2><p class="mut">নতুন Key দিলে আগের Key প্রতিস্থাপিত হবে।</p><input class="f" id="gemKeyUpdate" type="password" autocomplete="off" placeholder="Paste API Key"><button class="btn outline" id="gemKeyPaste" style="width:100%">Paste from Clipboard</button><button class="btn" id="gemKeySave" style="width:100%;margin-top:8px">Save API Key</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
