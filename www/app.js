@@ -143,7 +143,7 @@ Return only JSON matching the supplied schema.`;
   confidence:{type:"STRING",enum:["high","medium","low"]},
   note:{type:"STRING"}
  },required:["english_word","english_meanings","bangla_meanings","ipa","bangla_pronunciation","examples","confidence","note"],propertyOrdering:["english_word","english_meanings","bangla_meanings","ipa","bangla_pronunciation","examples","confidence","note"]};
- const models=['gemini-3.8-flash','gemini-3.6-flash','gemini-3.5-flash-lite'];
+ const models=['gemini-3.8-flash','gemini-3.5-flash-lite'];
  let last=null;
  for(const model of models){
   for(let attempt=0;attempt<1;attempt++){
@@ -298,24 +298,25 @@ async function sendGeminiChat(){
  const key=GEMINI_SESSION_KEY;if(!key){toast('Gemini API Key পাওয়া যাচ্ছে না');return}
  input.value='';send.disabled=true;
  GEMINI_CHAT_HISTORY.push({role:'user',parts:[{text:message}]});
- log.innerHTML+=`<div class="card"><b>You</b><p>${esc(message)}</p></div><div class="card mut" id="geminiChatPending">Gemini উত্তর দিচ্ছে…</div>`;
+ log.innerHTML+='<div class="card"><b>You</b><p>'+esc(message)+'</p></div><div class="card mut" id="geminiChatPending">Gemini উত্তর দিচ্ছে…</div>';
  log.scrollTop=log.scrollHeight;
+ const systemText='You are a high-quality bilingual English-Bangla dictionary and general assistant. Understand the exact intent and answer directly, naturally, accurately and concisely. Never start with irrelevant greetings, never repeat the question, never ask an unrelated follow-up, and never invent facts. If the user sends a single English or Bangla word, treat it as a dictionary lookup and answer in this exact helpful structure: Word; English pronunciation in IPA (only if reliable); Bangla-script pronunciation; clear Bangla meanings; concise English definition; one short natural example with Bangla translation. If pronunciation is uncertain, say so rather than guessing. For a phrase or sentence, give its natural translation and explain important words only when useful. For any other question, answer the actual question in the language used by the user, like a careful human tutor. Use simple Bangla for Bangla users. Keep simple answers short; expand only when asked.';
+ const contents=GEMINI_CHAT_HISTORY.slice(-12);
  let last=null,answer='';
- for(const model of ['gemini-3.8-flash','gemini-3.6-flash','gemini-3.5-flash-lite']){
-  const controller=window.AbortController?new AbortController():null,timer=controller?setTimeout(()=>controller.abort(),30000):null;
+ for(const model of ['gemini-3.8-flash','gemini-3.5-flash-lite']){
+  const controller=window.AbortController?new AbortController():null,timer=controller?setTimeout(()=>controller.abort(),18000):null;
   try{
-   const contents=GEMINI_CHAT_HISTORY.slice(-12);
-   const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},signal:controller?controller.signal:undefined,body:JSON.stringify({systemInstruction:{parts:[{text:'You are a helpful, careful bilingual English and Bangla assistant. Reply in the language the user uses. Explain clearly and do not invent facts. For dictionary questions, distinguish verified facts from uncertainty.'}]},contents,generationConfig:{temperature:0.35,maxOutputTokens:1200}})});
+   const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},signal:controller?controller.signal:undefined,body:JSON.stringify({systemInstruction:{parts:[{text:systemText}]},contents,generationConfig:{temperature:0.2,maxOutputTokens:850}})});
    if(!response.ok){const er=await response.json().catch(()=>({}));const e=new Error(er.error&&er.error.message||('HTTP '+response.status));e.status=response.status;throw e}
    const data=await response.json();answer=(data.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('\n').trim();
    if(!answer)throw new Error('Gemini উত্তর দেয়নি');
    last=null;break;
-  }catch(e){last=e;if(!([400,401,403,404,429,500,502,503,504].includes(e.status)||e.name==='AbortError'))break}
+  }catch(e){last=e;if(!([404,408,429,500,502,503,504].includes(e.status)||e.name==='AbortError'))break}
   finally{if(timer)clearTimeout(timer)}
  }
  const pending=$('#geminiChatPending');if(pending)pending.remove();
- if(last||!answer){GEMINI_CHAT_HISTORY.pop();log.innerHTML+=`<div class="card warn">উত্তর পাওয়া যায়নি: ${esc(last?.message||'সাময়িক সমস্যা')}. আবার চেষ্টা করুন।</div>`}
- else{GEMINI_CHAT_HISTORY.push({role:'model',parts:[{text:answer}]});log.innerHTML+=`<div class="card"><b>Gemini</b><p style="white-space:pre-wrap">${esc(answer)}</p></div>`}
+ if(last||!answer){GEMINI_CHAT_HISTORY.pop();log.innerHTML+='<div class="card warn">দুঃখিত, এখন উত্তর পাওয়া যাচ্ছে না: '+esc(last?.message||'সাময়িক সমস্যা')+'. একটু পরে আবার চেষ্টা করুন।</div>'}
+ else{GEMINI_CHAT_HISTORY.push({role:'model',parts:[{text:answer}]});log.innerHTML+='<div class="card"><b>Gemini</b><p style="white-space:pre-wrap">'+esc(answer)+'</p></div>'}
  send.disabled=false;log.scrollTop=log.scrollHeight;
 }
 
