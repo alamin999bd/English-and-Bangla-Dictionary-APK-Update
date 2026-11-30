@@ -182,32 +182,21 @@ public class MainActivity extends Activity {
             } catch (Exception e) {}
             return o.toString();
         }
-        @JavascriptInterface public boolean createApiPin(String pin, String recoveryPassword) {
-            if (!validPin(pin) || !validRecoveryPassword(recoveryPassword)) return false;
+        @JavascriptInterface public boolean createApiPin(String pin) {
+            if (!validPin(pin)) return false;
             SharedPreferences p = securePrefs();
-            if (p.contains("pin_hash") || p.contains("recovery_hash")) return false;
+            if (p.contains("pin_hash")) return false;
             try {
                 byte[] salt = new byte[16]; new SecureRandom().nextBytes(salt);
                 byte[] hash = hashPin(pin, salt);
-                byte[] recoverySalt = new byte[16]; new SecureRandom().nextBytes(recoverySalt);
-                byte[] recoveryHash = hashPin(recoveryPassword, recoverySalt);
                 p.edit().putString("pin_salt", b64(salt)).putString("pin_hash", b64(hash))
-                    .putString("recovery_salt", b64(recoverySalt)).putString("recovery_hash", b64(recoveryHash)).apply();
-                return true;
-            } catch (Exception e) { return false; }
-        }
-        @JavascriptInterface public boolean resetApiPin(String recoveryPassword, String newPin) {
-            if (!validPin(newPin) || !verifyRecoveryInternal(recoveryPassword)) return false;
-            try {
-                byte[] salt = new byte[16]; new SecureRandom().nextBytes(salt);
-                byte[] hash = hashPin(newPin, salt);
-                securePrefs().edit().putString("pin_salt", b64(salt)).putString("pin_hash", b64(hash))
+                    .remove("recovery_salt").remove("recovery_hash")
                     .remove("pin_failures").remove("pin_lock_until").apply();
                 return true;
             } catch (Exception e) { return false; }
         }
-        @JavascriptInterface public boolean resetApiSecurity(String recoveryPassword) {
-            if (!verifyRecoveryInternal(recoveryPassword)) return false;
+        @JavascriptInterface public boolean resetApiSecurity(String pin) {
+            if (!verifyPinInternal(pin)) return false;
             try {
                 KeyStore ks = KeyStore.getInstance("AndroidKeyStore");
                 ks.load(null);
@@ -223,6 +212,36 @@ public class MainActivity extends Activity {
             } catch (Exception e) { return false; }
         }
         @JavascriptInterface public boolean verifyApiPin(String pin) { return verifyPinInternal(pin); }
+        @JavascriptInterface public boolean setGeminiApiKey(String pin, String value) {
+            if (!verifyPinInternal(pin) || value == null) return false;
+            String key = value.trim();
+            if (key.length() < 10 || key.length() > 512) return false;
+            return saveEncryptedApiKey(key);
+        }
+        // Search reads the locally encrypted key without prompting for PIN on every lookup.
+        // The key remains encrypted at rest with Android Keystore AES-GCM.
+        @JavascriptInterface public String getGeminiApiKeyForSearch() {
+            return readEncryptedApiKey();
+        }
+        @JavascriptInterface public String getGeminiApiKey(String pin) {
+            if (!verifyPinInternal(pin)) return null;
+            return readEncryptedApiKey();
+        }
+        @JavascriptInterface public boolean removeGeminiApiKey(String pin) {
+            if (!verifyPinInternal(pin)) return false;
+            securePrefs().edit().remove("gemini_iv").remove("gemini_cipher").apply();
+            return true;
+        }
+        @JavascriptInterface public boolean changeApiPin(String oldPin, String newPin) {
+            if (!verifyPinInternal(oldPin) || !validPin(newPin)) return false;
+            try {
+                byte[] salt = new byte[16]; new SecureRandom().nextBytes(salt);
+                byte[] hash = hashPin(newPin, salt);
+                securePrefs().edit().putString("pin_salt", b64(salt)).putString("pin_hash", b64(hash))
+                    .remove("pin_failures").remove("pin_lock_until").apply();
+                return true;
+            } catch (Exception e) { return false; }
+        }
         @JavascriptInterface public String getClipboardText() {
             try {
                 ClipboardManager cm = (ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
