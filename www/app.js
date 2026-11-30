@@ -298,25 +298,38 @@ async function sendGeminiChat(){
  const key=GEMINI_SESSION_KEY;if(!key){toast('Gemini API Key পাওয়া যাচ্ছে না');return}
  input.value='';send.disabled=true;
  GEMINI_CHAT_HISTORY.push({role:'user',parts:[{text:message}]});
- log.innerHTML+='<div class="card"><b>You</b><p>'+esc(message)+'</p></div><div class="card mut" id="geminiChatPending">Gemini উত্তর দিচ্ছে…</div>';
+ log.innerHTML+='<div class="card"><b>You</b><p>'+esc(message)+'</p></div><div class="card mut" id="geminiChatPending">উত্তর যাচাই করে তৈরি হচ্ছে…</div>';
  log.scrollTop=log.scrollHeight;
- const systemText='You are a high-quality bilingual English-Bangla dictionary and general assistant. Understand the exact intent and answer directly, naturally, accurately and concisely. Never start with irrelevant greetings, never repeat the question, never ask an unrelated follow-up, and never invent facts. If the user sends a single English or Bangla word, treat it as a dictionary lookup and answer in this exact helpful structure: Word; English pronunciation in IPA (only if reliable); Bangla-script pronunciation; clear Bangla meanings; concise English definition; one short natural example with Bangla translation. If pronunciation is uncertain, say so rather than guessing. For a phrase or sentence, give its natural translation and explain important words only when useful. For any other question, answer the actual question in the language used by the user, like a careful human tutor. Use simple Bangla for Bangla users. Keep simple answers short; expand only when asked.';
+ const singleWord=/^[A-Za-z]+(?:['’-][A-Za-z]+)?$/.test(message)||/^[ঀ-৿]+$/.test(message);
+ const looksLikeQuestion=/[?？]|\b(what|who|whom|whose|when|where|why|how|which|is|are|was|were|do|does|did|can|could|will|would|should)\b|^(কে|কার|কাকে|কখন|কোথায়|কোথায়|কেন|কী|কি|কিভাবে|কীভাবে|কত|কোন|কোনটি)/i.test(message);
+ const asksTranslation=/\b(translate|translation|meaning|pronunciation|বাংলা অর্থ|ইংরেজি অর্থ|অনুবাদ|উচ্চারণ|মানে কী)\b/i.test(message);
+ const useGrounding=!singleWord&&looksLikeQuestion&&!asksTranslation;
+ const systemText='You are a careful, accurate bilingual English-Bangla tutor and assistant. Your highest priority is correctness, not sounding confident. First identify exactly what the user is asking; answer that question and nothing unrelated. Never invent facts, names, dates, quotations, references, statistics, pronunciations or sources. For factual questions, use the supplied Google Search grounding results when available; prefer reliable primary or official sources, compare conflicting information, and do not claim a source supports something it does not. If reliable evidence is insufficient or sources disagree, clearly say what is uncertain and ask one brief clarification only if needed. Distinguish established facts from estimates, opinions and your own inference. For current or changing facts, mention the date/context and avoid presenting old information as current. For school questions, explain in simple Bangla with correct steps and do not skip important reasoning. For calculations, calculate carefully and show the essential steps. For a single English or Bangla word, provide word, reliable IPA if known, Bangla pronunciation, clear meanings and one short example; do not guess pronunciation. For translation requests, translate naturally and preserve the original meaning. For any other question, answer directly in the user language, in simple Bangla when the user writes Bangla. Keep the answer concise unless detail is requested. If you do not know, say so plainly.';
  const contents=GEMINI_CHAT_HISTORY.slice(-12);
- let last=null,answer='';
+ let last=null,answer='',sources=[];
  for(const model of ['gemini-3.8-flash','gemini-3.5-flash-lite']){
-  const controller=window.AbortController?new AbortController():null,timer=controller?setTimeout(()=>controller.abort(),18000):null;
+  const controller=window.AbortController?new AbortController():null,timer=controller?setTimeout(()=>controller.abort(),22000):null;
   try{
-   const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},signal:controller?controller.signal:undefined,body:JSON.stringify({systemInstruction:{parts:[{text:systemText}]},contents,generationConfig:{temperature:0.2,maxOutputTokens:850}})});
+   const body={systemInstruction:{parts:[{text:systemText}]},contents,generationConfig:{temperature:0.15,maxOutputTokens:1100}};
+   if(useGrounding)body.tools=[{googleSearch:{}}];
+   const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},signal:controller?controller.signal:undefined,body:JSON.stringify(body)});
    if(!response.ok){const er=await response.json().catch(()=>({}));const e=new Error(er.error&&er.error.message||('HTTP '+response.status));e.status=response.status;throw e}
-   const data=await response.json();answer=(data.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('\n').trim();
+   const data=await response.json();const candidate=data.candidates?.[0];
+   answer=(candidate?.content?.parts||[]).map(p=>p.text||'').join('\n').trim();
+   const chunks=candidate?.groundingMetadata?.groundingChunks||[];
+   sources=chunks.map(x=>x.web).filter(x=>x&&x.uri).slice(0,5);
    if(!answer)throw new Error('Gemini উত্তর দেয়নি');
    last=null;break;
-  }catch(e){last=e;if(!([404,408,429,500,502,503,504].includes(e.status)||e.name==='AbortError'))break}
+  }catch(e){last=e;if(!([400,404,408,429,500,502,503,504].includes(e.status)||e.name==='AbortError'))break}
   finally{if(timer)clearTimeout(timer)}
  }
  const pending=$('#geminiChatPending');if(pending)pending.remove();
- if(last||!answer){GEMINI_CHAT_HISTORY.pop();log.innerHTML+='<div class="card warn">দুঃখিত, এখন উত্তর পাওয়া যাচ্ছে না: '+esc(last?.message||'সাময়িক সমস্যা')+'. একটু পরে আবার চেষ্টা করুন।</div>'}
- else{GEMINI_CHAT_HISTORY.push({role:'model',parts:[{text:answer}]});log.innerHTML+='<div class="card"><b>Gemini</b><p style="white-space:pre-wrap">'+esc(answer)+'</p></div>'}
+ if(last||!answer){GEMINI_CHAT_HISTORY.pop();log.innerHTML+='<div class="card warn">দুঃখিত, নির্ভরযোগ্য উত্তর পাওয়া যায়নি: '+esc(last?.message||'সাময়িক সমস্যা')+'. একটু পরে আবার চেষ্টা করুন।</div>'}
+ else{
+  GEMINI_CHAT_HISTORY.push({role:'model',parts:[{text:answer}]});
+  let sourceHtml=sources.length?'<div class="mut small" style="margin-top:8px"><b>তথ্যসূত্র / Sources</b>'+sources.map(x=>'<div><a href="'+esc(x.uri)+'" target="_blank" rel="noopener">'+esc(x.title||x.uri)+'</a></div>').join('')+'</div>':'';
+  log.innerHTML+='<div class="card"><b>Gemini</b><p style="white-space:pre-wrap">'+esc(answer)+'</p>'+sourceHtml+'</div>';
+ }
  send.disabled=false;log.scrollTop=log.scrollHeight;
 }
 
