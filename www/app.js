@@ -286,7 +286,7 @@ function openGeminiChat(){
  if(!state||!state.hasKey){toast('Settings থেকে Gemini API Key যোগ করুন');apiSecurityPage();return}
  if(!GEMINI_SESSION_KEY){try{GEMINI_SESSION_KEY=A&&A.getGeminiApiKeyForSearch?A.getGeminiApiKeyForSearch():null}catch(e){GEMINI_SESSION_KEY=null}}
  if(!GEMINI_SESSION_KEY){toast('Gemini API Key পাওয়া যাচ্ছে না');return}
- modal(\`<h2>Gemini Chat</h2><p class="mut small">Gemini-এর সঙ্গে সরাসরি প্রশ্ন–উত্তর করুন। AI-এর উত্তর যাচাই করে নেবেন।</p><div id="geminiChatLog" style="max-height:48vh;overflow:auto;margin:10px 0"><div class="card mut">আপনার প্রশ্ন লিখে Send চাপুন।</div></div><textarea class="f" id="geminiChatInput" rows="3" placeholder="Message Gemini…"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="geminiChatSend">Send</button><button class="btn g" data-close="1">Close</button></div>\`);
+ modal(`<h2>Gemini Chat</h2><p class="mut small">Gemini-এর সঙ্গে সরাসরি প্রশ্ন–উত্তর করুন। AI-এর উত্তর যাচাই করে নেবেন।</p><div id="geminiChatLog" style="max-height:48vh;overflow:auto;margin:10px 0"><div class="card mut">আপনার প্রশ্ন লিখে Send চাপুন।</div></div><textarea class="f" id="geminiChatInput" rows="3" placeholder="Message Gemini…"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="geminiChatSend">Send</button><button class="btn g" data-close="1">Close</button></div>`);
  $('#geminiChatSend').onclick=sendGeminiChat;
  $('#geminiChatInput').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendGeminiChat()}});
 }
@@ -298,7 +298,7 @@ async function sendGeminiChat(){
  const key=GEMINI_SESSION_KEY;if(!key){toast('Gemini API Key পাওয়া যাচ্ছে না');return}
  input.value='';send.disabled=true;
  GEMINI_CHAT_HISTORY.push({role:'user',parts:[{text:message}]});
- log.innerHTML+=\`<div class="card"><b>You</b><p>\${esc(message)}</p></div><div class="card mut" id="geminiChatPending">Gemini উত্তর দিচ্ছে…</div>\`;
+ log.innerHTML+=`<div class="card"><b>You</b><p>${esc(message)}</p></div><div class="card mut" id="geminiChatPending">Gemini উত্তর দিচ্ছে…</div>`;
  log.scrollTop=log.scrollHeight;
  let last=null,answer='';
  for(const model of ['gemini-3.8-flash','gemini-3.6-flash','gemini-3.5-flash-lite']){
@@ -314,8 +314,8 @@ async function sendGeminiChat(){
   finally{if(timer)clearTimeout(timer)}
  }
  const pending=$('#geminiChatPending');if(pending)pending.remove();
- if(last||!answer){GEMINI_CHAT_HISTORY.pop();log.innerHTML+=\`<div class="card warn">উত্তর পাওয়া যায়নি: \${esc(last?.message||'সাময়িক সমস্যা')}. আবার চেষ্টা করুন।</div>\`}
- else{GEMINI_CHAT_HISTORY.push({role:'model',parts:[{text:answer}]});log.innerHTML+=\`<div class="card"><b>Gemini</b><p style="white-space:pre-wrap">\${esc(answer)}</p></div>\`}
+ if(last||!answer){GEMINI_CHAT_HISTORY.pop();log.innerHTML+=`<div class="card warn">উত্তর পাওয়া যায়নি: ${esc(last?.message||'সাময়িক সমস্যা')}. আবার চেষ্টা করুন।</div>`}
+ else{GEMINI_CHAT_HISTORY.push({role:'model',parts:[{text:answer}]});log.innerHTML+=`<div class="card"><b>Gemini</b><p style="white-space:pre-wrap">${esc(answer)}</p></div>`}
  send.disabled=false;log.scrollTop=log.scrollHeight;
 }
 
