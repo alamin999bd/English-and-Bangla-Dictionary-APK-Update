@@ -86,7 +86,7 @@ function confirmSecurityPin(action){
  modal(`<h2>Security Verification</h2><p class="mut">${esc(action)} চালু করতে আবার ৬ সংখ্যার PIN দিন।</p><label>৬ সংখ্যার PIN</label><input class="f" id="actionPin" type="password" inputmode="numeric" maxlength="6" autocomplete="off"><button class="btn" id="actionPinConfirm" style="width:100%;margin-top:10px">Verify PIN</button><button class="btn g" data-close="1" style="width:100%;margin-top:6px">Cancel</button>`);
  $('#actionPinConfirm').onclick=()=>{
   const p=$('#actionPin').value.trim();
-  if(!/^\\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
+  if(!/^\d{6}$/.test(p)||!A.verifyApiPin(p))return toast('ভুল PIN');
   action(p);
  };
 }
