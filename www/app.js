@@ -277,7 +277,50 @@ let sTimer,sSeq=0;
 function hideSugg(){sSeq++;clearTimeout(sTimer);$('#sugg').hidden=true}
 $('#q').addEventListener('input',()=>{const v=$('#q').value;$('#clr').hidden=!v;if(v.trim()){const b=isBn(v);if(b&&mode==='E')setMode('B');if(!b&&/[a-z]/i.test(v)&&mode==='B')setMode('E')}clearTimeout(sTimer);sTimer=setTimeout(suggest,120)});
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();submit()}});
-$('#tSearch').onclick=submit;$('#clr').onclick=()=>{$('#q').value='';$('#clr').hidden=true;hideSugg();$('#q').focus()};
+
+/* ---------- Gemini direct chat ---------- */
+let GEMINI_CHAT_HISTORY=[];
+function openGeminiChat(){
+ const state=apiState();
+ if(!networkOnline){toast('Gemini Chat-এর জন্য ইন্টারনেট চালু করুন');return}
+ if(!state||!state.hasKey){toast('Settings থেকে Gemini API Key যোগ করুন');apiSecurityPage();return}
+ if(!GEMINI_SESSION_KEY){try{GEMINI_SESSION_KEY=A&&A.getGeminiApiKeyForSearch?A.getGeminiApiKeyForSearch():null}catch(e){GEMINI_SESSION_KEY=null}}
+ if(!GEMINI_SESSION_KEY){toast('Gemini API Key পাওয়া যাচ্ছে না');return}
+ modal(\`<h2>Gemini Chat</h2><p class="mut small">Gemini-এর সঙ্গে সরাসরি প্রশ্ন–উত্তর করুন। AI-এর উত্তর যাচাই করে নেবেন।</p><div id="geminiChatLog" style="max-height:48vh;overflow:auto;margin:10px 0"><div class="card mut">আপনার প্রশ্ন লিখে Send চাপুন।</div></div><textarea class="f" id="geminiChatInput" rows="3" placeholder="Message Gemini…"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="geminiChatSend">Send</button><button class="btn g" data-close="1">Close</button></div>\`);
+ $('#geminiChatSend').onclick=sendGeminiChat;
+ $('#geminiChatInput').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendGeminiChat()}});
+}
+async function sendGeminiChat(){
+ const input=$('#geminiChatInput'),send=$('#geminiChatSend'),log=$('#geminiChatLog');
+ if(!input||!log||!send)return;
+ const message=input.value.trim();if(!message)return;
+ if(!networkOnline){toast('ইন্টারনেট সংযোগ নেই');return}
+ const key=GEMINI_SESSION_KEY;if(!key){toast('Gemini API Key পাওয়া যাচ্ছে না');return}
+ input.value='';send.disabled=true;
+ GEMINI_CHAT_HISTORY.push({role:'user',parts:[{text:message}]});
+ log.innerHTML+=\`<div class="card"><b>You</b><p>\${esc(message)}</p></div><div class="card mut" id="geminiChatPending">Gemini উত্তর দিচ্ছে…</div>\`;
+ log.scrollTop=log.scrollHeight;
+ let last=null,answer='';
+ for(const model of ['gemini-3.8-flash','gemini-3.6-flash','gemini-3.5-flash-lite']){
+  const controller=window.AbortController?new AbortController():null,timer=controller?setTimeout(()=>controller.abort(),30000):null;
+  try{
+   const contents=GEMINI_CHAT_HISTORY.slice(-12);
+   const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},signal:controller?controller.signal:undefined,body:JSON.stringify({systemInstruction:{parts:[{text:'You are a helpful, careful bilingual English and Bangla assistant. Reply in the language the user uses. Explain clearly and do not invent facts. For dictionary questions, distinguish verified facts from uncertainty.'}]},contents,generationConfig:{temperature:0.35,maxOutputTokens:1200}})});
+   if(!response.ok){const er=await response.json().catch(()=>({}));const e=new Error(er.error&&er.error.message||('HTTP '+response.status));e.status=response.status;throw e}
+   const data=await response.json();answer=(data.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('\\n').trim();
+   if(!answer)throw new Error('Gemini উত্তর দেয়নি');
+   last=null;break;
+  }catch(e){last=e;if(!([400,401,403,404,429,500,502,503,504].includes(e.status)||e.name==='AbortError'))break}
+  finally{if(timer)clearTimeout(timer)}
+ }
+ const pending=$('#geminiChatPending');if(pending)pending.remove();
+ if(last||!answer){GEMINI_CHAT_HISTORY.pop();log.innerHTML+=\`<div class="card warn">উত্তর পাওয়া যায়নি: \${esc(last?.message||'সাময়িক সমস্যা')}. আবার চেষ্টা করুন।</div>\`}
+ else{GEMINI_CHAT_HISTORY.push({role:'model',parts:[{text:answer}]});log.innerHTML+=\`<div class="card"><b>Gemini</b><p style="white-space:pre-wrap">\${esc(answer)}</p></div>\`}
+ send.disabled=false;log.scrollTop=log.scrollHeight;
+}
+
+$('#tSearch').onclick=submit;
+$('#geminiChat').onclick=openGeminiChat;$('#clr').onclick=()=>{$('#q').value='';$('#clr').hidden=true;hideSugg();$('#q').focus()};
 $('#mode').onclick=()=>{setMode(mode==='E'?'B':'E');suggest()};
 function submit(){const v=$('#q').value.trim();if(!v)return;$('#q').blur();nav({t:'q',q:v})}
 async function suggest(){const v=$('#q').value.trim(),my=++sSeq,box=$('#sugg');if(!v||v.includes(' ')&&v.split(' ').length>2){box.hidden=true;return}let rows=[];
