@@ -88,7 +88,6 @@ public class MainActivity extends Activity {
 
     SharedPreferences securePrefs() { return getSharedPreferences(SECURE_PREFS, MODE_PRIVATE); }
     boolean validPin(String pin) { return pin != null && pin.matches("[0-9]{6}"); }
-    boolean validRecoveryPassword(String password) { return password != null && password.length() >= 8 && password.length() <= 128; }
     String b64(byte[] value) { return Base64.encodeToString(value, Base64.NO_WRAP); }
     byte[] unb64(String value) { return Base64.decode(value, Base64.NO_WRAP); }
 
@@ -153,31 +152,11 @@ public class MainActivity extends Activity {
     }
 
     class Bridge {
-        boolean verifyRecoveryInternal(String password) {
-            if (!validRecoveryPassword(password)) return false;
-            try {
-                SharedPreferences p = securePrefs();
-                long lockUntil = p.getLong("recovery_lock_until", 0L);
-                if (System.currentTimeMillis() < lockUntil) return false;
-                String salt = p.getString("recovery_salt", null), hash = p.getString("recovery_hash", null);
-                if (salt == null || hash == null) return false;
-                byte[] actual = hashPin(password, unb64(salt)), expected = unb64(hash);
-                if (actual.length != expected.length) return false;
-                int diff = 0; for (int i = 0; i < actual.length; i++) diff |= actual[i] ^ expected[i];
-                if (diff == 0) { p.edit().remove("recovery_failures").remove("recovery_lock_until").apply(); return true; }
-                int failures = p.getInt("recovery_failures", 0) + 1;
-                SharedPreferences.Editor edit = p.edit().putInt("recovery_failures", failures);
-                if (failures >= 5) edit.putLong("recovery_lock_until", System.currentTimeMillis() + 60000L).putInt("recovery_failures", 0);
-                edit.apply();
-                return false;
-            } catch (Exception e) { return false; }
-        }
         @JavascriptInterface public String getApiSecurityState() {
             SharedPreferences p = securePrefs();
             org.json.JSONObject o = new org.json.JSONObject();
             try {
                 o.put("hasPin", p.contains("pin_salt") && p.contains("pin_hash"));
-                o.put("hasRecovery", p.contains("recovery_salt") && p.contains("recovery_hash"));
                 o.put("hasKey", p.contains("gemini_cipher") && p.contains("gemini_iv"));
             } catch (Exception e) {}
             return o.toString();
@@ -251,35 +230,6 @@ public class MainActivity extends Activity {
                 CharSequence text = clip.getItemAt(0).coerceToText(MainActivity.this);
                 return text == null ? "" : text.toString();
             } catch (Exception e) { return ""; }
-        }
-        @JavascriptInterface public boolean setGeminiApiKey(String pin, String value) {
-            if (!verifyPinInternal(pin) || value == null) return false;
-            String key = value.trim();
-            if (key.length() < 10 || key.length() > 512) return false;
-            return saveEncryptedApiKey(key);
-        }
-        // Search reads the locally encrypted key without prompting for PIN on every lookup.
-        // The key remains encrypted at rest with Android Keystore AES-GCM.
-        @JavascriptInterface public String getGeminiApiKeyForSearch() {
-            return readEncryptedApiKey();
-        }
-        @JavascriptInterface public String getGeminiApiKey(String pin) {
-            if (!verifyPinInternal(pin)) return null;
-            return readEncryptedApiKey();
-        }
-        @JavascriptInterface public boolean removeGeminiApiKey(String pin) {
-            if (!verifyPinInternal(pin)) return false;
-            securePrefs().edit().remove("gemini_iv").remove("gemini_cipher").apply();
-            return true;
-        }
-        @JavascriptInterface public boolean changeApiPin(String oldPin, String recoveryPassword, String newPin) {
-            if (!verifyPinInternal(oldPin) || !verifyRecoveryInternal(recoveryPassword) || !validPin(newPin)) return false;
-            try {
-                byte[] salt = new byte[16]; new SecureRandom().nextBytes(salt);
-                byte[] hash = hashPin(newPin, salt);
-                securePrefs().edit().putString("pin_salt", b64(salt)).putString("pin_hash", b64(hash)).apply();
-                return true;
-            } catch (Exception e) { return false; }
         }
         @JavascriptInterface public void speak(final String text, final double rate, final double pitch, final String loc) {
             runOnUiThread(new Runnable(){public void run(){
