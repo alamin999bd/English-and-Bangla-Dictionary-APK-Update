@@ -307,7 +307,7 @@ async function sendGeminiChat(){
    const contents=GEMINI_CHAT_HISTORY.slice(-12);
    const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},signal:controller?controller.signal:undefined,body:JSON.stringify({systemInstruction:{parts:[{text:'You are a helpful, careful bilingual English and Bangla assistant. Reply in the language the user uses. Explain clearly and do not invent facts. For dictionary questions, distinguish verified facts from uncertainty.'}]},contents,generationConfig:{temperature:0.35,maxOutputTokens:1200}})});
    if(!response.ok){const er=await response.json().catch(()=>({}));const e=new Error(er.error&&er.error.message||('HTTP '+response.status));e.status=response.status;throw e}
-   const data=await response.json();answer=(data.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('\\n').trim();
+   const data=await response.json();answer=(data.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('\n').trim();
    if(!answer)throw new Error('Gemini উত্তর দেয়নি');
    last=null;break;
   }catch(e){last=e;if(!([400,401,403,404,429,500,502,503,504].includes(e.status)||e.name==='AbortError'))break}
